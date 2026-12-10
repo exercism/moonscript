@@ -307,6 +307,15 @@ describe <%- h.quote(slug.kebab .. ':') %>, ->
 You must keep the _"-- The next tests are optional."_ comment, the test runner relies on it.
 `custom-set` has bonus tests.
 
+## **Using coding agents and skills**
+
+This repository includes configuration and workflow skills for AI coding agents:
+
+- [`AGENTS.md`][agents] defines repository-wide agent behavior and Markdown rules, and [`docs/track_topics/`][track-topics] documents track structure, conventions, maintenance, and validation.
+- Task-specific workflow skills live in `.agents/skills/*/SKILL.md` (for example, creating and reviewing concept documentation and concept exercises from the [learning path roadmap][roadmap]).
+- Each `SKILL.md` file's YAML frontmatter (`name` and `description`) is the live catalog of available skills -- see [`LLM_GUIDELINES.md`][llm-guidelines] for how skills and topic docs are organized.
+- To use a skill in an agent session, either describe the task in plain language matching a skill's `description` or ask the agent to run the skill by `name` with its required inputs (for example, `run create-concept for basics`).
+
 [forum]: https://forum.exercism.org/c/programming/moonscript
 [forum-new-topic]: https://forum.exercism.org/new-topic?category=moonscript
 [pr-guide]: https://exercism.org/docs/building/github/contributors-pull-request-guide
@@ -322,3 +331,7 @@ You must keep the _"-- The next tests are optional."_ comment, the test runner r
 [assertions]: ./lib/spec_helpers/assertions.moon
 [dnd-character]: ./exercises/practice/dnd-character/dnd_character_spec.moon
 [etlua]: https://luarocks.org/modules/leafo/etlua
+[agents]: ./AGENTS.md
+[llm-guidelines]: ./LLM_GUIDELINES.md
+[track-topics]: ./docs/track_topics/README.md
+[roadmap]: ./docs/learning-path-development/LEARNING_PATH_ROADMAP.md

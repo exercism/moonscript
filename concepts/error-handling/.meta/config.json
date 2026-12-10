@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn Lua and MoonScript error handling with error, assert, pcall, xpcall, debug.traceback, and the nil, err return idiom."
+}

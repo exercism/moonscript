@@ -1228,6 +1228,11 @@
       "uuid": "8a268c60-578e-4065-a62c-69e79416d4d4",
       "slug": "error-handling",
       "name": "Error Handling"
+    },
+    {
+      "uuid": "0b5e1702-88ea-4faf-902b-77bbae386a6e",
+      "slug": "list-comprehensions",
+      "name": "List Comprehensions"
     }
   ],
   "key_features": [

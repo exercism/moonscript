@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://moonscript.org/reference/#the_language/comprehensions",
+    "description": "Official MoonScript Language Reference section on list and table comprehensions."
+  },
+  {
+    "url": "https://moonscript.org/reference/#the_language/comprehensions/slicing",
+    "description": "Official MoonScript Language Reference section on slicing inside comprehensions."
+  }
+]

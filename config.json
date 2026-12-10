@@ -144,6 +144,18 @@
           "booleans"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "calculator-conundrum",
+        "name": "Calculator Conundrum",
+        "uuid": "05f02833-7c36-4f5a-80af-f3a49af0dd1a",
+        "concepts": [
+          "error-handling"
+        ],
+        "prerequisites": [
+          "functions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

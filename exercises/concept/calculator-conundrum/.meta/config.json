@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "calculator_conundrum.moon"
+    ],
+    "test": [
+      "calculator_conundrum_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Validate arithmetic operations, raise exact error messages with error and assert, and recover from failures with pcall."
+}

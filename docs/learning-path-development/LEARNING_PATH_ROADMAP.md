@@ -103,7 +103,7 @@ This trunk establishes MoonScript's whitespace-significant, expression-oriented 
 - **Teaches**: `true`, `false`, `nil` (absence of a value), MoonScript and Lua truthiness (only `false` and `nil` are falsy -- `0` and `""` are truthy), equality operators (`==`, `!=` and `~=`), short-circuit value-returning `and`, `or`, and `not`, and `or=` default assignment (including why `or=` overwrites `false`).
 - **Concept Exercise Idea**: *Annalyn's Infiltration* (existing story: `annalyns-infiltration`) -- implement rescue-mission boolean predicates and fallback defaults using `and`, `or`, `not`, `or=`, and Lua truthiness rules.
 
-### `strings`
+### `strings` ✅
 
 - **Prerequisites**: `basics`
 - **Teaches**: Single-quoted vs double-quoted literals, `#{expr}` string interpolation in double quotes, escape sequences (`\#`, `\n`, `\t`), `..` concatenation and `..=`, multi-line indented strings vs raw `[[...]]` / `[=[...]=]` long brackets, `#str` byte length, `\` method-call shorthand on strings (`str\upper!` for `string.upper(str)`), and core `string` functions (`sub` with 1-based and negative indices, `upper`, `lower`, `rep`, `reverse`, `byte`, `char`).

@@ -1139,6 +1139,11 @@
       "uuid": "029518e5-e45d-4efa-8440-701fdb08be6c",
       "slug": "conditionals",
       "name": "Conditionals"
+    },
+    {
+      "uuid": "b692a1ed-c225-4846-909d-82499ef92bd9",
+      "slug": "sequences",
+      "name": "Sequences"
     }
   ],
   "key_features": [

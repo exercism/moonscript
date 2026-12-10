@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn MoonScript 1-based sequence tables, the # length operator, inclusive slicing, and the Lua 5.5 table library."
+}

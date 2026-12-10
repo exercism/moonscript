@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://moonscript.org/reference/#the_language/table_literals",
+    "description": "Official MoonScript Language Reference section on table literals and comma-optional syntax."
+  },
+  {
+    "url": "https://moonscript.org/reference/#the_language/comprehensions/slicing",
+    "description": "Official MoonScript Language Reference section on inclusive sequence slicing."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#3.4.7",
+    "description": "Lua 5.5 Reference Manual section on the length operator (#) and sequence definition."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#6.6",
+    "description": "Lua 5.5 Reference Manual section on table manipulation functions (insert, remove, concat, sort, move, create)."
+  }
+]

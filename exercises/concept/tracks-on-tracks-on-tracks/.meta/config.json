@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "tracks_on_tracks_on_tracks.moon"
+    ],
+    "test": [
+      "tracks_on_tracks_on_tracks_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Transform, filter, and combine Exercism track lists using * and numeric list comprehensions with when guards."
+}

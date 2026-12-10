@@ -156,6 +156,18 @@
           "functions"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "tracks-on-tracks-on-tracks",
+        "name": "Tracks on Tracks on Tracks",
+        "uuid": "ce7fcff2-3973-49d7-8846-a2095b86ad42",
+        "concepts": [
+          "list-comprehensions"
+        ],
+        "prerequisites": [
+          "loops"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

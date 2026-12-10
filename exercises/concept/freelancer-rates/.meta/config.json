@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "freelancer_rates.moon"
+    ],
+    "test": [
+      "freelancer_rates_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Learn about numbers in MoonScript by writing functions to help a freelancer calculate project rates and budgets."
+}

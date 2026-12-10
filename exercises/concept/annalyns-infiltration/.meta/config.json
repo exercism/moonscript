@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "annalyns_infiltration.moon"
+    ],
+    "test": [
+      "annalyns_infiltration_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Learn about booleans, nil, Lua truthiness, logical operators, and or= default assignment while helping Annalyn rescue her best friend."
+}

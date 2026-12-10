@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://moonscript.org/reference/",
+    "description": "Official MoonScript Language Reference covering update assignments and expressions."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#2.1",
+    "description": "Lua 5.5 Reference Manual section on values and types, including nil and boolean."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#3.4.4",
+    "description": "Lua 5.5 Reference Manual section on relational and equality operators."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#3.4.5",
+    "description": "Lua 5.5 Reference Manual section on logical operators and truthiness."
+  }
+]

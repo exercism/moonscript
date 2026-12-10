@@ -97,7 +97,7 @@ This trunk establishes MoonScript's whitespace-significant, expression-oriented 
 - **Teaches**: Lua 5.5 64-bit integers vs double-precision floats (`math.type`), `/` float division vs `//` floor division, `%` modulo, `^` exponentiation, hexadecimal literals (`0x...`), bitwise operators (`&`, `|`, `~` binary XOR and unary NOT, `<<`, `>>`), compound update assignments (`+=`, `-=`, `*=`, `/=`, `//=`, `%=`, `&=`, `|=`, `<<=`, `>>=`), and core `math` functions (`abs`, `floor`, `ceil`, `min`, `max`, `sqrt`, `huge`, `maxinteger`).
 - **Concept Exercise Idea**: *Freelancer Rates* (existing story: `freelancer-rates`) -- compute daily rates, discounted monthly billing, and project budgets using float and floor division, compound update operators, and `math` helpers.
 
-### `booleans`
+### `booleans` ✅
 
 - **Prerequisites**: `basics`
 - **Teaches**: `true`, `false`, `nil` (absence of a value), MoonScript and Lua truthiness (only `false` and `nil` are falsy -- `0` and `""` are truthy), equality operators (`==`, `!=` and `~=`), short-circuit value-returning `and`, `or`, and `not`, and `or=` default assignment (including why `or=` overwrites `false`).

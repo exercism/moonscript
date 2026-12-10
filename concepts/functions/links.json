@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://moonscript.org/reference/#the_language/function_literals",
+    "description": "Official MoonScript Language Reference section on function literals, default arguments, and implicit returns."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#3.4.11",
+    "description": "Lua 5.5 Reference Manual section on function calls, multiple return values, and vararg expressions (...)."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#6.1",
+    "description": "Lua 5.5 Reference Manual section on basic functions including select."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#6.6",
+    "description": "Lua 5.5 Reference Manual section on table.pack and table.unpack."
+  }
+]

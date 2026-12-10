@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn MoonScript default parameter values, multiple return values, variadic arguments (...), and explicit early return."
+}

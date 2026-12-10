@@ -2,7 +2,7 @@
 
 ## General
 
-- Use 2 spaces for indentation and `--` for single-line comments.
+- MoonScript uses significant whitespace to group code blocks (2 spaces per indentation level by track convention) and `--` for single-line comments.
 - Variables and functions are local by default when assigned with `=`; use `snake_case` for variables and functions and `SCREAMING_SNAKE_CASE` for constants.
 - Functions are created with the thin arrow `->` and implicitly return the value of their last expression (make sure the final line of a function is an expression rather than a `=` assignment).
 - Because later functions in this exercise call earlier ones, a clean module layout is to define local constants and functions first, then return a module table at the bottom of the file using `:name` shorthand (remembering the leading `:` on every exported name).
@@ -30,7 +30,7 @@
 
 - Define a two-parameter function `(number_of_layers, actual_minutes_in_oven) ->` and add `:elapsed_time_in_minutes` to the returned module table.
 - Call `preparation_time_in_minutes` to reuse your preparation-time calculation, then combine the result with `actual_minutes_in_oven` using `+`.
-- Remember that parenthesis-free calls swallow trailing `+` expressions: either store the preparation minutes in a local variable inside a 2-space indented multi-line function body before adding, attach parentheses to the call, or group the call in parentheses.
+- Remember that parenthesis-free calls swallow trailing `+` expressions: either store the preparation minutes in a local variable inside an indented multi-line function body before adding, attach parentheses to the call, or group the call in parentheses.
 
 [moonscript-ref]: https://moonscript.org/reference/
 [lua-arithmetic]: https://www.lua.org/manual/5.5/manual.html#3.4.1

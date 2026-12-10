@@ -4,7 +4,8 @@
 
 MoonScript is a dynamic language that compiles to Lua.
 It is expression-oriented, meaning most code constructs evaluate to a value.
-Instead of curly braces or `end` keywords, MoonScript uses line breaks and **2-space indentation** to group blocks of code.
+Instead of curly braces or `end` keywords, MoonScript uses **significant whitespace** -- line breaks and consistent indentation -- to group blocks of code.
+The language accepts any consistent indentation width; by convention, this track uses 2 spaces per indentation level.
 
 ### Comments and variables
 
@@ -36,7 +37,7 @@ remaining = 100 - subtotal -- 65
 
 Functions are values created with the thin arrow `->` and assigned to variables.
 List any parameters inside parentheses before `->`, or omit the parentheses completely when a function takes no arguments.
-For a multi-line function, indent its body by 2 spaces on the lines below `->`.
+For a multi-line function, indent its body on the lines below `->`.
 
 MoonScript functions **implicitly return** the value of the last expression evaluated in their body -- no `return` keyword is needed.
 Note that variable assignment (`=`) does not return a value, so the final line of a function must be the expression you want to return rather than an assignment.
@@ -50,7 +51,7 @@ default_margin = -> DEFAULT_MARGIN
 -- Single-line function with one parameter
 double_span = (span) -> span * 2
 
--- Multi-line function indented by 2 spaces
+-- Multi-line function with an indented body
 framed_width = (content_width, border_width) ->
   total_borders = border_width * 2
   content_width + total_borders

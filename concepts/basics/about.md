@@ -4,10 +4,10 @@
 This track uses MoonScript 0.8.0 targeting Lua 5.5.
 You write concise, expression-oriented MoonScript, and the compiler translates it into clean Lua source code that runs on the Lua virtual machine.
 
-## Significant indentation and comments
+## Significant whitespace and comments
 
-Instead of delimiting code blocks with `{` and `}` braces or `do` and `end` keywords, MoonScript uses line breaks and consistent indentation.
-Standard MoonScript style uses **2 spaces** per indentation level and avoids tabs.
+MoonScript uses **significant whitespace**: instead of delimiting code blocks with `{` and `}` braces or `do` and `end` keywords, it uses line breaks and consistent indentation.
+The compiler accepts spaces or tabs of any width as long as indentation stays consistent; by convention, this track uses 2 spaces per indentation level and avoids tabs.
 
 Comments begin with `--` and run until the end of the line:
 
@@ -94,7 +94,7 @@ default_zoom = -> 100
 -- Single-line function with parameters
 perimeter = (width, height) -> 2 * (width + height)
 
--- Multi-line function with a 2-space indented body
+-- Multi-line function with an indented body
 padded_area = (width, height, padding) ->
   outer_width = width + padding * 2
   outer_height = height + padding * 2

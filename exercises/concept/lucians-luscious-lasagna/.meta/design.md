@@ -2,11 +2,11 @@
 
 ## Goal
 
-The goal of this exercise is to introduce MoonScript basics: 2-space significant indentation, `--` comments, local-by-default variable and constant assignment, `->` function literals with implicit returns, optional call parentheses and `!` zero-argument invocation, basic `+`, `-`, and `*` arithmetic, and returning a module table.
+The goal of this exercise is to introduce MoonScript basics: significant whitespace (using the track's 2-space indentation convention), `--` comments, local-by-default variable and constant assignment, `->` function literals with implicit returns, optional call parentheses and `!` zero-argument invocation, basic `+`, `-`, and `*` arithmetic, and returning a module table.
 
 ## Learning objectives
 
-- Structure multi-line MoonScript code with 2-space indentation and document code with `--` comments.
+- Structure multi-line MoonScript code with significant whitespace (following the track's 2-space indentation convention) and document code with `--` comments.
 - Bind local-by-default variables (`snake_case`) and constants (`SCREAMING_SNAKE_CASE`) with `=`.
 - Define zero-argument and parameterized function literals with `->` that implicitly return their final expression.
 - Invoke zero-argument functions with `!` and parameterized functions with or without parentheses.

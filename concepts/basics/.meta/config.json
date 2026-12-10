@@ -3,5 +3,5 @@
     "glennj"
   ],
   "contributors": [],
-  "blurb": "Learn MoonScript's 2-space significant indentation, local-by-default variables, arrow functions with implicit returns, optional call parentheses, basic arithmetic, and module return tables."
+  "blurb": "Learn MoonScript's significant whitespace, local-by-default variables, arrow functions with implicit returns, optional call parentheses, basic arithmetic, and module return tables."
 }

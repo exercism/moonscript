@@ -117,6 +117,19 @@
           "sequences"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "lasagna-master",
+        "name": "Lasagna Master",
+        "uuid": "32674431-dfc8-47e3-b60f-28c1c05c7d17",
+        "concepts": [
+          "functions"
+        ],
+        "prerequisites": [
+          "conditionals",
+          "sequences"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1174,6 +1187,11 @@
       "uuid": "59d0f3a9-414a-4bc7-935b-0520ed937cdb",
       "slug": "loops",
       "name": "Loops"
+    },
+    {
+      "uuid": "51ad1dda-6751-464b-a70a-b5f4b43d2ef6",
+      "slug": "functions",
+      "name": "Functions"
     }
   ],
   "key_features": [

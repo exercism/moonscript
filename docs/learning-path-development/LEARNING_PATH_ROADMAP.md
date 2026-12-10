@@ -125,7 +125,7 @@ This branch covers expression-oriented branching, looping, custom iterators, mul
 - **Teaches**: `while`, numeric `for i = start, stop, step`, sequence iteration with `for item in *items` (including sliced `*items[start, stop]`), `break`, MoonScript's `continue`, Lua 5.5 read-only loop control variables, and the trailing-loop-as-expression gotcha (how a loop in tail position accumulates and returns a table unless guarded).
 - **Concept Exercise Idea**: *Bird Watcher* (existing story: `bird-watcher`) -- tally, search, and update daily garden bird counts using numeric `for`, `*` sequence loops, `while`, `break`, and `continue`.
 
-### `functions`
+### `functions` ✅
 
 - **Prerequisites**: `conditionals`, `sequences`
 - **Teaches**: Default parameter values (including defaults referencing earlier parameters), multiple return values, variadic arguments (`...`, `{...}`, `select`, `table.pack`, `table.unpack`), and explicit early `return` (including bare `return` to suppress implicit return values).

@@ -104,6 +104,19 @@
           "numbers"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "bird-watcher",
+        "name": "Bird Watcher",
+        "uuid": "c8012fe1-71e5-4653-be6e-ec5cdf94f271",
+        "concepts": [
+          "loops"
+        ],
+        "prerequisites": [
+          "conditionals",
+          "sequences"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1156,6 +1169,11 @@
       "uuid": "b692a1ed-c225-4846-909d-82499ef92bd9",
       "slug": "sequences",
       "name": "Sequences"
+    },
+    {
+      "uuid": "59d0f3a9-414a-4bc7-935b-0520ed937cdb",
+      "slug": "loops",
+      "name": "Loops"
     }
   ],
   "key_features": [

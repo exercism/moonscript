@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://moonscript.org/reference/",
+    "description": "Official MoonScript Language Reference covering string literals, interpolation, and backslash method calls."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#3.1",
+    "description": "Lua 5.5 Reference Manual section on lexical conventions, escape sequences, and long-bracket strings."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#3.4.6",
+    "description": "Lua 5.5 Reference Manual section on the string concatenation operator (..)."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#6.4",
+    "description": "Lua 5.5 Reference Manual section on the string manipulation library."
+  }
+]

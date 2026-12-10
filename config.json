@@ -67,6 +67,18 @@
           "basics"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "poetry-club-door-policy",
+        "name": "Poetry Club Door Policy",
+        "uuid": "f7477e65-1e4b-4cd5-b528-b393df256cd9",
+        "concepts": [
+          "strings"
+        ],
+        "prerequisites": [
+          "basics"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

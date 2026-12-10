@@ -20,6 +20,7 @@ This workflow skill explicitly authorizes creating the pull request directly via
    If that file is absent, **stop immediately** and report that the learning path roadmap is missing.
 2. Confirm the target `<concept-slug>` from the user's request.
    If no `<concept-slug>` was provided, ask the user for it before running any git commands.
+3. Record the start timestamp (for example, `date +%s`) so you can report the total duration at the end.
 
 ## Workflow
 
@@ -68,7 +69,7 @@ This workflow skill explicitly authorizes creating the pull request directly via
    - Launch a fresh subagent (`invoke_subagent` with `research` or `self`) instructed to read and follow [review-concept-docs][review-concept-docs] for `<concept-slug>` in strictly read-only mode and return all findings.
    - Wait for the subagent's report.
    - If the review reports **no findings** across all categories, exit the review loop.
-   - Otherwise, apply all findings in the main agent, re-verify any modified `moonscript` code examples by saving them to a temporary file and running them with `moon`, and launch a new review subagent.
+   - Otherwise, output a brief summary to the user of the findings that are about to be applied, apply all findings in the main agent, re-verify any modified `moonscript` code examples by saving them to a temporary file and running them with `moon`, and launch a new review subagent.
    - Repeat until a review returns no findings or **3 reviews** have been completed (after applying findings from the 3rd review and re-verifying modified examples with `moon`, proceed to committing).
 4. Stage and commit the concept documentation:
 
@@ -84,7 +85,7 @@ This workflow skill explicitly authorizes creating the pull request directly via
    - Launch a fresh `self` subagent (`invoke_subagent`) instructed to read and follow [review-concept-exercise][review-concept-exercise] for `<exercise-slug>` in strictly read-only mode and return all findings.
    - Wait for the subagent's report.
    - If the review reports **no findings** across all areas, exit the review loop.
-   - Otherwise, apply all findings in the main agent, re-run `bin/verify-exercises <exercise-slug>` and `bin/configlet lint` (regenerating `.docs/introduction.md` if `.docs/introduction.md.tpl` changed), and launch a new review subagent.
+   - Otherwise, output a brief summary to the user of the findings that are about to be applied, apply all findings in the main agent, re-run `bin/verify-exercises <exercise-slug>` and `bin/configlet lint` (regenerating `.docs/introduction.md` if `.docs/introduction.md.tpl` changed), and launch a new review subagent.
    - Repeat until a review returns no findings or **3 reviews** have been completed (after applying findings from the 3rd review and re-validating, proceed to committing).
 3. Stage and commit the concept exercise:
 
@@ -172,7 +173,33 @@ If any verification step fails and cannot be resolved cleanly, **stop before pus
      --body "<description>"
    ```
 
-### 8. Report on the Process
+### 8. Monitor Pull Request Checks
+
+After `gh pr create` succeeds:
+
+1. Use the `schedule` tool (`DurationSeconds: 120`) to wait 2 minutes (do not use shell `sleep`).
+2. Check the status of the PR checks with `gh pr checks`:
+
+   ```bash
+   gh pr checks <pr-number-or-url>
+   ```
+
+3. If there are any failing checks whose name does **not** contain `i18n` (case-insensitive), **stop immediately** and report the failing check(s) to the user.
+4. Otherwise, enter a polling loop (maximum 25 minutes / 5 iterations of 5 minutes):
+   - Use the `schedule` tool (`DurationSeconds: 300`) to wait 5 minutes.
+   - Re-run `gh pr checks <pr-number-or-url>`.
+   - If there are no failing checks, exit the loop and proceed to Step 9.
+   - If 25 minutes have elapsed in the loop and checks are still failing, **stop the loop**, skip merging, and report the remaining failing checks in Step 10; otherwise, repeat the 5-minute wait and check.
+
+### 9. Squash Merge the Pull Request
+
+Once all PR checks are passing, squash-merge the pull request and delete the remote branch:
+
+```bash
+gh pr merge <pr-number-or-url> --squash --delete-branch
+```
+
+### 10. Report on the Process
 
 Present a concise final report to the user covering:
 
@@ -181,7 +208,8 @@ Present a concise final report to the user covering:
 - **Concept exercise**: files created, number of `review-concept-exercise` rounds run (up to 3), and key findings addressed (plus any remaining notes if capped at 3).
 - **Commits**: the commits created on `concept-<concept-slug>` (concept docs, concept exercise, and roadmap `✅` update).
 - **Verification**: pass/fail results for `.concepts` in `config.json`, `.exercises.concept` in `config.json`, `bin/verify-exercises <exercise-slug>`, `bin/configlet lint`, and `bin/configlet fmt`.
-- **Pull request**: the created PR URL and labels applied.
+- **Pull request**: the created PR URL, labels applied, PR check status, and squash-merge status.
+- **Duration**: total elapsed time from start to finish (computed from the start timestamp recorded in Preconditions to completion).
 
 [roadmap]: ../../../docs/learning-path-development/LEARNING_PATH_ROADMAP.md
 [create-concept-docs]: ../create-concept-docs/SKILL.md

@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn MoonScript's single- and double-quoted strings, interpolation, concatenation, long brackets, byte length, and core Lua string methods."
+}

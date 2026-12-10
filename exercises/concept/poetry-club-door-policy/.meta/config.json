@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "poetry_club_door_policy.moon"
+    ],
+    "test": [
+      "poetry_club_door_policy_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Learn about MoonScript strings, 1-based slicing, string methods, and interpolation while solving the Poetry Club Door Policy."
+}

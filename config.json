@@ -79,6 +79,19 @@
           "basics"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "cars-assemble",
+        "name": "Cars, Assemble!",
+        "uuid": "329b3b3c-e56b-46b2-9753-8511cfcd3fd0",
+        "concepts": [
+          "conditionals"
+        ],
+        "prerequisites": [
+          "booleans",
+          "numbers"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

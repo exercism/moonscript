@@ -934,7 +934,6 @@
       {
         "slug": "say-numbers",
         "name": "Say",
-        "problem_specifications_slug": "say",
         "uuid": "d3922d48-1949-48d9-9b73-801286f1f485",
         "practices": [],
         "prerequisites": [],
@@ -1054,6 +1053,13 @@
       }
     ]
   },
+  "concepts": [
+    {
+      "uuid": "b11a85df-b2e0-467b-b172-b2b84b9f7e13",
+      "slug": "basics",
+      "name": "Basics"
+    }
+  ],
   "key_features": [
     {
       "title": "Concise, Readable Code",

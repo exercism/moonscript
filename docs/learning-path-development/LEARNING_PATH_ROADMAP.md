@@ -119,7 +119,7 @@ This branch covers expression-oriented branching, looping, custom iterators, mul
 - **Teaches**: `if`/`elseif`/`else`, `unless`, inline `then`, postfix `if` and `unless` modifiers, relational operators (`<`, `<=`, `>`, `>=`), assignment inside conditions (`if val = lookup!`), and `switch`/`when`/`else` (including multi-value `when` clauses) -- all evaluated as value-producing expressions.
 - **Concept Exercise Idea**: *Cars, Assemble!* (existing story: `cars-assemble`) -- compute assembly-line production rates and classify speed bands using `if`/`unless` expressions and `switch`/`when`.
 
-### `loops`
+### `loops` ✅
 
 - **Prerequisites**: `conditionals`, `sequences`
 - **Teaches**: `while`, numeric `for i = start, stop, step`, sequence iteration with `for item in *items` (including sliced `*items[start, stop]`), `break`, MoonScript's `continue`, Lua 5.5 read-only loop control variables, and the trailing-loop-as-expression gotcha (how a loop in tail position accumulates and returns a table unless guarded).

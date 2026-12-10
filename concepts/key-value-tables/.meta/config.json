@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn MoonScript key-value tables, :var punning, computed keys, nil deletion, nested tables, and next emptiness checks."
+}

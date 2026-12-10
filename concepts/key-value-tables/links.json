@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://moonscript.org/reference/#the_language/table_literals",
+    "description": "Official MoonScript Language Reference section on table literals, colons, and brace-free syntax."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#2.1",
+    "description": "Lua 5.5 Reference Manual section on tables as associative arrays and nil values."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#3.4.9",
+    "description": "Lua 5.5 Reference Manual section on table constructors."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#pdf-next",
+    "description": "Lua 5.5 Reference Manual entry for next(table [, index])."
+  }
+]

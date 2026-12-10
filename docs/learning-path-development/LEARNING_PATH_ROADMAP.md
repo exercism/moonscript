@@ -153,7 +153,7 @@ This branch covers Lua's unified table data structure through MoonScript's seque
 - **Teaches**: 1-based sequence tables, comma-optional and newline-delimited table literals, the `#` length operator and the contiguous non-`nil` sequence rule, MoonScript inclusive slicing (`items[start, stop]`, `items[,stop]`, `items[start,]`), and the `table` library (`insert`, `remove`, `concat`, `sort`, `move`, and Lua 5.5 `table.create`).
 - **Concept Exercise Idea**: *Language List* (existing story: `language-list`) -- create, modify, slice, and reorder a 1-based sequence of programming languages using `table` helpers and `[start, stop]` slicing.
 
-### `key-value-tables`
+### `key-value-tables` ✅
 
 - **Prerequisites**: `sequences`, `strings`, `booleans`
 - **Teaches**: Key-value table literals (`key: value`, `:var` variable punning, `[expr]: value` computed keys, brace-free key-value lines), `.key` vs `[key]` access, deleting keys by assigning `nil` (and why `nil` cannot be stored in a table), checking arbitrary table emptiness safely with `next(t) == nil`, nested tables, and Lua's unified sequence-and-map table model.

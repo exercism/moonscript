@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "bird_watcher.moon"
+    ],
+    "test": [
+      "bird_watcher_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Tally, search, and update daily garden bird counts using numeric for, * sequence loops, while, break, and continue."
+}

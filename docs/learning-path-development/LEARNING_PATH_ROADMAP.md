@@ -131,7 +131,7 @@ This branch covers expression-oriented branching, looping, custom iterators, mul
 - **Teaches**: Default parameter values (including defaults referencing earlier parameters), multiple return values, variadic arguments (`...`, `{...}`, `select`, `table.pack`, `table.unpack`), and explicit early `return` (including bare `return` to suppress implicit return values).
 - **Concept Exercise Idea**: *Lasagna Master* (existing story: `lasagna-master`) -- implement recipe preparation helpers with default arguments, multiple return values, and variadic `...` layer lists.
 
-### `error-handling`
+### `error-handling` ✅
 
 - **Prerequisites**: `functions`
 - **Teaches**: Raising errors with `error(msg, level)` and `assert(val, msg)`, catching failures with `pcall` and `xpcall` (`debug.traceback`), and choosing between throwing errors vs Lua's `nil, err` return tuple idiom.

@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "cars_assemble.moon"
+    ],
+    "test": [
+      "cars_assemble_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Learn about MoonScript's expression-oriented if/elseif/else, relational operators, and switch/when while analyzing car assembly production."
+}

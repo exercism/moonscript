@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://moonscript.org/reference/",
+    "description": "Official MoonScript Language Reference covering if, unless, postfix conditionals, line decorators, and switch statements."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#3.3.4",
+    "description": "Lua 5.5 Reference Manual section on control structures (if, elseif, else)."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#3.4.4",
+    "description": "Lua 5.5 Reference Manual section on relational and equality operators."
+  }
+]

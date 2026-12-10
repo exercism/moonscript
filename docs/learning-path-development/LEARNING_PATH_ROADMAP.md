@@ -113,7 +113,7 @@ This trunk establishes MoonScript's whitespace-significant, expression-oriented 
 
 This branch covers expression-oriented branching, looping, custom iterators, multi-return and variadic functions, and structured error handling.
 
-### `conditionals`
+### `conditionals` ✅
 
 - **Prerequisites**: `booleans`, `numbers`
 - **Teaches**: `if`/`elseif`/`else`, `unless`, inline `then`, postfix `if` and `unless` modifiers, relational operators (`<`, `<=`, `>`, `>=`), assignment inside conditions (`if val = lookup!`), and `switch`/`when`/`else` (including multi-value `when` clauses) -- all evaluated as value-producing expressions.

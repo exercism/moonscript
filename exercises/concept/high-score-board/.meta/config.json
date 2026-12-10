@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "high_score_board.moon"
+    ],
+    "test": [
+      "high_score_board_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Manage player score records using key-value tables, :var punning, computed keys, nil deletion, and next emptiness checks."
+}

@@ -130,6 +130,20 @@
           "sequences"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "high-score-board",
+        "name": "High Score Board",
+        "uuid": "bea0b02e-ae0b-4b25-9249-a21ae90aad85",
+        "concepts": [
+          "key-value-tables"
+        ],
+        "prerequisites": [
+          "sequences",
+          "strings",
+          "booleans"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

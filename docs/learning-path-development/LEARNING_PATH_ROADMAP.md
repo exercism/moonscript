@@ -147,7 +147,7 @@ This branch covers expression-oriented branching, looping, custom iterators, mul
 
 This branch covers Lua's unified table data structure through MoonScript's sequence, key-value, comprehension, destructuring, and callback idioms.
 
-### `sequences`
+### `sequences` ✅
 
 - **Prerequisites**: `numbers`
 - **Teaches**: 1-based sequence tables, comma-optional and newline-delimited table literals, the `#` length operator and the contiguous non-`nil` sequence rule, MoonScript inclusive slicing (`items[start, stop]`, `items[,stop]`, `items[start,]`), and the `table` library (`insert`, `remove`, `concat`, `sort`, `move`, and Lua 5.5 `table.create`).

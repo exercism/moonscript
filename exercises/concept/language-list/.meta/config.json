@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "language_list.moon"
+    ],
+    "test": [
+      "language_list_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Create, modify, slice, sort, and format 1-based sequences of programming languages using MoonScript and Lua's table library."
+}

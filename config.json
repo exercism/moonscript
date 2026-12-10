@@ -117,6 +117,19 @@
           "sequences"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "lasagna-master",
+        "name": "Lasagna Master",
+        "uuid": "32674431-dfc8-47e3-b60f-28c1c05c7d17",
+        "concepts": [
+          "functions"
+        ],
+        "prerequisites": [
+          "conditionals",
+          "sequences"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

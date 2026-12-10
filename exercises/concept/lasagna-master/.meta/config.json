@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "lasagna_master.moon"
+    ],
+    "test": [
+      "lasagna_master_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Implement lasagna recipe helpers using default parameters, multiple return values, variadic arguments (...), and explicit return."
+}

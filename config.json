@@ -144,6 +144,18 @@
           "booleans"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "calculator-conundrum",
+        "name": "Calculator Conundrum",
+        "uuid": "05f02833-7c36-4f5a-80af-f3a49af0dd1a",
+        "concepts": [
+          "error-handling"
+        ],
+        "prerequisites": [
+          "functions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1211,6 +1223,11 @@
       "uuid": "30e58a2a-b400-4199-9777-9da1519ab458",
       "slug": "key-value-tables",
       "name": "Key-Value Tables"
+    },
+    {
+      "uuid": "8a268c60-578e-4065-a62c-69e79416d4d4",
+      "slug": "error-handling",
+      "name": "Error Handling"
     }
   ],
   "key_features": [

@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#2.3",
+    "description": "Lua 5.5 Reference Manual section on error handling, pcall, and xpcall."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#pdf-error",
+    "description": "Lua 5.5 Reference Manual entry for error(message [, level])."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#pdf-assert",
+    "description": "Lua 5.5 Reference Manual entry for assert(v [, message])."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#pdf-pcall",
+    "description": "Lua 5.5 Reference Manual entry for pcall and xpcall."
+  }
+]

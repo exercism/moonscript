@@ -193,10 +193,12 @@ After `gh pr create` succeeds:
 
 ### 9. Squash Merge the Pull Request
 
-Once all PR checks are passing, squash-merge the pull request and delete the remote branch:
+Once all PR checks are passing, squash-merge the pull request and delete the remote branch on `origin` (keeping the local branch):
 
 ```bash
-gh pr merge <pr-number-or-url> --squash --delete-branch
+gh pr merge <pr-number-or-url> --squash
+git push origin --delete concept-<concept-slug>
+git fetch -p
 ```
 
 ### 10. Report on the Process

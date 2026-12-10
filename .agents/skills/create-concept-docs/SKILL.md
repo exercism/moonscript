@@ -20,7 +20,8 @@ Create the Exercism concept documentation and `config.json` registration for a c
   Concept Exercises are intended to be easy for a MoonScript expert and challenging -- but not too difficult -- for someone learning MoonScript.
   Keep each concept focused on a single cohesive slice so it does not force the exercise to become too large.
 - **Tone, voice, and conventions**: Keep prose clear, direct, practical, and idiomatic, without unnecessary fluff.
-  Follow [docs/track_topics/moonscript-conventions.md](../../../docs/track_topics/moonscript-conventions.md) and [STYLE.md](../../../STYLE.md) in all code examples: 2-space indentation, `snake_case` for variables, functions, and methods, `SCREAMING_SNAKE_CASE` for constants, and `PascalCase` for classes.
+  Follow [docs/track_topics/moonscript-conventions.md][moonscript-conventions] and [STYLE.md][style] in all code examples: 2-space indentation, `snake_case` for variables, functions, and methods, `SCREAMING_SNAKE_CASE` for constants, and `PascalCase` for classes.
+  In prose, clearly distinguish MoonScript language rules from track style conventions -- when in doubt, verify against the [MoonScript Language Reference][moonscript-reference] (see [docs/track_topics/moonscript-conventions.md][moonscript-conventions]).
 - **Suggest splitting when too large**: In Step 1 (or while drafting), if a concept's **Teaches** list covers too many distinct features, idioms, or mental models for one exercise, **stop and suggest splitting it into multiple smaller concepts** before writing the files.
 
 ## Workflow
@@ -128,3 +129,7 @@ When creating a PR for new concept documents, add these labels to the PR:
 - `x:module/concept`
 - `x:type/content`
 - `x:rep/large`
+
+[moonscript-conventions]: ../../../docs/track_topics/moonscript-conventions.md
+[style]: ../../../STYLE.md
+[moonscript-reference]: https://moonscript.org/reference/

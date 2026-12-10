@@ -11,6 +11,13 @@
   See [exercise-maintenance.md][libraries] before using a module.
 - Preserve LF line endings.
 
+## Language rules vs. track conventions
+
+All MoonScript code in this repository follows the track conventions in [STYLE.md][style] (2-space indentation without tabs, `snake_case` / `SCREAMING_SNAKE_CASE` / `PascalCase` naming, omitting `()` on zero-argument `->` definitions, preferring `fn!` over `fn()`, `*` over `ipairs`, `@` over `self`, list comprehensions over accumulation loops, and returning a module table or class).
+When writing or reviewing concept documentation and exercise prose, never present a track style convention as a MoonScript language rule.
+Explain what MoonScript permits, and label track preferences as conventions.
+When in doubt about whether a rule comes from the language or from track conventions, check the [MoonScript Language Reference][moonscript-reference] (and the [Lua 5.5 Reference Manual][lua-manual] for runtime semantics) alongside [STYLE.md][style].
+
 ## Diagnostic output
 
 `busted` does not capture output, so anything printed is mixed into the test report, including TAP output.
@@ -34,3 +41,5 @@ Remove temporary diagnostic output before finishing unless the user explicitly a
 
 [style]: ../../STYLE.md
 [libraries]: ./exercise-maintenance.md#libraries
+[moonscript-reference]: https://moonscript.org/reference/
+[lua-manual]: https://www.lua.org/manual/5.5/manual.html

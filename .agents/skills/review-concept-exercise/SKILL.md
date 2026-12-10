@@ -63,7 +63,8 @@ Check `.docs/instructions.md` (adopting the junior-developer learner persona fro
   Flag abrupt transitions, unclear or dense sentences, jargon without context, or cognitive overload.
 - **Task completeness and clarity**: Opens with a clear story followed by numbered tasks (`## 1. ...`, `## 2. ...`).
   Every task clearly specifies the exported function, constant, class, or method name(s), parameter names/types/order, return value, edge cases, and error behavior (if any), with short `moonscript` code examples (2-space indentation) where helpful.
-- **Prerequisite alignment**: Uses only MoonScript syntax, Lua runtime rules, and library functions taught in `concepts/<concept-slug>/introduction.md` and its prerequisites in `docs/learning-path-development/LEARNING_PATH_ROADMAP.md`, without assuming untaught concepts.
+- **Prerequisite alignment and language accuracy**: Uses only MoonScript syntax, Lua runtime rules, and library functions taught in `concepts/<concept-slug>/introduction.md` and its prerequisites in `docs/learning-path-development/LEARNING_PATH_ROADMAP.md`, without assuming untaught concepts.
+  Does not present track style conventions ([STYLE.md][style], [moonscript-conventions.md][moonscript-conventions]) as MoonScript language requirements -- check the [MoonScript Language Reference][moonscript-reference] when in doubt.
 - **Markdown style ([AGENTS.md](../../../AGENTS.md))**:
   - Level-1 heading (`# ...`) and heading levels increase by at most 1.
   - Blank line before and after every heading and every list.
@@ -128,3 +129,7 @@ Tag every finding with a severity level:
 
 For every finding, include file path and line numbers, explain the issue clearly, and provide a concrete suggested edit or rewrite (without modifying any files).
 If a section has no issues, state `No issues found.` explicitly.
+
+[style]: ../../../STYLE.md
+[moonscript-conventions]: ../../../docs/track_topics/moonscript-conventions.md
+[moonscript-reference]: https://moonscript.org/reference/

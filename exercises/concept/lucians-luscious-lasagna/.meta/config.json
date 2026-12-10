@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "lucians_luscious_lasagna.moon"
+    ],
+    "test": [
+      "lucians_luscious_lasagna_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Learn MoonScript basics by helping Lucian calculate lasagna preparation and baking times."
+}

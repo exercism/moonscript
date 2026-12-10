@@ -8,7 +8,7 @@ The structure follows a granular, single-responsibility directed acyclic graph (
 ## Design Principles
 
 - **No prior Lua assumed**: Teach Lua's runtime semantics -- 1-based indexing, `nil` as the absence of a value, truthiness where `0` and `""` are truthy, unified tables, Lua string patterns, and metatables -- directly through MoonScript, referencing compiled Lua where it clarifies the mental model.
-- **Expression-oriented mental model first**: Introduce significant indentation, local-by-default bindings, `->` functions, implicit returns, optional call parentheses, `!` zero-argument calls, and module return tables right from the first concept.
+- **Expression-oriented mental model first**: Introduce significant whitespace, local-by-default bindings, `->` functions, implicit returns, optional call parentheses, `!` zero-argument calls, and module return tables right from the first concept.
 - **MoonScript 0.8.0 and Lua 5.5 first-class**: Teach modern MoonScript 0.7/0.8 features (function parameter destructuring, mixed multi-assignment destructuring, flexible multi-line `import` lists, `moon.is_instance_of`, `moonc --correlate`) alongside Lua 5.5 semantics (64-bit integers and `//` floor division, bitwise operators, read-only loop control variables, `table.create`, two-value `utf8.offset`, and the reserved `global` keyword).
 - **Granular concepts**: Each concept focuses on one cohesive language mechanism, runtime protocol, or bundled library rather than bundling unrelated features.
 - **Wide, parallel branching**: After the core trunk, learners can explore control flow, tables and comprehensions, lexical scope and modules, object-oriented programming and metatables, text and parsing, and ecosystem libraries in parallel.
@@ -85,10 +85,10 @@ flowchart TD
 
 This trunk establishes MoonScript's whitespace-significant, expression-oriented syntax and Lua's primitive data types.
 
-### `basics`
+### `basics` ✅
 
 - **Prerequisites**: None
-- **Teaches**: Two-space significant indentation, `--` comments, local-by-default variable assignment, `->` function literals, implicit return (everything is an expression), optional call parentheses and `!` zero-argument invocation, basic `+`/`-`/`*` arithmetic, and returning a module table (`{ :fn }` shorthand and `{ fn: (x) -> ... }`).
+- **Teaches**: Significant whitespace (and the track's 2-space indentation convention), `--` comments, local-by-default variable assignment, `->` function literals, implicit return (everything is an expression), optional call parentheses and `!` zero-argument invocation, basic `+`/`-`/`*` arithmetic, and returning a module table (`{ :fn }` shorthand and `{ fn: (x) -> ... }`).
 - **Concept Exercise Idea**: *Lucian's Luscious Lasagna* (existing story: `lucians-luscious-lasagna`) -- implement lasagna preparation and baking time functions exported from a MoonScript module table.
 
 ### `numbers`

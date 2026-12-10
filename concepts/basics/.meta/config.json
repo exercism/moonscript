@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn MoonScript's significant whitespace, local-by-default variables, arrow functions with implicit returns, optional call parentheses, basic arithmetic, and module return tables."
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://moonscript.org/reference/",
+    "description": "Official MoonScript Language Reference covering whitespace, assignment, function literals, calling conventions, and table literals."
+  },
+  {
+    "url": "https://moonscript.org/compiler/",
+    "description": "Official interactive MoonScript online compiler for inspecting generated Lua output."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#3.4.1",
+    "description": "Lua 5.5 Reference Manual section on arithmetic operators and precedence."
+  }
+]

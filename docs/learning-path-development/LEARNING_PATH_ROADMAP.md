@@ -85,7 +85,7 @@ flowchart TD
 
 This trunk establishes MoonScript's whitespace-significant, expression-oriented syntax and Lua's primitive data types.
 
-### `basics`
+### `basics` ✅
 
 - **Prerequisites**: None
 - **Teaches**: Two-space significant indentation, `--` comments, local-by-default variable assignment, `->` function literals, implicit return (everything is an expression), optional call parentheses and `!` zero-argument invocation, basic `+`/`-`/`*` arithmetic, and returning a module table (`{ :fn }` shorthand and `{ fn: (x) -> ... }`).

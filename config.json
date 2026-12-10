@@ -92,6 +92,18 @@
           "numbers"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "language-list",
+        "name": "Language List",
+        "uuid": "126ac725-c444-47a5-8382-81999ebead65",
+        "concepts": [
+          "sequences"
+        ],
+        "prerequisites": [
+          "numbers"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

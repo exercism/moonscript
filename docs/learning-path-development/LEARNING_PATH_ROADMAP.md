@@ -91,7 +91,7 @@ This trunk establishes MoonScript's whitespace-significant, expression-oriented 
 - **Teaches**: Significant whitespace (and the track's 2-space indentation convention), `--` comments, local-by-default variable assignment, `->` function literals, implicit return (everything is an expression), optional call parentheses and `!` zero-argument invocation, basic `+`/`-`/`*` arithmetic, and returning a module table (`{ :fn }` shorthand and `{ fn: (x) -> ... }`).
 - **Concept Exercise Idea**: *Lucian's Luscious Lasagna* (existing story: `lucians-luscious-lasagna`) -- implement lasagna preparation and baking time functions exported from a MoonScript module table.
 
-### `numbers`
+### `numbers` ✅
 
 - **Prerequisites**: `basics`
 - **Teaches**: Lua 5.5 64-bit integers vs double-precision floats (`math.type`), `/` float division vs `//` floor division, `%` modulo, `^` exponentiation, hexadecimal literals (`0x...`), bitwise operators (`&`, `|`, `~` binary XOR and unary NOT, `<<`, `>>`), compound update assignments (`+=`, `-=`, `*=`, `/=`, `//=`, `%=`, `&=`, `|=`, `<<=`, `>>=`), and core `math` functions (`abs`, `floor`, `ceil`, `min`, `max`, `sqrt`, `huge`, `maxinteger`).

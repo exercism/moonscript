@@ -43,6 +43,18 @@
         ],
         "prerequisites": [],
         "status": "wip"
+      },
+      {
+        "slug": "freelancer-rates",
+        "name": "Freelancer Rates",
+        "uuid": "33d4b647-6f31-481c-937d-31ee3a3f37aa",
+        "concepts": [
+          "numbers"
+        ],
+        "prerequisites": [
+          "basics"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1070,6 +1082,11 @@
       "uuid": "b11a85df-b2e0-467b-b172-b2b84b9f7e13",
       "slug": "basics",
       "name": "Basics"
+    },
+    {
+      "uuid": "16456b52-a043-41db-9ecd-aa412b738c2a",
+      "slug": "numbers",
+      "name": "Numbers"
     }
   ],
   "key_features": [

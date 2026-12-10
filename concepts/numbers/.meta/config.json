@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn MoonScript and Lua 5.5 numbers, including integers vs. floats, division operators, compound updates, bitwise operations, and the math library."
+}

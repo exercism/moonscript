@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://moonscript.org/reference/#the_language/loops",
+    "description": "Official MoonScript Language Reference section on for loops, while loops, and continue."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#3.3.4",
+    "description": "Lua 5.5 Reference Manual section on control structures (while and break)."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#3.3.5",
+    "description": "Lua 5.5 Reference Manual section on the numeric for statement and read-only control variables."
+  }
+]

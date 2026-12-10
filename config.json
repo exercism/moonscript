@@ -1156,6 +1156,11 @@
       "uuid": "b692a1ed-c225-4846-909d-82499ef92bd9",
       "slug": "sequences",
       "name": "Sequences"
+    },
+    {
+      "uuid": "59d0f3a9-414a-4bc7-935b-0520ed937cdb",
+      "slug": "loops",
+      "name": "Loops"
     }
   ],
   "key_features": [

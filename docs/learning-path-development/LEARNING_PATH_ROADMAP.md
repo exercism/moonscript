@@ -159,7 +159,7 @@ This branch covers Lua's unified table data structure through MoonScript's seque
 - **Teaches**: Key-value table literals (`key: value`, `:var` variable punning, `[expr]: value` computed keys, brace-free key-value lines), `.key` vs `[key]` access, deleting keys by assigning `nil` (and why `nil` cannot be stored in a table), checking arbitrary table emptiness safely with `next(t) == nil`, nested tables, and Lua's unified sequence-and-map table model.
 - **Concept Exercise Idea**: *High Score Board* (existing story: `high-score-board`) -- manage player score records using `:var` punning, computed keys, `nil` key removal, and `next` emptiness checks.
 
-### `list-comprehensions`
+### `list-comprehensions` ✅
 
 - **Prerequisites**: `loops`
 - **Teaches**: `[expr for item in *seq]`, numeric `[expr for i = start, stop, step]`, filtering with `when`, nested multi-`for` comprehensions, and preferring list comprehensions over imperative accumulation loops.

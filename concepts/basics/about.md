@@ -33,7 +33,7 @@ width, height = 640, 480
 width, height = height, width -- swaps width and height
 ```
 
-MoonScript code follows two naming conventions for bindings:
+On this track, bindings follow two naming conventions:
 
 - `snake_case` for variables and functions (`grid_width`, `total_cost`).
 - `SCREAMING_SNAKE_CASE` for module-level constants (`MAX_RETRIES`, `BASE_FEE`).
@@ -85,7 +85,7 @@ Division (`/` and `//`), modulo (`%`), exponentiation (`^`), Lua 5.5 integers ve
 Functions in MoonScript are first-class values, meaning they can be stored in variables and tables just like numbers.
 You write a function literal with the thin arrow `->`.
 Parameters are enclosed in parentheses before `->`.
-When a function takes no arguments, idiomatic MoonScript omits the empty parameter list:
+When a function takes no arguments, the empty `()` parameter list is optional (both `() -> 100` and `-> 100` are valid MoonScript) and omitted by convention on this track:
 
 ```moonscript
 -- Idiomatic zero-argument function
@@ -140,8 +140,8 @@ When an intermediate variable is unnecessary, returning the expression directly 
 
 MoonScript gives you concise ways to invoke functions depending on how many arguments they take:
 
-- **Zero arguments**: Append `!` directly to the function name (`default_zoom!`).
-  Empty parentheses (`default_zoom()`) also work, though `!` is preferred in idiomatic MoonScript.
+- **Zero arguments**: Append `!` directly to the function name (`default_zoom!`) or use empty parentheses (`default_zoom()`).
+  Both forms compile to the same Lua call, and this track prefers `!` by convention.
   Writing `default_zoom` by itself without `!` or `()` refers to the function value rather than calling it.
 - **One or more arguments**: Either attach parentheses directly to the function name (`perimeter(10, 5)`) or omit the parentheses and separate the function name from its comma-separated arguments with a space (`perimeter 10, 5`).
 
@@ -175,7 +175,7 @@ Two whitespace and precedence rules are worth keeping in mind when omitting call
 ## Returning a module table
 
 Every `.moon` file compiles into a Lua module whose final expression becomes the module's return value when another file loads it.
-To expose multiple functions or constants to callers and test suites, end the file with a **table** literal (`{ ... }`), which stores named entries as `name: value` pairs.
+A module can return any expression (such as a table, a class, or a single function); on this track, modules that expose multiple functions or constants return a **table** literal (`{ ... }`), which stores named entries as `name: value` pairs.
 
 There are two idiomatic module layout styles in MoonScript.
 

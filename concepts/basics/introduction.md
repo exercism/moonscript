@@ -3,7 +3,7 @@
 MoonScript is a dynamic language that compiles to Lua.
 It is expression-oriented, meaning most code constructs evaluate to a value.
 Instead of curly braces or `end` keywords, MoonScript uses **significant whitespace** -- line breaks and consistent indentation -- to group blocks of code.
-The language accepts any consistent indentation width; by convention, this track uses 2 spaces per indentation level.
+The language accepts any consistent indentation (spaces or tabs); by convention, this track uses 2 spaces per indentation level and avoids tabs.
 
 ## Comments and variables
 
@@ -34,7 +34,8 @@ remaining = 100 - subtotal -- 65
 ## Functions and implicit returns
 
 Functions are values created with the thin arrow `->` and assigned to variables.
-List any parameters inside parentheses before `->`, or omit the parentheses completely when a function takes no arguments.
+List any parameters inside parentheses before `->`.
+When a function takes no arguments, the empty `()` parameter list is optional in MoonScript and omitted by convention on this track.
 For a multi-line function, indent its body on the lines below `->`.
 
 MoonScript functions **implicitly return** the value of the last expression evaluated in their body -- no `return` keyword is needed.
@@ -57,7 +58,7 @@ framed_width = (content_width, border_width) ->
 
 ## Calling functions
 
-Call a zero-argument function by placing `!` right after its name (`default_margin!`), which is preferred over empty parentheses (`default_margin()`).
+Call a zero-argument function by placing `!` right after its name (`default_margin!`) or by using empty parentheses (`default_margin()`); this track prefers `!`.
 When passing arguments, you can attach parentheses directly to the function name with no space in between, as in `framed_width(120, 4)`.
 Alternatively, omit the parentheses and separate the function name from its arguments with a space, as in `framed_width 120, 4`.
 

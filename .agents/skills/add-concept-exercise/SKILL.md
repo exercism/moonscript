@@ -33,7 +33,8 @@ A novel story works too, but the exercise will need an icon eventually (see "Fol
 1. Verify that `concepts/<concept-slug>/` exists and is registered in `config.json`.
    If it does not exist, stop and suggest running the `create-concept-docs` skill first.
 2. Read `docs/learning-path-development/LEARNING_PATH_ROADMAP.md` and the target concept's `concepts/<concept-slug>/introduction.md` and `about.md` before writing anything.
-3. Read [docs/track_topics/moonscript-conventions.md](../../../docs/track_topics/moonscript-conventions.md), [docs/track_topics/validation.md](../../../docs/track_topics/validation.md), and [STYLE.md](../../../STYLE.md).
+3. Read [docs/track_topics/moonscript-conventions.md][moonscript-conventions], [docs/track_topics/validation.md][validation], and [STYLE.md][style].
+   In instructions and hints prose, distinguish MoonScript language rules from track conventions, checking the [MoonScript Language Reference][moonscript-reference] whenever in doubt.
 4. Treat `concepts/<concept-slug>/` as fixed unless the user instructs you to edit it.
    `introduction.md` is concise for the exercise while `about.md` is the full post-exercise reference, so they are intentionally different.
 
@@ -268,3 +269,8 @@ When creating a PR for a new concept exercise, add these labels to the PR:
 - `x:module/concept-exercise`
 - `x:type/content`
 - `x:rep/large`
+
+[moonscript-conventions]: ../../../docs/track_topics/moonscript-conventions.md
+[validation]: ../../../docs/track_topics/validation.md
+[style]: ../../../STYLE.md
+[moonscript-reference]: https://moonscript.org/reference/

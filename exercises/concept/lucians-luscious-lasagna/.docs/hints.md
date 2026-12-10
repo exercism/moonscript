@@ -11,7 +11,7 @@
 ## 1. Define the expected oven time in minutes
 
 - Consider binding the cookbook's expected baking duration to a local `SCREAMING_SNAKE_CASE` constant first so the number's meaning is self-documenting.
-- Define a zero-argument function with `->`, omitting empty parentheses before the arrow.
+- Define a zero-argument function with `->` (empty parentheses `()` before the arrow are optional in MoonScript and omitted by track convention).
 - Remember to include `:expected_minutes_in_oven` in the module table returned on the last line of the file.
 
 ## 2. Calculate the remaining oven time in minutes

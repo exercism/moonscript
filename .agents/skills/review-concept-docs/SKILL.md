@@ -65,7 +65,8 @@ Look for issues in four categories:
 3. **Hard-to-read sentences and style**:
    - Long, dense, or multi-clause sentences that are difficult to parse on a first read.
    - Unclear pronouns, jargon without context, or awkward phrasing.
-   - Sentences or examples that break the repository's conventions ([AGENTS.md](../../../AGENTS.md), [STYLE.md](../../../STYLE.md)): multiple sentences combined onto one line, missing blank lines around headings/lists, non-2-space code indentation, or inconsistent identifier casing (`snake_case` / `SCREAMING_SNAKE_CASE` / `PascalCase`).
+   - Sentences that present a track style convention ([STYLE.md][style], [moonscript-conventions.md][moonscript-conventions]) as a MoonScript language rule -- check the [MoonScript Language Reference][moonscript-reference] when in doubt.
+   - Sentences or examples that break the repository's conventions ([AGENTS.md][agents], [STYLE.md][style]): multiple sentences combined onto one line, missing blank lines around headings/lists, non-2-space code indentation, or inconsistent identifier casing (`snake_case` / `SCREAMING_SNAKE_CASE` / `PascalCase`).
 4. **Too much information**:
    - Whether the concept introduces too many MoonScript syntax forms, library functions, or distinct mental models for one concept and exercise.
    - Flag where the cognitive load feels overwhelming for a junior developer learning MoonScript, and note whether parts of it might belong in a separate concept or be deferred from `introduction.md` to `about.md`.
@@ -82,3 +83,8 @@ Organize your report clearly by document (`introduction.md` first, then `about.m
 
 For every finding, include a concrete suggested edit or rewrite in the report (without modifying any files unless the user asks you to apply the changes).
 If a document has no issues in a category, state that explicitly.
+
+[agents]: ../../../AGENTS.md
+[style]: ../../../STYLE.md
+[moonscript-conventions]: ../../../docs/track_topics/moonscript-conventions.md
+[moonscript-reference]: https://moonscript.org/reference/

@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn how bytes differ from codepoints, and how to count, inspect, slice, and build Unicode text with the utf8 library."
+}

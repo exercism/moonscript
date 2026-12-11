@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#6.6",
+    "description": "Lua 5.5 Reference Manual section on UTF-8 support."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#pdf-utf8.offset",
+    "description": "Lua 5.5 Reference Manual entry for utf8.offset."
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/UTF-8",
+    "description": "Overview of how UTF-8 encodes codepoints as bytes."
+  }
+]

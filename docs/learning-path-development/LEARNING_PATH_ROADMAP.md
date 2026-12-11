@@ -243,7 +243,7 @@ This branch introduces MoonScript's class system, `with` blocks, inheritance, op
 
 This branch covers UTF-8 Unicode handling, formatted strings, Lua's built-in pattern matcher, and full grammar parsing with LPeg.
 
-### `utf8-strings`
+### `utf8-strings` ✅
 
 - **Prerequisites**: `strings`, `loops`
 - **Teaches**: Byte strings vs UTF-8 codepoints (why `#str`, `string.sub`, and `string.reverse` operate on raw bytes), and Lua 5.5's `utf8` library (`utf8.len`, `utf8.codes`, `utf8.codepoint`, `utf8.char`, `utf8.charpattern`, and Lua 5.5's two-value `utf8.offset` returning start and final byte positions).

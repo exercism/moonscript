@@ -68,7 +68,7 @@ shout.hello  -- "HELLO!"
 When you assign to a key that the table does not have, Lua looks at `__newindex`.
 If it is a function, Lua calls it with the table, the key, and the value, instead of storing anything.
 Assigning to a key that already exists does not call it.
-`__newindex` can also be a table, which `about.md` describes.
+`__newindex` can also be a table, but you will not need that here.
 
 To store a value from inside `__newindex`, use `rawset(table, key, value)`, which writes to the table and ignores the metatable.
 A plain `tbl[key] = value` would call `__newindex` again, forever:

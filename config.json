@@ -347,6 +347,19 @@
           "modules-and-imports"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "read-only-schema",
+        "name": "Read-Only Schema",
+        "uuid": "e6fb6162-250f-4a0c-ac77-02a75182adbf",
+        "concepts": [
+          "metatables"
+        ],
+        "prerequisites": [
+          "class-metamethods",
+          "inheritance"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

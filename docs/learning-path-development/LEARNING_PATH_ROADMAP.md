@@ -45,7 +45,7 @@ flowchart TD
 
     kv_tables --> destructuring["destructuring"]
     functions --> destructuring
-    functions --> closures["closures-and-backcalls"]
+    functions --> closures["closures"]
     list_comp --> closures
 
     functions --> scope["lexical-scope"]
@@ -94,7 +94,7 @@ This trunk establishes MoonScript's whitespace-significant, expression-oriented 
 ### `numbers` ✅
 
 - **Prerequisites**: `basics`
-- **Teaches**: Lua 5.5 64-bit integers vs double-precision floats (`math.type`), `/` float division vs `//` floor division, `%` modulo, `^` exponentiation, hexadecimal literals (`0x...`), bitwise operators (`&`, `|`, `~` binary XOR and unary NOT, `<<`, `>>`), compound update assignments (`+=`, `-=`, `*=`, `/=`, `//=`, `%=`, `&=`, `|=`, `<<=`, `>>=`), and core `math` functions (`abs`, `floor`, `ceil`, `min`, `max`, `sqrt`, `huge`, `maxinteger`).
+- **Teaches**: Lua 5.5 64-bit integers vs double-precision floats (`math.type`), `/` float division vs `//` floor division, `%` modulo, `^` exponentiation, hexadecimal literals (`0x...`), bitwise operators (`&`, `|`, unary `~` bitwise NOT, `<<`, `>>`), compound update assignments (`+=`, `-=`, `*=`, `/=`, `%=`, `&=`, `|=`, `<<=`, `>>=`), and core `math` functions (`abs`, `floor`, `ceil`, `min`, `max`, `sqrt`, `huge`, `maxinteger`).
 - **Concept Exercise Idea**: *Freelancer Rates* (existing story: `freelancer-rates`) -- compute daily rates, discounted monthly billing, and project budgets using float and floor division, compound update operators, and `math` helpers.
 
 ### `booleans` ✅
@@ -174,14 +174,14 @@ This branch covers Lua's unified table data structure through MoonScript's seque
 ### `destructuring`
 
 - **Prerequisites**: `key-value-tables`, `functions`
-- **Teaches**: Key-value and sequence destructuring (`{:name, :role} = record`, `{name: alias} = record`, `{first, second} = items`), nested destructuring and default values (`{port: port = 8080}`), MoonScript 0.7+ mixed destructuring in multiple assignment (`ok, {:payload} = call!`), and MoonScript 0.7+ function parameter destructuring (`configure = (name, {:host, :port}, retries = 3) ->`).
+- **Teaches**: Key-value and sequence destructuring (`{:name, :role} = record`, `{name: alias} = record`, `{first, second} = items`), nested destructuring, MoonScript 0.7+ mixed destructuring in multiple assignment (`ok, {:payload} = call!`), and MoonScript 0.7+ function parameter destructuring with default parameter values (`configure = (name, {:host, :port}, retries = 3) ->`).
 - **Concept Exercise Idea**: *Config Unpacker* (new story) -- extract nested service options with defaults, unpack multi-return status and payload tuples, and accept destructured option tables directly in function parameter lists.
 
-### `closures-and-backcalls`
+### `closures`
 
 - **Prerequisites**: `functions`, `list-comprehensions`
-- **Teaches**: First-class functions, lexical closures capturing mutable upvalues, higher-order comparator and predicate functions (`table.sort`), and MoonScript backcalls (`<-` and `<=`) for flattening nested callback pipelines.
-- **Concept Exercise Idea**: *Pipeline Filter* (new story) -- compose stateful predicate and comparator closures and flatten multi-step callback pipelines using `<-` backcalls.
+- **Teaches**: First-class functions, lexical closures capturing mutable upvalues, returning functions from functions (factories and stateful helpers), higher-order comparator and predicate functions (`table.sort`), and passing inline `->` callbacks without parentheses.
+- **Concept Exercise Idea**: *Pipeline Filter* (new story) -- compose stateful predicate, transform, and comparator closures and chain higher-order pipeline helpers.
 
 ## Branch 3: Scope, Modules, and Coroutines
 
@@ -190,7 +190,7 @@ This branch covers MoonScript's lexical scoping safeguards, module organization,
 ### `lexical-scope`
 
 - **Prerequisites**: `functions`
-- **Teaches**: MoonScript's local-by-default rule and the outer-variable reassignment gotcha, explicit `local` declarations (`local x`, `local *`, `local ^`) for deliberate shadowing and mutual recursion, the `using` clause (`(x) using nil ->`, `using allowed`) to prevent accidental upvalue mutation, standalone `do ...` block expressions, and `export` (alongside Lua 5.5's reserved `global` keyword and why returning module tables is preferred over globals).
+- **Teaches**: MoonScript's local-by-default rule and the outer-variable reassignment gotcha, explicit `local` declarations (`local x`, `local *`, `local ^`) for deliberate shadowing and mutual recursion, the `using` clause (`(x using nil) ->`, `(x using allowed) ->`) to prevent accidental upvalue mutation, standalone `do ...` block expressions, and `export` (alongside Lua 5.5's reserved `global` keyword and why returning module tables is preferred over globals).
 - **Concept Exercise Idea**: *Scope Guard* (new story) -- isolate state from outer-scope shadowing hazards using `local`, `using` clauses, mutually recursive local helpers, and `do` block expressions.
 
 ### `modules-and-imports`
@@ -201,7 +201,7 @@ This branch covers MoonScript's lexical scoping safeguards, module organization,
 
 ### `coroutines`
 
-- **Prerequisites**: `iterators`, `closures-and-backcalls`
+- **Prerequisites**: `iterators`, `closures`
 - **Teaches**: Cooperative multitasking and demand-driven generators with `coroutine.create`, `coroutine.resume`, `coroutine.yield`, `coroutine.wrap` (integrating directly with `for ... in`), `coroutine.status`, `coroutine.isyieldable`, and `coroutine.close`.
 - **Concept Exercise Idea**: *Take-a-Number* (existing story: `take-a-number`, adapted for coroutines) -- build a stateful ticket-dispenser state machine and lazy sequence generator using `coroutine.create`, `yield`, `resume`, and `wrap`.
 
@@ -212,7 +212,7 @@ This branch introduces MoonScript's class system, `with` blocks, inheritance, op
 ### `classes`
 
 - **Prerequisites**: `destructuring`
-- **Teaches**: `class Name`, calling a class directly to instantiate without a `new` keyword (`Name(args)` / `Name!`), the `new` constructor with `@param` auto-assignment and MoonScript 0.7+ `({:@x, :@y}) =>` parameter destructuring, `@` (`self`) instance fields, `=>` fat-arrow methods and `\` method calls, `@@` (`self.__class` and `@@prop`), bound method stubs (`cb = obj\method`), and `local` private class-scoped state inside `class` bodies.
+- **Teaches**: `class Name`, calling a class directly to instantiate without a `new` keyword (`Name(args)` / `Name!`), the `new` constructor with `@param` auto-assignment and MoonScript 0.7+ `({x: @x, y: @y}) =>` parameter destructuring, `@` (`self`) instance fields, `=>` fat-arrow methods and `\` method calls, `@@` (`self.__class` and `@@prop`), bound method stubs (`cb = obj\method`), and `local` private class-scoped state inside `class` bodies.
 - **Concept Exercise Idea**: *Elon's Toys* (existing story: `elons-toys`) -- model remote-controlled cars with constructor auto-assignment, encapsulated state, `=>` methods, and bound method callbacks.
 
 ### `with-statement`
@@ -263,7 +263,7 @@ This branch covers UTF-8 Unicode handling, formatted strings, Lua's built-in pat
 
 ### `lpeg-parsing`
 
-- **Prerequisites**: `lua-patterns`, `modules-and-imports`, `closures-and-backcalls`
+- **Prerequisites**: `lua-patterns`, `modules-and-imports`, `closures`
 - **Teaches**: Parsing Expression Grammars with bundled `lpeg`: primitives (`P`, `S`, `R`, `B`), combinators (`*` sequence, `+` ordered choice, `-` difference, `^` repetition, `#` lookahead), captures (`C`, `Ct`, `Cf`, `Cg`, `Cc`, `/`), recursive grammars (`lpeg.V`), and declarative `re` syntax.
 - **Concept Exercise Idea**: *Expression Parser* (new story) -- parse structured query filters and parenthesized expressions into AST tables using `lpeg` combinators and recursive grammars.
 

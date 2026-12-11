@@ -1316,6 +1316,11 @@
       "uuid": "29e96274-7a4c-4036-979f-25ff694161bb",
       "slug": "iterators",
       "name": "Iterators"
+    },
+    {
+      "uuid": "3d92b5c9-3ed7-4bc5-81ae-851569f4b8a1",
+      "slug": "closures",
+      "name": "Closures"
     }
   ],
   "key_features": [

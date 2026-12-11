@@ -206,6 +206,19 @@
           "functions"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "windowed-stream",
+        "name": "Windowed Stream",
+        "uuid": "b638f97d-0be3-47b1-96ba-a901192a6d43",
+        "concepts": [
+          "iterators"
+        ],
+        "prerequisites": [
+          "table-comprehensions",
+          "functions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "read_only_schema.moon"
+    ],
+    "test": [
+      "read_only_schema_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Use metatables to build tables with default values, computed values, checked writes, and read-only views."
+}

@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn to use metatables directly: fallback values with __index, intercepted writes with __newindex, the raw functions, and read-only proxy tables."
+}

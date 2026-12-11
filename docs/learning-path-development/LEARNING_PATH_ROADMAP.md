@@ -177,7 +177,7 @@ This branch covers Lua's unified table data structure through MoonScript's seque
 - **Teaches**: Key-value and sequence destructuring (`{:name, :role} = record`, `{name: alias} = record`, `{first, second} = items`), nested destructuring, MoonScript 0.7+ mixed destructuring in multiple assignment (`ok, {:payload} = call!`), and MoonScript 0.7+ function parameter destructuring with default parameter values (`configure = (name, {:host, :port}, retries = 3) ->`).
 - **Concept Exercise Idea**: *Config Unpacker* (new story) -- extract nested service options with defaults, unpack multi-return status and payload tuples, and accept destructured option tables directly in function parameter lists.
 
-### `closures`
+### `closures` ✅
 
 - **Prerequisites**: `functions`, `list-comprehensions`
 - **Teaches**: First-class functions, lexical closures capturing mutable upvalues, returning functions from functions (factories and stateful helpers), higher-order comparator and predicate functions (`table.sort`), and passing inline `->` callbacks without parentheses.

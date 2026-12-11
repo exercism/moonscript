@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://moonscript.org/reference/#the-language/function-literals",
+    "description": "Official MoonScript Language Reference section on function literals and calling functions."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#3.4.11",
+    "description": "Lua 5.5 Reference Manual section on function definitions and closures."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#pdf-table.sort",
+    "description": "Lua 5.5 Reference Manual entry for table.sort and its comparator requirements."
+  }
+]

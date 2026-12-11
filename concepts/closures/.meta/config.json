@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn first-class functions, lexical closures over mutable upvalues, function factories, comparators for table.sort, and inline callbacks in MoonScript."
+}

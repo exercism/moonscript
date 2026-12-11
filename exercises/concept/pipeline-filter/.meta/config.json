@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "pipeline_filter.moon"
+    ],
+    "test": [
+      "pipeline_filter_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Use closures to build stateful predicates, transform pipelines, comparators, and callbacks."
+}

@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "request_builder.moon"
+    ],
+    "test": [
+      "request_builder_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Use with blocks to configure request tables and builder objects concisely."
+}

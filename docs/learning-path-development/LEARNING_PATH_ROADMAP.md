@@ -215,7 +215,7 @@ This branch introduces MoonScript's class system, `with` blocks, inheritance, op
 - **Teaches**: `class Name`, calling a class directly to instantiate without a `new` keyword (`Name(args)` / `Name!`), the `new` constructor with `@param` auto-assignment and MoonScript 0.7+ `({x: @x, y: @y}) =>` parameter destructuring, `@` (`self`) instance fields, `=>` fat-arrow methods and `\` method calls, `@@` (`self.__class` and `@@prop`), bound method stubs (`cb = obj\method`), and `local` private class-scoped state inside `class` bodies.
 - **Concept Exercise Idea**: *Elon's Toys* (existing story: `elons-toys`) -- model remote-controlled cars with constructor auto-assignment, encapsulated state, `=>` methods, and bound method callbacks.
 
-### `with-statement`
+### `with-statement` ✅
 
 - **Prerequisites**: `classes`
 - **Teaches**: `with expr` blocks on plain tables and class instances, implicit receiver `.field` access and `\method!` calls, inline variable binding (`with item = Builder!`), and `with` returning its target expression for fluent configuration.

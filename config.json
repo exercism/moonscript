@@ -181,6 +181,19 @@
           "key-value-tables"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "logs-logs-logs",
+        "name": "Logs, Logs, Logs!",
+        "uuid": "bf0d25a6-55f8-49a2-8084-ba0c27b9f22f",
+        "concepts": [
+          "string-formatting"
+        ],
+        "prerequisites": [
+          "strings",
+          "numbers"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

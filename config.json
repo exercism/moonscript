@@ -1442,6 +1442,11 @@
       "uuid": "2c13d6a3-2b2f-4169-89e8-257c223d91bf",
       "slug": "coroutines",
       "name": "Coroutines"
+    },
+    {
+      "uuid": "62ef9e99-7a72-4171-983a-921e9ada3a88",
+      "slug": "inheritance",
+      "name": "Inheritance"
     }
   ],
   "key_features": [

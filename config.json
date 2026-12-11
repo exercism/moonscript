@@ -1476,6 +1476,11 @@
       "uuid": "586edf0b-9b57-48ba-8ff0-a8496723a643",
       "slug": "class-metamethods",
       "name": "Class Metamethods"
+    },
+    {
+      "uuid": "8117d7b0-b4e5-49c7-8b40-fff769d9c108",
+      "slug": "date-and-time",
+      "name": "Date and Time"
     }
   ],
   "key_features": [

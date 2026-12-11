@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn to work with timestamps, format and take apart dates with os.date, and handle time zones with the tz library."
+}

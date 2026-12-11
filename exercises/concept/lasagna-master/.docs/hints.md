@@ -32,4 +32,4 @@
 
 [lua-select]: https://www.lua.org/manual/5.5/manual.html#pdf-select
 [lua-table-unpack]: https://www.lua.org/manual/5.5/manual.html#pdf-table.unpack
-[moonscript-functions]: https://moonscript.org/reference/#the_language/function_literals
+[moonscript-functions]: https://moonscript.org/reference/#the-language/function-literals

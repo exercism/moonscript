@@ -25,6 +25,6 @@
 - A `do` block evaluates to its final expression, so the last line inside `do` can be a `->` function literal that updates `counter` and returns `"GUARD-#{counter}"`.
 - See the [MoonScript `do` reference][do-ref] for more examples.
 
-[scoping-ref]: https://moonscript.org/reference/#the_language/assignment/scoping
-[using-ref]: https://moonscript.org/reference/#the_language/assignment/using_clause
-[do-ref]: https://moonscript.org/reference/#the_language/do
+[scoping-ref]: https://moonscript.org/reference/#the-language/assignment
+[using-ref]: https://moonscript.org/reference/#the-language/the-using-clause-controlling-destructive-assignment
+[do-ref]: https://moonscript.org/reference/#the-language/do

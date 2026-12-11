@@ -45,4 +45,4 @@
 [lua-table-move]: https://www.lua.org/manual/5.5/manual.html#pdf-table.move
 [lua-table-sort]: https://www.lua.org/manual/5.5/manual.html#pdf-table.sort
 [lua-table-concat]: https://www.lua.org/manual/5.5/manual.html#pdf-table.concat
-[moonscript-slicing]: https://moonscript.org/reference/#the_language/comprehensions/slicing
+[moonscript-slicing]: https://moonscript.org/reference/#the-language/comprehensions/slicing

@@ -31,5 +31,5 @@
 - Use a `while` loop that keeps advancing a day index as long as there are days left in `items` and the cumulative total is still below `target`.
 - See the [MoonScript loops reference][moonscript-loops] and the [Lua 5.5 control structures manual][lua-while] for details.
 
-[moonscript-loops]: https://moonscript.org/reference/#the_language/loops
+[moonscript-loops]: https://moonscript.org/reference/#the-language/for-loop
 [lua-while]: https://www.lua.org/manual/5.5/manual.html#3.3.4

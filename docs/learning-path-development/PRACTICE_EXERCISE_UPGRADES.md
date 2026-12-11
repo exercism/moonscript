@@ -22,7 +22,6 @@ An audit of the 126 active `.meta/example.moon` files against the 30 roadmap con
    - `moon-utilities`: all 6 difficulty <= 6 exercises only import `fold` (0 use `defaultbl`, `copy`, `extend`, `mixin`, `moon.type`, or `is_instance_of`).
    - `penlight`: all 5 difficulty <= 6 exercises only use `pl.List` (0 use `pl.Set` or `pl.tablex`).
    - `lexical-scope`: 0 exercises use `using` clauses or standalone `do` block expressions.
-   - `closures-and-backcalls`: 0 exercises use `<-` or `<=` backcalls.
    - `error-handling`: 0 exercises use `pcall` or `xpcall`.
 
 ## Planned `.meta/example.moon` Upgrades
@@ -87,8 +86,6 @@ Currently practiced in **2** exercises (`reverse-string`, difficulty 3; `micro-b
   - **`anagram`** (difficulty 3) or **`sublist`** (difficulty 4): Use `pl.tablex` (`count_map`, `deepcompare`, or `sub`) for concise structural table comparison.
 - **`lexical-scope` (`using` and `do`)**:
   - **`luhn`** (difficulty 4) or **`isbn-verifier`** (difficulty 4): Annotate pure inner helper functions with `using nil` to demonstrate preventing accidental outer-variable shadowing, and use a `do` block expression where an isolated intermediate computation clarifies scope.
-- **`closures-and-backcalls` (`<-` backcalls)**:
-  - **`list-ops`** (difficulty 4) or **`strain`** (difficulty 2): Showcase a `<-` backcall in a higher-order helper composition (for example, chaining custom `filter` / `map` callbacks without nested parentheses).
 - **`error-handling` (`pcall`)**:
   - **`wordy`** (difficulty 6) or **`forth`** (difficulty 8) / **`isbn-verifier`** (difficulty 4): Use `pcall` only if wrapping a fallible internal parser step genuinely simplifies error normalization; otherwise keep `pcall` focused in the `error-handling` concept exercise (*Calculator Conundrum*), since `problem-specifications` tests generally assert uncaught errors raised by student code.
 
@@ -102,7 +99,7 @@ When implementing these upgrades later:
 - [ ] Upgrade `lpeg-parsing` examples (`matching-brackets`, plus `run-length-encoding` or `markdown`) after adding `lpeg` to CI workflows, and run `bin/verify-exercises`.
 - [ ] Upgrade `iterators` and `coroutines` examples (`prime-factors`, `collatz-conjecture` or `pascals-triangle`, `flatten-array`, `binary-search-tree`) and run `bin/verify-exercises`.
 - [ ] Upgrade `utf8-strings` example (`micro-blog`) and run `bin/verify-exercises`.
-- [ ] Upgrade sub-feature examples (`robot-simulator`, `grade-school`, `pangram`, `anagram` or `sublist`, `luhn` or `isbn-verifier`, `list-ops` or `strain`) and run `bin/verify-exercises`.
+- [ ] Upgrade sub-feature examples (`robot-simulator`, `grade-school`, `pangram`, `anagram` or `sublist`, `luhn` or `isbn-verifier`) and run `bin/verify-exercises`.
 - [ ] Record the resulting `practices` mappings in `config.json` once the corresponding concepts and concept exercises exist.
 
 [roadmap]: ./LEARNING_PATH_ROADMAP.md

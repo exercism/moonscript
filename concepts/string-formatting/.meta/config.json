@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn string.format specifiers and alignment flags, tostring, and base-2 through base-36 parsing with tonumber."
+}

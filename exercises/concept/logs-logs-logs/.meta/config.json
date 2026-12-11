@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "logs_logs_logs.moon"
+    ],
+    "test": [
+      "logs_logs_logs_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Learn string.format specifiers, width and alignment flags, and tonumber base parsing by formatting and decoding diagnostic logs."
+}

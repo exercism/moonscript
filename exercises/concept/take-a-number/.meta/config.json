@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "take_a_number.moon"
+    ],
+    "test": [
+      "take_a_number_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Use coroutines to build ticket generators and a ticket-dispenser state machine."
+}

@@ -297,6 +297,19 @@
           "loops"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "take-a-number",
+        "name": "Take-A-Number",
+        "uuid": "ced963ae-27e7-4c5d-817f-ec0b1337614b",
+        "concepts": [
+          "coroutines"
+        ],
+        "prerequisites": [
+          "iterators",
+          "closures"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "tag_catalog.moon"
+    ],
+    "test": [
+      "tag_catalog_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Use Penlight's List, Set, and tablex to work with the items, tags, and metadata of a shop catalog."
+}

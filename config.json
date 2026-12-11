@@ -385,6 +385,20 @@
           "metatables"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "tag-catalog",
+        "name": "Tag Catalog",
+        "uuid": "263c2ce5-4651-4c89-bb1a-25369761235f",
+        "concepts": [
+          "penlight"
+        ],
+        "prerequisites": [
+          "modules-and-imports",
+          "list-comprehensions",
+          "classes"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

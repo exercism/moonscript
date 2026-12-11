@@ -68,9 +68,11 @@ flowchart TD
     strings --> patterns["lua-patterns"]
     loops --> patterns
     kv_tables --> patterns
-    patterns --> lpeg["lpeg-parsing"]
-    modules --> lpeg
-    closures --> lpeg
+    patterns --> re_parsing["re-parsing"]
+    modules --> re_parsing
+    re_parsing --> lpeg_patterns["lpeg-patterns"]
+    lpeg_patterns --> lpeg_captures["lpeg-captures"]
+    closures --> lpeg_captures
 
     formatting --> date_time["date-and-time"]
     modules --> date_time
@@ -241,7 +243,7 @@ This branch introduces MoonScript's class system, `with` blocks, inheritance, op
 
 ## Branch 5: Text, Unicode, Formatting, and Parsing
 
-This branch covers UTF-8 Unicode handling, formatted strings, Lua's built-in pattern matcher, and full grammar parsing with LPeg.
+This branch covers UTF-8 Unicode handling, formatted strings, Lua's built-in pattern matcher, declarative grammar parsing with the `re` module, and LPeg pattern matching, captures, and grammars.
 
 ### `utf8-strings` ✅
 
@@ -261,11 +263,23 @@ This branch covers UTF-8 Unicode handling, formatted strings, Lua's built-in pat
 - **Teaches**: `string.find`, `string.match`, `string.gmatch`, `string.gsub` (with string, table, and function replacements), character classes (`%a`, `%d`, `%s`, `%w`, `%p`, uppercase complements, `[set]`), quantifiers (`*`, `+`, `-` non-greedy, `?`), anchors (`^`, `$`), captures and position captures `()`, `%bxy` balanced delimiters, `%f[set]` frontier patterns, and key differences from PCRE regular expressions.
 - **Concept Exercise Idea**: *Parsing Log Files* (existing story: `parsing-log-files`) -- validate record prefixes, extract fields, match balanced bracket tags, and redact tokens using Lua patterns.
 
-### `lpeg-parsing`
+### `re-parsing`
 
-- **Prerequisites**: `lua-patterns`, `modules-and-imports`, `closures`
-- **Teaches**: Parsing Expression Grammars with bundled `lpeg`: primitives (`P`, `S`, `R`, `B`), combinators (`*` sequence, `+` ordered choice, `-` difference, `^` repetition, `#` lookahead), captures (`C`, `Ct`, `Cf`, `Cg`, `Cc`, `/`), recursive grammars (`lpeg.V`), and declarative `re` syntax.
-- **Concept Exercise Idea**: *Expression Parser* (new story) -- parse structured query filters and parenthesized expressions into AST tables using `lpeg` combinators and recursive grammars.
+- **Prerequisites**: `lua-patterns`, `modules-and-imports`
+- **Teaches**: The bundled `re` module (`require 're'`) for Parsing Expression Grammars written as text: `re.match`, `re.find`, `re.gsub`, and `re.compile`, the pattern syntax (literals, `[sets]`, `.`, `*`/`+`/`?`/`{n,m}` repetition, ordered choice `/`, predicates `&` and `!`, named rules and `<name>` references), captures (`( )`, `{ }`, `{: :}`, `{~ ~}`, `->` with a string, table, or function, `=>`, `~>`), definitions tables for passing in functions and named patterns, and how PEG semantics differ from Lua patterns (ordered choice, no backtracking into a completed choice, recursion for nested structures).
+- **Concept Exercise Idea**: *Config Reader* (new story) -- parse `key = value` lines, sections, and comments into nested tables using `re` grammars, captures, and a definitions table.
+
+### `lpeg-patterns`
+
+- **Prerequisites**: `re-parsing`
+- **Teaches**: Matching with bundled `lpeg` and no captures: primitives (`P` for strings, counts, and booleans, `S`, `R`, `B`), combinators (`*` sequence, `+` ordered choice, `-` difference, `^` repetition including `^-n`, `#` and `-patt` predicates), operator precedence pitfalls, `lpeg.match` (including the init position and its return of the end position), `lpeg.locale`, `lpeg.type`, and how each `re` construct maps to its `lpeg` function.
+- **Concept Exercise Idea**: *Token Checker* (new story) -- validate identifiers, numbers, and delimited tokens with `lpeg` primitives and combinators, anchoring with `* -1` and reporting match positions.
+
+### `lpeg-captures`
+
+- **Prerequisites**: `lpeg-patterns`, `closures`
+- **Teaches**: Building values with `lpeg` captures (`C`, `Ct`, `Cg`, `Cc`, `Cp`, `Cs`, `Cf`, and `/` with a function, table, or string), and recursive grammars (`lpeg.V` and grammar tables) that fold results into nested tables.
+- **Concept Exercise Idea**: *Expression Parser* (new story) -- parse structured query filters and parenthesized expressions into AST tables using `lpeg` captures and recursive grammars.
 
 ## Branch 6: Ecosystem and Standard Utilities
 

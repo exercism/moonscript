@@ -165,7 +165,7 @@ This branch covers Lua's unified table data structure through MoonScript's seque
 - **Teaches**: `[expr for item in *seq]`, numeric `[expr for i = start, stop, step]`, filtering with `when`, nested multi-`for` comprehensions, and preferring list comprehensions over imperative accumulation loops.
 - **Concept Exercise Idea**: *Tracks on Tracks on Tracks* (existing story: `tracks-on-tracks-on-tracks`) -- transform, filter, and combine track lists using `*` and numeric list comprehensions with `when` guards.
 
-### `table-comprehensions`
+### `table-comprehensions` ✅
 
 - **Prerequisites**: `loops`, `key-value-tables`
 - **Teaches**: Iterating key-value tables with `pairs`, `{key_expr, val_expr for k, v in pairs tbl}`, indexing sequences into lookup maps (`{item, true for item in *seq}`), filtering with `when`, and key-value inversion.

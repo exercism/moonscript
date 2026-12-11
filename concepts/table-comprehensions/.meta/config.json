@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn MoonScript table comprehensions with pairs, filtering with when, key-value inversion, and indexing sequences into lookup maps."
+}

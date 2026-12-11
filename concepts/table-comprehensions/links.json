@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://moonscript.org/reference/#the_language/comprehensions",
+    "description": "Official MoonScript Language Reference section on list and table comprehensions."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#pdf-pairs",
+    "description": "Lua 5.5 Reference Manual entry for pairs."
+  }
+]

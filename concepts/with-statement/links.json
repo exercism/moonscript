@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://moonscript.org/reference/#the-language/with-statement",
+    "description": "Official MoonScript Language Reference section on the with statement."
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/K_combinator",
+    "description": "Wikipedia: the K combinator, which the with statement resembles when used as an expression."
+  }
+]

@@ -16,7 +16,7 @@ An audit of the 126 active `.meta/example.moon` files against the 30 roadmap con
 
 1. **Zero coverage (0 exercises)**: `metatables`.
 2. **Above difficulty threshold only (0 exercises at difficulty <= 6)**: `inheritance` (currently only `react` at difficulty 8).
-3. **Thin coverage (1--2 exercises at difficulty <= 6)**: `with-statement` (1), `lpeg-parsing` (1, using `re` only), `iterators` (1 custom iterator), `coroutines` (2, `coroutine.wrap` only), and `utf8-strings` (2, neither using `utf8.offset` or `utf8.len`).
+3. **Thin coverage (1--2 exercises at difficulty <= 6)**: `with-statement` (1), `re-parsing` (1, `wordy`), `lpeg-patterns` (0), `lpeg-captures` (0), `iterators` (1 custom iterator), `coroutines` (2, `coroutine.wrap` only), and `utf8-strings` (2, neither using `utf8.offset` or `utf8.len`).
 4. **Sub-feature gaps inside otherwise-practiced concepts**:
    - `destructuring`: 0 exercises use MoonScript 0.7+ function parameter destructuring.
    - `moon-utilities`: all 6 difficulty <= 6 exercises only import `fold` (0 use `defaultbl`, `copy`, `extend`, `mixin`, `moon.type`, or `is_instance_of`).
@@ -46,12 +46,14 @@ Currently practiced in **1** exercise (`swift-scheduling`, difficulty 5).
 - **`dnd-character`** (difficulty 3): Construct the character table in `character` using a `with` block that populates the six ability scores, computes `.hitpoints = 10 + modifier .constitution`, and implicitly returns the table.
 - **`tournament`** (difficulty 5): Use `with Tournament!` in `tally` to record parsed match lines and return `\standings!`.
 
-### 4. `lpeg-parsing`
+### 4. `re-parsing`, `lpeg-patterns`, and `lpeg-captures`
 
-Currently practiced in **1** exercise at difficulty <= 6 (`wordy`, difficulty 6, which uses `re` rather than core `lpeg` combinators).
+`re-parsing` is currently practiced in **1** exercise at difficulty <= 6 (`wordy`, difficulty 6).
+`lpeg-patterns` and `lpeg-captures` are each currently practiced in **0** exercises at difficulty <= 6 (`sgf-parsing` uses core `lpeg` but is above the threshold).
 
-- **`matching-brackets`** (difficulty 5): Replace the manual character stack loop with a recursive `lpeg` grammar (`lpeg.P`, `lpeg.V`, `lpeg.S`) that matches arbitrarily nested `[]`, `{}`, and `()` pairs across the entire input (`* -1`).
-- **`run-length-encoding`** (difficulty 4) or **`markdown`** (difficulty 3): Use `lpeg` pattern captures (`C`, `Ct`, `/`) for tokenizing runs or inline emphasis tags so core `lpeg` combinators are demonstrated at difficulty 3--4 alongside `wordy`'s `re` grammar.
+- **`phone-number`** (difficulty 3, `lpeg-patterns`): Replace the `gsub` and length checks that validate the NANP shape with `lpeg` primitives and combinators (`P`, `S`, `R`, `^`, `-`) matched against the whole input (`* -1`), with no captures.
+- **`matching-brackets`** (difficulty 5, `lpeg-captures`): Replace the manual character stack loop with a recursive `lpeg` grammar (`lpeg.P`, `lpeg.V`, `lpeg.S`) that matches arbitrarily nested `[]`, `{}`, and `()` pairs across the entire input (`* -1`).
+- **`run-length-encoding`** (difficulty 4) or **`markdown`** (difficulty 3), both `lpeg-captures`: Use `lpeg` pattern captures (`C`, `Ct`, `/`) for tokenizing runs or inline emphasis tags so core `lpeg` combinators are demonstrated at difficulty 3--4 alongside `wordy`'s `re` grammar.
 
 ### 5. `iterators`
 
@@ -96,7 +98,7 @@ When implementing these upgrades later:
 - [ ] Upgrade `metatables` examples (`word-count`, `relative-distance`) and run `bin/verify-exercises`.
 - [ ] Upgrade `inheritance` example (`split-second-stopwatch`) and run `bin/verify-exercises`.
 - [ ] Upgrade `with-statement` examples (`dnd-character`, `tournament`) and run `bin/verify-exercises`.
-- [ ] Upgrade `lpeg-parsing` examples (`matching-brackets`, plus `run-length-encoding` or `markdown`) and run `bin/verify-exercises`.
+- [ ] Upgrade `lpeg-patterns` and `lpeg-captures` examples (`phone-number`, `matching-brackets`, plus `run-length-encoding` or `markdown`) and run `bin/verify-exercises`; `wordy` already covers `re-parsing`.
 - [ ] Upgrade `iterators` and `coroutines` examples (`prime-factors`, `collatz-conjecture` or `pascals-triangle`, `flatten-array`, `binary-search-tree`) and run `bin/verify-exercises`.
 - [ ] Upgrade `utf8-strings` example (`micro-blog`) and run `bin/verify-exercises`.
 - [ ] Upgrade sub-feature examples (`robot-simulator`, `grade-school`, `pangram`, `anagram` or `sublist`, `luhn` or `isbn-verifier`) and run `bin/verify-exercises`.

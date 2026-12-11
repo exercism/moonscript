@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "elons_toys.moon"
+    ],
+    "test": [
+      "elons_toys_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Model remote-controlled cars with a class that has a constructor, methods, class properties, private state, and bound methods."
+}

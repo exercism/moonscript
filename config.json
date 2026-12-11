@@ -258,6 +258,18 @@
           "key-value-tables"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "elons-toys",
+        "name": "Elon's Toys",
+        "uuid": "6ca9faae-a053-4787-9588-c2ccfc5e1599",
+        "concepts": [
+          "classes"
+        ],
+        "prerequisites": [
+          "destructuring"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

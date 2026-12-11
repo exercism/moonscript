@@ -310,7 +310,7 @@ This branch covers MoonScript's built-in utility module and the core LuaRocks li
 
 Before and after building out the concepts and concept exercises:
 
-- [ ] Confirm `exercism/moonscript-test-runner` runs MoonScript 0.8.0 on Lua 5.5 to match CI.
+- [x] Confirm `exercism/moonscript-test-runner` runs MoonScript 0.8.0 on Lua 5.5 to match CI.
 - [ ] Explicitly install `lpeg` in `.github/workflows/pr.yml` and `.github/workflows/test.yml` (since MoonScript 0.8.0 replaced its internal LPeg parser with `pgen`), and update `docs/TESTS.md` and `exercises/shared/.docs/tests.md` so LPeg's availability is accurate.
 - [ ] Update `.github/workflows/pr.yml` so changed `.moon` files under `exercises/concept/<slug>/` also trigger `bin/verify-exercises` on pull requests (`bin/verify-exercises` itself already checks `exercises/{concept,practice}`).
 - [ ] Update `docs/track_topics/track-structure.md` and `STYLE.md` to document the `docs/learning-path-development/` directory, concept exercise layout, active-`it` test rule for concept exercises, and learning-path `snake_case` / `SCREAMING_SNAKE_CASE` / `PascalCase` naming convention.

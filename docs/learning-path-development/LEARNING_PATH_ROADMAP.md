@@ -221,7 +221,7 @@ This branch introduces MoonScript's class system, `with` blocks, inheritance, op
 - **Teaches**: `with expr` blocks on plain tables and class instances, implicit receiver `.field` access and `\method!` calls, inline variable binding (`with item = Builder!`), and `with` returning its target expression for fluent configuration.
 - **Concept Exercise Idea**: *Request Builder* (new story) -- configure nested option tables and chain builder method calls concisely using `with` blocks.
 
-### `inheritance`
+### `inheritance` ✅
 
 - **Prerequisites**: `classes`
 - **Teaches**: Subclassing with `extends`, `super` (`super!` and `super(args)` for overridden methods, `super\other_method!` for sibling parent methods, `super.prop`), the `__inherited` base-class hook, class-level shared properties vs per-instance fields, and anonymous `class` expressions.

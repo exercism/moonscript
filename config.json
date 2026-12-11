@@ -1334,6 +1334,11 @@
       "uuid": "3d92b5c9-3ed7-4bc5-81ae-851569f4b8a1",
       "slug": "closures",
       "name": "Closures"
+    },
+    {
+      "uuid": "56d3cb1e-7228-411c-a357-d2e2051ebfec",
+      "slug": "destructuring",
+      "name": "Destructuring"
     }
   ],
   "key_features": [

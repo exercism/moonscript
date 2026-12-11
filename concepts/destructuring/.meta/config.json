@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn to unpack tables into variables with key, sequence, and nested destructuring in assignments and function parameters."
+}

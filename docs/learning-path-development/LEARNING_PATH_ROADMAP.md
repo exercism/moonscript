@@ -171,7 +171,7 @@ This branch covers Lua's unified table data structure through MoonScript's seque
 - **Teaches**: Iterating key-value tables with `pairs`, `{key_expr, val_expr for k, v in pairs tbl}`, indexing sequences into lookup maps (`{item, true for item in *seq}`), filtering with `when`, and key-value inversion.
 - **Concept Exercise Idea**: *Bonus Board* (new story) -- filter top scores, apply point multipliers, invert player mappings, and index sequence items into lookup tables using `pairs` and `{...}` table comprehensions.
 
-### `destructuring`
+### `destructuring` ✅
 
 - **Prerequisites**: `key-value-tables`, `functions`
 - **Teaches**: Key-value and sequence destructuring (`{:name, :role} = record`, `{name: alias} = record`, `{first, second} = items`), nested destructuring, MoonScript 0.7+ mixed destructuring in multiple assignment (`ok, {:payload} = call!`), and MoonScript 0.7+ function parameter destructuring with default parameter values (`configure = (name, {:host, :port}, retries = 3) ->`).

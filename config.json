@@ -232,6 +232,19 @@
           "list-comprehensions"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "config-unpacker",
+        "name": "Config Unpacker",
+        "uuid": "a1e61bf1-a36e-40ee-b108-b886a1bf6c58",
+        "concepts": [
+          "destructuring"
+        ],
+        "prerequisites": [
+          "key-value-tables",
+          "functions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1334,6 +1347,11 @@
       "uuid": "3d92b5c9-3ed7-4bc5-81ae-851569f4b8a1",
       "slug": "closures",
       "name": "Closures"
+    },
+    {
+      "uuid": "56d3cb1e-7228-411c-a357-d2e2051ebfec",
+      "slug": "destructuring",
+      "name": "Destructuring"
     }
   ],
   "key_features": [

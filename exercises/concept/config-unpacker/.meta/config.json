@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "config_unpacker.moon"
+    ],
+    "test": [
+      "config_unpacker_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Use destructuring to pull settings out of nested configuration tables, return values, and function parameters."
+}

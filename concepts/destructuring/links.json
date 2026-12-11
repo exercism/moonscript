@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://moonscript.org/reference/#the-language/destructuring-assignment",
+    "description": "Official MoonScript Language Reference section on destructuring assignment."
+  },
+  {
+    "url": "https://moonscript.org/reference/#the-language/function-literals/argument-destructuring",
+    "description": "Official MoonScript Language Reference section on argument destructuring."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#3.3.3",
+    "description": "Lua 5.5 Reference Manual section on assignment, including multiple assignment."
+  }
+]

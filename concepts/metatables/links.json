@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#2.4",
+    "description": "Lua 5.5 reference manual: metatables and metamethods."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#pdf-setmetatable",
+    "description": "Lua 5.5 reference manual: setmetatable."
+  },
+  {
+    "url": "https://www.lua.org/pil/13.4.html",
+    "description": "Programming in Lua: the __index and __newindex metamethods."
+  },
+  {
+    "url": "https://moonscript.org/reference/#the-language/object-oriented-programming/class-objects",
+    "description": "Official MoonScript Language Reference section on class objects."
+  }
+]

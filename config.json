@@ -194,6 +194,18 @@
           "numbers"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "scope-guard",
+        "name": "Scope Guard",
+        "uuid": "0d2e3d27-8dca-44df-b501-32da46b5b0c7",
+        "concepts": [
+          "lexical-scope"
+        ],
+        "prerequisites": [
+          "functions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

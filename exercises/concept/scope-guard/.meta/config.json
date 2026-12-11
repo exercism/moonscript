@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "scope_guard.moon"
+    ],
+    "test": [
+      "scope_guard_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Isolate state from outer-scope shadowing hazards using local, using clauses, mutually recursive helpers, and do block expressions."
+}

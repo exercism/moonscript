@@ -334,6 +334,19 @@
           "classes"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "booking-up-for-beauty",
+        "name": "Booking Up for Beauty",
+        "uuid": "61fc3346-7f8f-4f79-9163-f27018859f9b",
+        "concepts": [
+          "date-and-time"
+        ],
+        "prerequisites": [
+          "string-formatting",
+          "modules-and-imports"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1476,6 +1489,11 @@
       "uuid": "586edf0b-9b57-48ba-8ff0-a8496723a643",
       "slug": "class-metamethods",
       "name": "Class Metamethods"
+    },
+    {
+      "uuid": "8117d7b0-b4e5-49c7-8b40-fff769d9c108",
+      "slug": "date-and-time",
+      "name": "Date and Time"
     }
   ],
   "key_features": [

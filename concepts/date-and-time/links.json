@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#6.9",
+    "description": "Lua 5.5 reference manual: the os library, including os.time, os.date, and os.difftime."
+  },
+  {
+    "url": "https://github.com/anaef/lua-tz",
+    "description": "Lua TZ: date and time functions with time zone support."
+  },
+  {
+    "url": "https://github.com/anaef/lua-tz/blob/master/doc/README.md",
+    "description": "Lua TZ documentation: tz.date, tz.time, and tz.info."
+  },
+  {
+    "url": "https://www.lua.org/pil/22.1.html",
+    "description": "Programming in Lua: the os.time and os.date functions."
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/List_of_tz_database_time_zones",
+    "description": "List of IANA time zone names."
+  }
+]

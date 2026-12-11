@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "booking_up_for_beauty.moon"
+    ],
+    "test": [
+      "booking_up_for_beauty_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Learn to work with timestamps, dates, and time zones by building an appointment scheduler for a beauty salon."
+}

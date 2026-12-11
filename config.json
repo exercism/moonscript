@@ -385,6 +385,20 @@
           "metatables"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "tag-catalog",
+        "name": "Tag Catalog",
+        "uuid": "263c2ce5-4651-4c89-bb1a-25369761235f",
+        "concepts": [
+          "penlight"
+        ],
+        "prerequisites": [
+          "modules-and-imports",
+          "list-comprehensions",
+          "classes"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1547,6 +1561,11 @@
       "uuid": "04c36f13-0446-4623-9695-db57985e6cee",
       "slug": "moon-utilities",
       "name": "Moon Utilities"
+    },
+    {
+      "uuid": "326c02a7-2315-44e5-aedf-709efd663232",
+      "slug": "penlight",
+      "name": "Penlight"
     }
   ],
   "key_features": [

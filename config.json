@@ -1406,6 +1406,11 @@
       "uuid": "3967e229-a16d-42e3-a740-a1b5c12a8c24",
       "slug": "lua-patterns",
       "name": "Lua Patterns"
+    },
+    {
+      "uuid": "e0df867c-c74e-41b5-b662-61f8e63f54e3",
+      "slug": "utf8-strings",
+      "name": "UTF-8 Strings"
     }
   ],
   "key_features": [

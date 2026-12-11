@@ -360,6 +360,18 @@
           "inheritance"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "request-builder",
+        "name": "Request Builder",
+        "uuid": "a4e7cb62-4d74-452c-8b94-6899eada13c2",
+        "concepts": [
+          "with-statement"
+        ],
+        "prerequisites": [
+          "classes"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

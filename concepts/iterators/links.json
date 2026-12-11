@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://moonscript.org/reference/#the_language/loops",
+    "description": "Official MoonScript Language Reference section on generic for loops and sequence iteration (*)."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#3.3.5",
+    "description": "Lua 5.5 Reference Manual section on the generic for statement and iterator protocol."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#6.1",
+    "description": "Lua 5.5 Reference Manual section on next, pairs, and ipairs."
+  }
+]

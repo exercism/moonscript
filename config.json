@@ -1298,6 +1298,11 @@
       "uuid": "7b41b38e-942c-4bd4-9e87-f01e2d82e902",
       "slug": "lexical-scope",
       "name": "Lexical Scope"
+    },
+    {
+      "uuid": "29e96274-7a4c-4036-979f-25ff694161bb",
+      "slug": "iterators",
+      "name": "Iterators"
     }
   ],
   "key_features": [

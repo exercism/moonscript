@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn Lua's generic for iterator protocol, next, pairs vs ipairs, stateless iterators, and stateful generator functions in MoonScript."
+}

@@ -1245,6 +1245,11 @@
       "uuid": "0b5e1702-88ea-4faf-902b-77bbae386a6e",
       "slug": "list-comprehensions",
       "name": "List Comprehensions"
+    },
+    {
+      "uuid": "9ab1547a-ae36-4566-b886-e688908bd9a0",
+      "slug": "table-comprehensions",
+      "name": "Table Comprehensions"
     }
   ],
   "key_features": [

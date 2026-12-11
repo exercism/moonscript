@@ -249,7 +249,7 @@ This branch covers UTF-8 Unicode handling, formatted strings, Lua's built-in pat
 - **Teaches**: Byte strings vs UTF-8 codepoints (why `#str`, `string.sub`, and `string.reverse` operate on raw bytes), and Lua 5.5's `utf8` library (`utf8.len`, `utf8.codes`, `utf8.codepoint`, `utf8.char`, `utf8.charpattern`, and Lua 5.5's two-value `utf8.offset` returning start and final byte positions).
 - **Concept Exercise Idea**: *Unicode Inspector* (new story) -- count codepoints, slice multi-byte UTF-8 text safely with `utf8.offset`, and transform characters using `utf8.codes` and `utf8.char`.
 
-### `string-formatting`
+### `string-formatting` ✅
 
 - **Prerequisites**: `strings`, `numbers`
 - **Teaches**: `string.format` (`%s`, `%d`, `%i`, `%x`/`%02X`, `%o`, `%.2f`, `%e`, `%q`, width, zero-padding, and left-alignment flags), `tostring`, and `tonumber(str, base)` for base-2 through base-36 parsing.

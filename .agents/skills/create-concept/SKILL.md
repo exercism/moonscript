@@ -164,7 +164,7 @@ If any verification step fails and cannot be resolved cleanly, **stop before pus
      - Summarize the new `<concept-slug>` concept docs and `<exercise-slug>` concept exercise concisely.
      - Do **not** include validation steps or test/lint results in the PR description.
      - Use ` -- ` instead of em dashes.
-     - End the PR description with `🤖 Generated with [Antigravity](https://antigravity.google)`.
+     - End the PR description with a credit line naming the agent that is running this skill, linked to its homepage: `🤖 Generated with [<agent name>](<agent URL>)`.
 
    ```bash
    gh pr create \

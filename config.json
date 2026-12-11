@@ -1263,6 +1263,11 @@
       "uuid": "9ab1547a-ae36-4566-b886-e688908bd9a0",
       "slug": "table-comprehensions",
       "name": "Table Comprehensions"
+    },
+    {
+      "uuid": "92e6a089-93fb-494a-ba75-01cabbe681a3",
+      "slug": "string-formatting",
+      "name": "String Formatting"
     }
   ],
   "key_features": [

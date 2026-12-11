@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#pdf-string.format",
+    "description": "Lua 5.5 Reference Manual entry for string.format."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#pdf-tostring",
+    "description": "Lua 5.5 Reference Manual entry for tostring."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#pdf-tonumber",
+    "description": "Lua 5.5 Reference Manual entry for tonumber."
+  }
+]

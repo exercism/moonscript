@@ -227,7 +227,7 @@ This branch introduces MoonScript's class system, `with` blocks, inheritance, op
 - **Teaches**: Subclassing with `extends`, `super` (`super!` and `super(args)` for overridden methods, `super\other_method!` for sibling parent methods, `super.prop`), the `__inherited` base-class hook, class-level shared properties vs per-instance fields, and anonymous `class` expressions.
 - **Concept Exercise Idea**: *Handler Hierarchy* (new story) -- extend base request/task handlers using `extends` and `super`, and auto-register subclasses via `__inherited`.
 
-### `class-metamethods`
+### `class-metamethods` ✅
 
 - **Prerequisites**: `classes`
 - **Teaches**: Defining Lua metamethods directly inside a MoonScript `class`: string conversion (`__tostring`), custom equality and ordering (`__eq`, `__lt`, `__le`), arithmetic operator overloading (`__add`, `__sub`, `__mul`, `__div`, `__unm`), and callable instances (`__call`).

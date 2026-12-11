@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn to define metamethods in a class so instances work with print, operators, comparisons, and calls."
+}

@@ -322,6 +322,18 @@
           "classes"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "currency-value",
+        "name": "Currency Value",
+        "uuid": "2d8a2aba-7a8d-43ff-8966-234486cd2957",
+        "concepts": [
+          "class-metamethods"
+        ],
+        "prerequisites": [
+          "classes"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1459,6 +1471,11 @@
       "uuid": "62ef9e99-7a72-4171-983a-921e9ada3a88",
       "slug": "inheritance",
       "name": "Inheritance"
+    },
+    {
+      "uuid": "586edf0b-9b57-48ba-8ff0-a8496723a643",
+      "slug": "class-metamethods",
+      "name": "Class Metamethods"
     }
   ],
   "key_features": [

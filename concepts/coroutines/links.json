@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#2.6",
+    "description": "Lua 5.5 Reference Manual introduction to coroutines."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#6.3",
+    "description": "Lua 5.5 Reference Manual section on the coroutine library."
+  },
+  {
+    "url": "https://www.lua.org/pil/9.1.html",
+    "description": "Programming in Lua section on coroutine basics."
+  }
+]

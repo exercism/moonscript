@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "parsing_log_files.moon"
+    ],
+    "test": [
+      "parsing_log_files_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Use Lua patterns to validate log lines, extract their fields and tags, redact secrets, and fill in templates."
+}

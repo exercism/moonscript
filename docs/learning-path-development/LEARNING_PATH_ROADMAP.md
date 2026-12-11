@@ -255,7 +255,7 @@ This branch covers UTF-8 Unicode handling, formatted strings, Lua's built-in pat
 - **Teaches**: `string.format` (`%s`, `%d`, `%i`, `%x`/`%02X`, `%o`, `%.2f`, `%e`, `%q`, width, zero-padding, and left-alignment flags), `tostring`, and `tonumber(str, base)` for base-2 through base-36 parsing.
 - **Concept Exercise Idea**: *Logs, Logs, Logs!* (existing story: `logs-logs-logs`, adapted for `string.format` and `tonumber`) -- parse numeric and hexadecimal severity codes and format aligned diagnostic log entries.
 
-### `lua-patterns`
+### `lua-patterns` ✅
 
 - **Prerequisites**: `strings`, `loops`, `key-value-tables`
 - **Teaches**: `string.find`, `string.match`, `string.gmatch`, `string.gsub` (with string, table, and function replacements), character classes (`%a`, `%d`, `%s`, `%w`, `%p`, uppercase complements, `[set]`), quantifiers (`*`, `+`, `-` non-greedy, `?`), anchors (`^`, `$`), captures and position captures `()`, `%bxy` balanced delimiters, `%f[set]` frontier patterns, and key differences from PCRE regular expressions.

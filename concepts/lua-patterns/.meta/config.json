@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn Lua string patterns: character classes, quantifiers, anchors, captures, and searching and replacing with find, match, gmatch, and gsub."
+}

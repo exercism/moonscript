@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "bonus_board.moon"
+    ],
+    "test": [
+      "bonus_board_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Learn MoonScript table comprehensions by transforming, filtering, indexing, and inverting player scoreboards."
+}

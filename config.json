@@ -168,6 +168,19 @@
           "loops"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "bonus-board",
+        "name": "Bonus Board",
+        "uuid": "d369081c-f0ce-4a00-9a9a-43ff60337858",
+        "concepts": [
+          "table-comprehensions"
+        ],
+        "prerequisites": [
+          "loops",
+          "key-value-tables"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

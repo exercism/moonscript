@@ -169,6 +169,7 @@ It does nothing if you give it fewer than two tables.
 
 `moon.mixin(self, cls, ...)` copies the methods of `cls` into `self`, as normal fields, and runs the constructor of `cls` on `self`.
 It skips methods whose names start with two underscores, so the metamethods of the class are not copied.
+It copies only the methods written in `cls` itself, so methods that `cls` inherits from a parent class are not copied.
 `self` can be an instance or a plain table.
 
 `moon.mixin_object(self, object, names)` is different, because the methods keep working on `object`.

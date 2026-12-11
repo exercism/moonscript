@@ -372,6 +372,19 @@
           "classes"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "trait-composer",
+        "name": "Trait Composer",
+        "uuid": "dbee8a58-9763-442f-a1fb-b14a35d6288e",
+        "concepts": [
+          "moon-utilities"
+        ],
+        "prerequisites": [
+          "modules-and-imports",
+          "metatables"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

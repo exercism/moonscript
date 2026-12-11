@@ -322,6 +322,18 @@
           "classes"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "currency-value",
+        "name": "Currency Value",
+        "uuid": "2d8a2aba-7a8d-43ff-8966-234486cd2957",
+        "concepts": [
+          "class-metamethods"
+        ],
+        "prerequisites": [
+          "classes"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

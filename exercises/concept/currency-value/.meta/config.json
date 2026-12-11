@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "currency_value.moon"
+    ],
+    "test": [
+      "currency_value_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Use metamethods to make a Money class that works with tostring, operators, comparisons, and calls."
+}

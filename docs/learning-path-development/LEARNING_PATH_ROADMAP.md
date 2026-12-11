@@ -209,7 +209,7 @@ This branch covers MoonScript's lexical scoping safeguards, module organization,
 
 This branch introduces MoonScript's class system, `with` blocks, inheritance, operator metamethods, and raw Lua metatables.
 
-### `classes`
+### `classes` ✅
 
 - **Prerequisites**: `destructuring`
 - **Teaches**: `class Name`, calling a class directly to instantiate without a `new` keyword (`Name(args)` / `Name!`), the `new` constructor with `@param` auto-assignment and MoonScript 0.7+ `({x: @x, y: @y}) =>` parameter destructuring, `@` (`self`) instance fields, `=>` fat-arrow methods and `\` method calls, `@@` (`self.__class` and `@@prop`), bound method stubs (`cb = obj\method`), and `local` private class-scoped state inside `class` bodies.

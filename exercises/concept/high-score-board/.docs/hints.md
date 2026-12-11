@@ -31,4 +31,4 @@
 - See the [MoonScript table literals reference][moonscript-tables] for details.
 
 [lua-next]: https://www.lua.org/manual/5.5/manual.html#pdf-next
-[moonscript-tables]: https://moonscript.org/reference/#the_language/table_literals
+[moonscript-tables]: https://moonscript.org/reference/#the-language/table-literals

@@ -26,5 +26,5 @@
 
 - Iterate over `pairs player_badges` and swap the key and value expressions before `for`.
 
-[moonscript-comp]: https://moonscript.org/reference/#the_language/comprehensions
+[moonscript-comp]: https://moonscript.org/reference/#the-language/comprehensions
 [lua-pairs]: https://www.lua.org/manual/5.5/manual.html#pdf-pairs

@@ -30,5 +30,5 @@
 
 - Chain two `for` clauses over `*first_group` and `*second_group`, and add a `when` guard comparing the two elements with `!=`.
 
-[moonscript-comp]: https://moonscript.org/reference/#the_language/comprehensions
-[moonscript-slicing]: https://moonscript.org/reference/#the_language/comprehensions/slicing
+[moonscript-comp]: https://moonscript.org/reference/#the-language/comprehensions
+[moonscript-slicing]: https://moonscript.org/reference/#the-language/comprehensions/slicing

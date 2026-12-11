@@ -1,14 +1,14 @@
 [
   {
-    "url": "https://moonscript.org/reference/#the_language/assignment/scoping",
-    "description": "Official MoonScript Language Reference section on local-by-default scoping, local, and export."
+    "url": "https://moonscript.org/reference/#the-language/assignment",
+    "description": "Official MoonScript Language Reference section on assignment and local-by-default variables."
   },
   {
-    "url": "https://moonscript.org/reference/#the_language/assignment/using_clause",
+    "url": "https://moonscript.org/reference/#the-language/the-using-clause-controlling-destructive-assignment",
     "description": "Official MoonScript Language Reference section on the using clause for controlling upvalue reassignment."
   },
   {
-    "url": "https://moonscript.org/reference/#the_language/do",
+    "url": "https://moonscript.org/reference/#the-language/do",
     "description": "Official MoonScript Language Reference section on standalone do block expressions."
   },
   {

@@ -27,6 +27,6 @@
 
 - Lua's built-in `next(tbl, key)` function returns both the next key and its associated value (or `nil` when the table is empty or `key` is the last key); see the [Lua 5.5 basic functions reference][lua-basic-ref].
 
-[loops-ref]: https://moonscript.org/reference/#the_language/loops
+[loops-ref]: https://moonscript.org/reference/#the-language/for-loop
 [lua-for-ref]: https://www.lua.org/manual/5.5/manual.html#3.3.5
 [lua-basic-ref]: https://www.lua.org/manual/5.5/manual.html#6.1

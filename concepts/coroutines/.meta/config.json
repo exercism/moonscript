@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn to pause and resume functions with coroutines, pass values in and out, and build lazy generators."
+}

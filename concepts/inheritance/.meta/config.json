@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn to extend classes, call parent behaviour with super, and react to new subclasses with __inherited."
+}

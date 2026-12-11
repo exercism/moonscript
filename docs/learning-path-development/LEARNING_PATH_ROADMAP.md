@@ -193,7 +193,7 @@ This branch covers MoonScript's lexical scoping safeguards, module organization,
 - **Teaches**: MoonScript's local-by-default rule and the outer-variable reassignment gotcha, explicit `local` declarations (`local x`, `local *`, `local ^`) for deliberate shadowing and mutual recursion, the `using` clause (`(x using nil) ->`, `(x using allowed) ->`) to prevent accidental upvalue mutation, standalone `do ...` block expressions, and `export` (alongside Lua 5.5's reserved `global` keyword and why returning module tables is preferred over globals).
 - **Concept Exercise Idea**: *Scope Guard* (new story) -- isolate state from outer-scope shadowing hazards using `local`, `using` clauses, mutually recursive local helpers, and `do` block expressions.
 
-### `modules-and-imports`
+### `modules-and-imports` ✅
 
 - **Prerequisites**: `lexical-scope`, `key-value-tables`
 - **Teaches**: Loading and `package.loaded` caching with `require`, MoonScript module return patterns, `import a, b from mod` (including MoonScript 0.7+ flexible multi-line `import` lists), and bound method imports (`import \method from obj`).

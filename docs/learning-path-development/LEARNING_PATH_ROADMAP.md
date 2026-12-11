@@ -277,7 +277,7 @@ This branch covers MoonScript's built-in utility module and the core LuaRocks li
 - **Teaches**: `os.time`, `os.date` (`*t` and UTC `!*t` date tables, format specifiers, date-table normalization and `isdst` DST caveats), `os.difftime`, and timezone-aware parsing and formatting with bundled `lua-tz` (`require 'tz'`).
 - **Concept Exercise Idea**: *Booking Up for Beauty* (existing story: `booking-up-for-beauty`) -- parse appointment timestamps, compute date offsets, and format UTC and timezone-aware confirmations with `os.time`, `os.date`, and `tz`.
 
-### `moon-utilities`
+### `moon-utilities` ✅
 
 - **Prerequisites**: `modules-and-imports`, `metatables`
 - **Teaches**: MoonScript's built-in `moon` helper module (`require 'moon'`): value inspection (`p`), MoonScript class and instance introspection (`moon.type`, MoonScript 0.6+ `is_instance_of`), table helpers (`fold`, `copy`, `defaultbl`, `extend`), and mixin/method composition (`mixin`, `mixin_object`, `mixin_table`, `bind_methods`).

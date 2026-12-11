@@ -21,7 +21,7 @@ describe 'parsing-log-files', ->
     it 'rejects extra letters inside the brackets', ->
       assert.is_false LogParser.is_valid_line '[ERROR] message'
 
-  describe '2. Find the user\'s name', ->
+  describe "2. Find the user's name", ->
     it 'finds the name after User', ->
       assert.are.equal 'alice99', LogParser.find_user '[INF] User alice99 logged in'
 

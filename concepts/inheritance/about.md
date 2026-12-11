@@ -148,8 +148,7 @@ Cat!\speak!  -- "meow"
 Cat.__name   -- "Cat"
 ```
 
-Anonymous classes need MoonScript 0.8.0.
-Exercism's test runner currently uses 0.7.0, which cannot compile them, so give every class a name in your exercise solutions.
+Anonymous classes need MoonScript 0.8.0, which is the version that this track and Exercism's test runner use.
 
 ## When not to inherit
 

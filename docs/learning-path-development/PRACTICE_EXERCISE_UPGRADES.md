@@ -96,7 +96,7 @@ When implementing these upgrades later:
 - [ ] Upgrade `metatables` examples (`word-count`, `relative-distance`) and run `bin/verify-exercises`.
 - [ ] Upgrade `inheritance` example (`split-second-stopwatch`) and run `bin/verify-exercises`.
 - [ ] Upgrade `with-statement` examples (`dnd-character`, `tournament`) and run `bin/verify-exercises`.
-- [ ] Upgrade `lpeg-parsing` examples (`matching-brackets`, plus `run-length-encoding` or `markdown`) after adding `lpeg` to CI workflows, and run `bin/verify-exercises`.
+- [ ] Upgrade `lpeg-parsing` examples (`matching-brackets`, plus `run-length-encoding` or `markdown`) and run `bin/verify-exercises`.
 - [ ] Upgrade `iterators` and `coroutines` examples (`prime-factors`, `collatz-conjecture` or `pascals-triangle`, `flatten-array`, `binary-search-tree`) and run `bin/verify-exercises`.
 - [ ] Upgrade `utf8-strings` example (`micro-blog`) and run `bin/verify-exercises`.
 - [ ] Upgrade sub-feature examples (`robot-simulator`, `grade-school`, `pangram`, `anagram` or `sublist`, `luhn` or `isbn-verifier`) and run `bin/verify-exercises`.

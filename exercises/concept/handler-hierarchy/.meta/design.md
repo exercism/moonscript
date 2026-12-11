@@ -15,7 +15,7 @@ The goal of this exercise is to introduce inheritance.
 
 ## Out of scope
 
-- Anonymous classes, which the test runner's version of MoonScript cannot compile.
+- Anonymous classes.
 - `super.prop`.
 - Metamethods such as `__tostring` (covered in `class-metamethods`).
 

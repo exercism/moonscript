@@ -310,6 +310,18 @@
           "closures"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "handler-hierarchy",
+        "name": "Handler Hierarchy",
+        "uuid": "de6d5f7e-c84f-4f6a-8ee1-489e67914eb1",
+        "concepts": [
+          "inheritance"
+        ],
+        "prerequisites": [
+          "classes"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

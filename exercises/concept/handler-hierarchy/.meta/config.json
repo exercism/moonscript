@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "handler_hierarchy.moon"
+    ],
+    "test": [
+      "handler_hierarchy_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Build a family of request handlers by extending classes, calling super, and registering subclasses."
+}

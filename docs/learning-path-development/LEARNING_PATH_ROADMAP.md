@@ -233,7 +233,7 @@ This branch introduces MoonScript's class system, `with` blocks, inheritance, op
 - **Teaches**: Defining Lua metamethods directly inside a MoonScript `class`: string conversion (`__tostring`), custom equality and ordering (`__eq`, `__lt`, `__le`), arithmetic operator overloading (`__add`, `__sub`, `__mul`, `__div`, `__unm`), and callable instances (`__call`).
 - **Concept Exercise Idea**: *Currency Value* (new story) -- implement an immutable currency amount class supporting `+`, `-`, `*`, `==`, `<`, `tostring`, and callable conversion via `__call`.
 
-### `metatables`
+### `metatables` ✅
 
 - **Prerequisites**: `class-metamethods`, `inheritance`
 - **Teaches**: Raw Lua metatable mechanics on tables: `setmetatable`, `getmetatable`, `__index` (fallback table vs dynamic lookup function), `__newindex` (intercepting writes and read-only proxy tables), `rawget`, `rawset`, `rawequal`, and how MoonScript compiles classes into metatables under the hood.

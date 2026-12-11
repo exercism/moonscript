@@ -219,6 +219,19 @@
           "functions"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "pipeline-filter",
+        "name": "Pipeline Filter",
+        "uuid": "cfd3812b-c0e3-4c02-9de5-6fcfe25816ee",
+        "concepts": [
+          "closures"
+        ],
+        "prerequisites": [
+          "functions",
+          "list-comprehensions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

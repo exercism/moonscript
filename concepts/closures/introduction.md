@@ -173,14 +173,14 @@ table.sort words, (a, b) -> #a < #b
 ```
 
 A factory can build a comparator too.
-Here, `key_fn` is a function that returns the value to sort by.
-The parentheses in `key_fn(a)` are needed, because `key_fn a < key_fn b` would pass the whole comparison to `key_fn`:
+Here, `key_fn` is a function that returns the value to sort by, and the comparator puts the largest first.
+The parentheses in `key_fn(a)` are needed, because `key_fn a > key_fn b` would pass the whole comparison to `key_fn`:
 
 ```moonscript
-by_key = (key_fn) -> (a, b) -> key_fn(a) < key_fn(b)
+by_key_descending = (key_fn) -> (a, b) -> key_fn(a) > key_fn(b)
 
-words = {'pear', 'fig', 'banana'}
-by_length = by_key (w) -> #w
-table.sort words, by_length
--- words is now {'fig', 'pear', 'banana'}
+words = {'fig', 'banana', 'pear'}
+longest_first = by_key_descending (w) -> #w
+table.sort words, longest_first
+-- words is now {'banana', 'pear', 'fig'}
 ```

@@ -61,6 +61,8 @@ MoonScript source and test filenames use `<snake_slug>` (with hyphens in `<slug>
 - Require the exercise module at the top (`Module = require '<snake_slug>'`).
 - **Concept exercise tests have NO `pending` calls** -- every test uses `it`.
 - Group tests by numbered task using nested `describe` blocks inside the top-level `describe '<slug>', ->` block, matching the numbered task headings in `.docs/instructions.md` (e.g., `describe '1. <Task Title>', ->`).
+- Never escape a quote inside a `describe` or `it` title: the test runner cannot match such a title, and every run ends in an error.
+  If a title contains an apostrophe, use double quotes (`describe "2. Find the user's name", ->`, not `describe '2. Find the user\'s name', ->`).
 - Use `busted` assertions consistently per [docs/track_topics/moonscript-conventions.md](../../../docs/track_topics/moonscript-conventions.md):
   - `assert.are.equal expected, result` for primitive values and objects with `__eq`
   - `assert.are.same expected, result` for tables
@@ -228,7 +230,18 @@ Run these in order and report the results honestly (see [docs/track_topics/valid
    It must pass all tests with zero pending/skipped tests.
    If `busted` or the `moonscript` LuaRocks runtime cannot run locally, report that honestly rather than claiming tests passed.
 
-3. **Configlet** (metadata/config consistency and formatting):
+3. **Exercise tests in the test runner image:**
+
+   ```bash
+   bin/verify-exercises-in-docker <slug>
+   ```
+
+   This runs the exemplar with the same test runner that students' solutions run in, which catches problems that `bin/verify-exercises` and CI miss, such as test titles the runner cannot match or a different MoonScript version.
+   The script prints no verdict: it passed only if it exits with status 0.
+   It needs Docker (see [docs/track_topics/validation.md](../../../docs/track_topics/validation.md)).
+   If Docker cannot run locally, report that honestly rather than claiming this check passed.
+
+4. **Configlet** (metadata/config consistency and formatting):
 
    ```bash
    bin/configlet fmt
@@ -238,7 +251,7 @@ Run these in order and report the results honestly (see [docs/track_topics/valid
    If `bin/configlet` cannot be run, say so -- never claim it passed.
    Lint fails if the generated `.docs/introduction.md` is missing.
 
-4. **Review the diff:**
+5. **Review the diff:**
    Run `git status` and `git diff`.
    Changes should be limited to `exercises/concept/<slug>/` and the `exercises.concept` / `status` entries in `config.json`, with nothing under `concepts/` unless the user asked for it.
 

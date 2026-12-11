@@ -270,6 +270,20 @@
           "destructuring"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "parsing-log-files",
+        "name": "Parsing Log Files",
+        "uuid": "419a55e0-1619-49db-8bd0-3367717f3f30",
+        "concepts": [
+          "lua-patterns"
+        ],
+        "prerequisites": [
+          "strings",
+          "loops",
+          "key-value-tables"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

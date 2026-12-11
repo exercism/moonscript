@@ -92,8 +92,8 @@ Parentheses in a pattern **capture** part of the match.
 key, value = ("colour=blue")\match "(%a+)=(%a+)"
 -- key is "colour", value is "blue"
 
-level = ("[WARN] disk full")\match "^%[(%u+)%]"
--- level is "WARN"
+code = ("(E42) disk full")\match "^%((%u%d+)%)"
+-- code is "E42"
 ```
 
 ## Every match with `gmatch`

@@ -1281,6 +1281,11 @@
       "uuid": "92e6a089-93fb-494a-ba75-01cabbe681a3",
       "slug": "string-formatting",
       "name": "String Formatting"
+    },
+    {
+      "uuid": "7b41b38e-942c-4bd4-9e87-f01e2d82e902",
+      "slug": "lexical-scope",
+      "name": "Lexical Scope"
     }
   ],
   "key_features": [

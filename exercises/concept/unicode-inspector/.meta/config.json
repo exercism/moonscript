@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "unicode_inspector.moon"
+    ],
+    "test": [
+      "unicode_inspector_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Count, inspect, slice, reverse, and transform Unicode text without breaking multi-byte characters."
+}

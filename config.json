@@ -284,6 +284,19 @@
           "key-value-tables"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "unicode-inspector",
+        "name": "Unicode Inspector",
+        "uuid": "672920dd-f7f2-4759-84cf-72fdf462b87d",
+        "concepts": [
+          "utf8-strings"
+        ],
+        "prerequisites": [
+          "strings",
+          "loops"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

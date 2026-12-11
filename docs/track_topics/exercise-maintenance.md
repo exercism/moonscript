@@ -71,7 +71,8 @@ The script needs `jq`, `curl`, `tar` (or `unzip` on Windows), and network access
 
 The libraries the test runner offers students are listed in [docs/TESTS.md][tests-doc] and `exercises/shared/.docs/tests.md`; keep the two in step.
 CI currently installs only `busted`, `moonscript`, `lua-tz`, and their dependencies.
-Note that MoonScript 0.8.0 no longer pulls in `lpeg` as a dependency, so any solution requiring `lpeg` or another unlisted module also needs that module added to `.github/workflows/pr.yml` and `test.yml`.
+`moonscript` depends on `lpeg`, so `lpeg` is available too.
+Any solution requiring another unlisted module needs that module added to `.github/workflows/pr.yml` and `test.yml`.
 
 ## Changes that re-run student solutions
 

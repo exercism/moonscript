@@ -283,7 +283,7 @@ This branch covers MoonScript's built-in utility module and the core LuaRocks li
 - **Teaches**: MoonScript's built-in `moon` helper module (`require 'moon'`): value inspection (`p`), MoonScript class and instance introspection (`moon.type`, MoonScript 0.6+ `is_instance_of`), table helpers (`fold`, `copy`, `defaultbl`, `extend`), and mixin/method composition (`mixin`, `mixin_object`, `mixin_table`, `bind_methods`).
 - **Concept Exercise Idea**: *Trait Composer* (new story) -- inspect class hierarchies with `moon.type` and `is_instance_of`, group records with `defaultbl` and `fold`, and compose reusable traits across classes and objects with `mixin` and `bind_methods`.
 
-### `penlight`
+### `penlight` ✅
 
 - **Prerequisites**: `modules-and-imports`, `list-comprehensions`, `classes`
 - **Teaches**: Bundled Penlight collection and table utilities: `pl.List` (slicing, `map`, `filter`, `reduce`, `join`, `contains`), `pl.Set` (membership, union `+`, intersection `*`, difference `-`, subset `<`), and `pl.tablex` (`deepcopy`, `deepcompare`, `merge`, `index_map`, `keys`, `values`).

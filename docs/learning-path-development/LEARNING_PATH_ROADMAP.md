@@ -199,7 +199,7 @@ This branch covers MoonScript's lexical scoping safeguards, module organization,
 - **Teaches**: Loading and `package.loaded` caching with `require`, MoonScript module return patterns, `import a, b from mod` (including MoonScript 0.7+ flexible multi-line `import` lists), and bound method imports (`import \method from obj`).
 - **Concept Exercise Idea**: *Unit Registry* (new story) -- organize a multi-helper conversion module and selectively import functions and bound methods using `require` and `import ... from`.
 
-### `coroutines`
+### `coroutines` ✅
 
 - **Prerequisites**: `iterators`, `closures`
 - **Teaches**: Cooperative multitasking and demand-driven generators with `coroutine.create`, `coroutine.resume`, `coroutine.yield`, `coroutine.wrap` (integrating directly with `for ... in`), `coroutine.status`, `coroutine.isyieldable`, and `coroutine.close`.

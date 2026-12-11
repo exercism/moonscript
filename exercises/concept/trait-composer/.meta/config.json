@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "trait_composer.moon"
+    ],
+    "test": [
+      "trait_composer_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Use the moon module to inspect classes, group values, and share abilities between classes and objects."
+}

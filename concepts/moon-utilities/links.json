@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://moonscript.org/reference/standard_lib.html",
+    "description": "Official MoonScript reference for the moon standard library module."
+  },
+  {
+    "url": "https://github.com/leafo/moonscript/blob/master/moon/init.moon",
+    "description": "Source of the moon module."
+  },
+  {
+    "url": "https://moonscript.org/reference/#the-language/object-oriented-programming",
+    "description": "Official MoonScript Language Reference section on object-oriented programming."
+  }
+]

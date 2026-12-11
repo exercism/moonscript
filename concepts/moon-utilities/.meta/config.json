@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn the helpers in MoonScript's moon module: type and instance checks, fold, copy, defaultbl, and mixins."
+}

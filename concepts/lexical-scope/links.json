@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://moonscript.org/reference/#the_language/assignment/scoping",
+    "description": "Official MoonScript Language Reference section on local-by-default scoping, local, and export."
+  },
+  {
+    "url": "https://moonscript.org/reference/#the_language/assignment/using_clause",
+    "description": "Official MoonScript Language Reference section on the using clause for controlling upvalue reassignment."
+  },
+  {
+    "url": "https://moonscript.org/reference/#the_language/do",
+    "description": "Official MoonScript Language Reference section on standalone do block expressions."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#3.5",
+    "description": "Lua 5.5 Reference Manual section on visibility rules and lexical scoping."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#2.2",
+    "description": "Lua 5.5 Reference Manual section on environments and the global environment (_ENV)."
+  }
+]

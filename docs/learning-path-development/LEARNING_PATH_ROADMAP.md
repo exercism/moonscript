@@ -187,7 +187,7 @@ This branch covers Lua's unified table data structure through MoonScript's seque
 
 This branch covers MoonScript's lexical scoping safeguards, module organization, and Lua's cooperative coroutines.
 
-### `lexical-scope`
+### `lexical-scope` ✅
 
 - **Prerequisites**: `functions`
 - **Teaches**: MoonScript's local-by-default rule and the outer-variable reassignment gotcha, explicit `local` declarations (`local x`, `local *`, `local ^`) for deliberate shadowing and mutual recursion, the `using` clause (`(x using nil) ->`, `(x using allowed) ->`) to prevent accidental upvalue mutation, standalone `do ...` block expressions, and `export` (alongside Lua 5.5's reserved `global` keyword and why returning module tables is preferred over globals).

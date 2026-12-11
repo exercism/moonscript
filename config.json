@@ -1387,6 +1387,11 @@
       "uuid": "e3122958-c5f5-45cc-84d4-133809e1bd07",
       "slug": "classes",
       "name": "Classes"
+    },
+    {
+      "uuid": "3967e229-a16d-42e3-a740-a1b5c12a8c24",
+      "slug": "lua-patterns",
+      "name": "Lua Patterns"
     }
   ],
   "key_features": [

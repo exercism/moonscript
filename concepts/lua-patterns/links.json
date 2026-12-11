@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#6.5.1",
+    "description": "Lua 5.5 Reference Manual section on patterns."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#pdf-string.gsub",
+    "description": "Lua 5.5 Reference Manual entry for string.gsub and its replacement forms."
+  },
+  {
+    "url": "https://www.lua.org/pil/20.2.html",
+    "description": "Programming in Lua chapter section introducing patterns."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://moonscript.org/reference/#the-language/object-oriented-programming",
+    "description": "Official MoonScript Language Reference section on classes."
+  },
+  {
+    "url": "https://moonscript.org/reference/#the-language/function-literals/fat-arrows",
+    "description": "Official MoonScript Language Reference section on fat arrow functions."
+  },
+  {
+    "url": "https://www.lua.org/manual/5.5/manual.html#3.4.10",
+    "description": "Lua 5.5 Reference Manual section on function calls, including method calls."
+  }
+]

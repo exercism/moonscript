@@ -1370,6 +1370,11 @@
       "uuid": "26f2f31c-1899-434e-b70f-abefc813f7c6",
       "slug": "modules-and-imports",
       "name": "Modules and Imports"
+    },
+    {
+      "uuid": "e3122958-c5f5-45cc-84d4-133809e1bd07",
+      "slug": "classes",
+      "name": "Classes"
     }
   ],
   "key_features": [

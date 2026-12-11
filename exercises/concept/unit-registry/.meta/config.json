@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "unit_registry.moon"
+    ],
+    "test": [
+      "unit_registry_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ],
+    "editor": [
+      "temperature.moon",
+      "catalog.moon"
+    ]
+  },
+  "blurb": "Build a unit conversion module by loading other modules and importing functions and bound methods from them."
+}

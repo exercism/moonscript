@@ -245,6 +245,19 @@
           "functions"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "unit-registry",
+        "name": "Unit Registry",
+        "uuid": "231c498f-e305-4ba6-8028-ee3884e54f74",
+        "concepts": [
+          "modules-and-imports"
+        ],
+        "prerequisites": [
+          "lexical-scope",
+          "key-value-tables"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

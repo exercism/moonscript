@@ -206,6 +206,19 @@
           "functions"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "windowed-stream",
+        "name": "Windowed Stream",
+        "uuid": "b638f97d-0be3-47b1-96ba-a901192a6d43",
+        "concepts": [
+          "iterators"
+        ],
+        "prerequisites": [
+          "table-comprehensions",
+          "functions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1298,6 +1311,11 @@
       "uuid": "7b41b38e-942c-4bd4-9e87-f01e2d82e902",
       "slug": "lexical-scope",
       "name": "Lexical Scope"
+    },
+    {
+      "uuid": "29e96274-7a4c-4036-979f-25ff694161bb",
+      "slug": "iterators",
+      "name": "Iterators"
     }
   ],
   "key_features": [

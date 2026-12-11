@@ -137,7 +137,7 @@ This branch covers expression-oriented branching, looping, custom iterators, mul
 - **Teaches**: Raising errors with `error(msg, level)` and `assert(val, msg)`, catching failures with `pcall` and `xpcall` (`debug.traceback`), and choosing between throwing errors vs Lua's `nil, err` return tuple idiom.
 - **Concept Exercise Idea**: *Calculator Conundrum* (existing story: `calculator-conundrum`) -- validate arithmetic operations, raise exact error messages with `error` and `assert`, and recover from failures with `pcall`.
 
-### `iterators`
+### `iterators` ✅
 
 - **Prerequisites**: `table-comprehensions`, `functions`
 - **Teaches**: The generic `for ... in` iterator protocol (iterator function, invariant state, control variable), `next`, `pairs` vs `ipairs` (and why MoonScript prefers `*` for sequences), stateless iterators, and stateful generator functions.

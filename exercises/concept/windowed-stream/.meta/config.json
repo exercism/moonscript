@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "windowed_stream.moon"
+    ],
+    "test": [
+      "windowed_stream_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Implement custom stateless and stateful iterator functions for sliding windows, step ranges, and filtered traversal with for ... in."
+}

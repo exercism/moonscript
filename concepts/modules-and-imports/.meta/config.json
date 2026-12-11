@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn to organize code into modules, load them once with require, and pull in names and bound methods with import."
+}

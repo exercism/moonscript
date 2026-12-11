@@ -271,7 +271,7 @@ This branch covers UTF-8 Unicode handling, formatted strings, Lua's built-in pat
 
 This branch covers MoonScript's built-in utility module and the core LuaRocks libraries bundled with the MoonScript test environment.
 
-### `date-and-time`
+### `date-and-time` ✅
 
 - **Prerequisites**: `string-formatting`, `modules-and-imports`
 - **Teaches**: `os.time`, `os.date` (`*t` and UTC `!*t` date tables, format specifiers, date-table normalization and `isdst` DST caveats), `os.difftime`, and timezone-aware parsing and formatting with bundled `lua-tz` (`require 'tz'`).

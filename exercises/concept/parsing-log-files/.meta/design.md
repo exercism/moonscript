@@ -27,6 +27,4 @@ The Concepts this exercise unlocks are:
 
 ## Prerequisites
 
-- `strings`
-- `loops`
-- `key-value-tables`
+- `modules-and-imports`

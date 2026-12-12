@@ -28,4 +28,3 @@ The Concepts this exercise unlocks are:
 ## Prerequisites
 
 - `iterators`
-- `closures`

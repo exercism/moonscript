@@ -11,7 +11,8 @@ The structure follows a granular, single-responsibility directed acyclic graph (
 - **Expression-oriented mental model first**: Introduce significant whitespace, local-by-default bindings, `->` functions, implicit returns, optional call parentheses, `!` zero-argument calls, and module return tables right from the first concept.
 - **MoonScript 0.8.0 and Lua 5.5 first-class**: Teach modern MoonScript 0.7/0.8 features (function parameter destructuring, mixed multi-assignment destructuring, flexible multi-line `import` lists, `moon.is_instance_of`, `moonc --correlate`) alongside Lua 5.5 semantics (64-bit integers and `//` floor division, bitwise operators, read-only loop control variables, `table.create`, two-value `utf8.offset`, and the reserved `global` keyword).
 - **Granular concepts**: Each concept focuses on one cohesive language mechanism, runtime protocol, or bundled library rather than bundling unrelated features.
-- **Wide, parallel branching**: After the core trunk, learners can explore control flow, tables and comprehensions, lexical scope and modules, object-oriented programming and metatables, text and parsing, and ecosystem libraries in parallel.
+- **Narrow, deep tree**: After the opening concepts, most concepts have exactly one prerequisite, so the concept graph stays readable.
+  A concept's ancestors must cover everything its exercise uses.
 - **Consistent track conventions**: Standardize on `snake_case` for variables, functions, and methods, `SCREAMING_SNAKE_CASE` for constants, and `PascalCase` for classes across all concept docs and concept exercises; make all tests in concept exercise `*_spec.moon` suites active (`it`, no `pending`), grouped by numbered task in `describe` blocks.
 - **Reuse existing Exercism stories**: Prefer established Exercism concept exercise stories where they fit cleanly, and introduce neutral, general-purpose utility stories only for MoonScript- and Lua-specific mechanisms.
 
@@ -22,62 +23,39 @@ flowchart TD
     basics["basics"] --> numbers["numbers"]
     basics --> booleans["booleans"]
     basics --> strings["strings"]
-
-    booleans --> conditionals["conditionals"]
-    numbers --> conditionals
+    strings --> formatting["string-formatting"]
+    numbers --> conditionals["conditionals"]
+    booleans --> conditionals
+    strings --> conditionals
     numbers --> sequences["sequences"]
-
-    sequences --> kv_tables["key-value-tables"]
-    strings --> kv_tables
-    booleans --> kv_tables
-
-    conditionals --> loops["loops"]
-    sequences --> loops
+    booleans --> sequences
+    strings --> sequences
     conditionals --> functions["functions"]
     sequences --> functions
     functions --> errors["error-handling"]
-
+    functions --> loops["loops"]
     loops --> list_comp["list-comprehensions"]
-    loops --> table_comp["table-comprehensions"]
-    kv_tables --> table_comp
-    table_comp --> iterators["iterators"]
-    functions --> iterators
-
-    kv_tables --> destructuring["destructuring"]
-    functions --> destructuring
-    functions --> closures["closures"]
-    list_comp --> closures
-
-    functions --> scope["lexical-scope"]
-    scope --> modules["modules-and-imports"]
-    kv_tables --> modules
+    loops --> utf8["utf8-strings"]
+    list_comp --> kv_tables["key-value-tables"]
+    kv_tables --> table_comp["table-comprehensions"]
+    closures --> scope["lexical-scope"]
+    list_comp --> closures["closures"]
+    kv_tables --> modules["modules-and-imports"]
+    scope --> modules
+    closures --> iterators["iterators"]
+    kv_tables --> iterators
+    modules --> destructuring["destructuring"]
+    modules --> patterns["lua-patterns"]
     iterators --> coroutines["coroutines"]
-    closures --> coroutines
-
+    modules --> date_time["date-and-time"]
     destructuring --> classes["classes"]
-    classes --> with_stmt["with-statement"]
-    classes --> inheritance["inheritance"]
-    classes --> class_meta["class-metamethods"]
-    class_meta --> metatables["metatables"]
-    inheritance --> metatables
-
-    strings --> utf8["utf8-strings"]
-    loops --> utf8
-    strings --> formatting["string-formatting"]
-    numbers --> formatting
-    strings --> patterns["lua-patterns"]
-    loops --> patterns
-    kv_tables --> patterns
     patterns --> re_parsing["re-parsing"]
-    modules --> re_parsing
-
-    formatting --> date_time["date-and-time"]
-    modules --> date_time
-    modules --> moon_utils["moon-utilities"]
-    metatables --> moon_utils
-    modules --> penlight["penlight"]
-    list_comp --> penlight
-    classes --> penlight
+    classes --> inheritance["inheritance"]
+    classes --> with_stmt["with-statement"]
+    classes --> penlight["penlight"]
+    inheritance --> class_meta["class-metamethods"]
+    class_meta --> metatables["metatables"]
+    inheritance --> moon_utils["moon-utilities"]
 ```
 
 ## Branch 0: Core Trunk (Mental Model and Primitives)
@@ -114,13 +92,13 @@ This branch covers expression-oriented branching, looping, custom iterators, mul
 
 ### `conditionals` ✅
 
-- **Prerequisites**: `booleans`, `numbers`
+- **Prerequisites**: `numbers`, `booleans`, `strings`
 - **Teaches**: `if`/`elseif`/`else`, `unless`, inline `then`, postfix `if` and `unless` modifiers, relational operators (`<`, `<=`, `>`, `>=`), assignment inside conditions (`if val = lookup!`), and `switch`/`when`/`else` (including multi-value `when` clauses) -- all evaluated as value-producing expressions.
 - **Concept Exercise Idea**: *Cars, Assemble!* (existing story: `cars-assemble`) -- compute assembly-line production rates and classify speed bands using `if`/`unless` expressions and `switch`/`when`.
 
 ### `loops` ✅
 
-- **Prerequisites**: `conditionals`, `sequences`
+- **Prerequisites**: `functions`
 - **Teaches**: `while`, numeric `for i = start, stop, step`, sequence iteration with `for item in *items` (including sliced `*items[start, stop]`), `break`, MoonScript's `continue`, Lua 5.5 read-only loop control variables, and loops as statements vs. expressions (a loop in expression position accumulates a table, but a trailing loop in a function returns nothing).
 - **Concept Exercise Idea**: *Bird Watcher* (existing story: `bird-watcher`) -- tally, search, and update daily garden bird counts using numeric `for`, `*` sequence loops, `while`, `break`, and `continue`.
 
@@ -138,7 +116,7 @@ This branch covers expression-oriented branching, looping, custom iterators, mul
 
 ### `iterators` ✅
 
-- **Prerequisites**: `table-comprehensions`, `functions`
+- **Prerequisites**: `closures`, `key-value-tables`
 - **Teaches**: The generic `for ... in` iterator protocol (iterator function, invariant state, control variable), `next`, `pairs` vs `ipairs` (and why MoonScript prefers `*` for sequences), stateless iterators, and stateful generator functions.
 - **Concept Exercise Idea**: *Windowed Stream* (new story) -- implement custom stateless and stateful iterator functions for sliding windows, step ranges, and filtered traversal with `for ... in`.
 
@@ -148,13 +126,13 @@ This branch covers Lua's unified table data structure through MoonScript's seque
 
 ### `sequences` ✅
 
-- **Prerequisites**: `numbers`
+- **Prerequisites**: `numbers`, `booleans`, `strings`
 - **Teaches**: 1-based sequence tables, comma-optional and newline-delimited table literals, the `#` length operator and the contiguous non-`nil` sequence rule, MoonScript inclusive slicing (`items[start, stop]`, `items[,stop]`, `items[start,]`), and the `table` library (`insert`, `remove`, `concat`, `sort`, `move`, and Lua 5.5 `table.create`).
 - **Concept Exercise Idea**: *Language List* (existing story: `language-list`) -- create, modify, slice, and reorder a 1-based sequence of programming languages using `table` helpers and `[start, stop]` slicing.
 
 ### `key-value-tables` ✅
 
-- **Prerequisites**: `sequences`, `strings`, `booleans`
+- **Prerequisites**: `list-comprehensions`
 - **Teaches**: Key-value table literals (`key: value`, `:var` variable punning, `[expr]: value` computed keys, brace-free key-value lines), `.key` vs `[key]` access, deleting keys by assigning `nil` (and why `nil` cannot be stored in a table), checking arbitrary table emptiness safely with `next(t) == nil`, nested tables, and Lua's unified sequence-and-map table model.
 - **Concept Exercise Idea**: *High Score Board* (existing story: `high-score-board`) -- manage player score records using `:var` punning, computed keys, `nil` key removal, and `next` emptiness checks.
 
@@ -166,19 +144,19 @@ This branch covers Lua's unified table data structure through MoonScript's seque
 
 ### `table-comprehensions` ✅
 
-- **Prerequisites**: `loops`, `key-value-tables`
+- **Prerequisites**: `key-value-tables`
 - **Teaches**: Iterating key-value tables with `pairs`, `{key_expr, val_expr for k, v in pairs tbl}`, indexing sequences into lookup maps (`{item, true for item in *seq}`), filtering with `when`, and key-value inversion.
 - **Concept Exercise Idea**: *Bonus Board* (new story) -- filter top scores, apply point multipliers, invert player mappings, and index sequence items into lookup tables using `pairs` and `{...}` table comprehensions.
 
 ### `destructuring` ✅
 
-- **Prerequisites**: `key-value-tables`, `functions`
+- **Prerequisites**: `modules-and-imports`
 - **Teaches**: Key-value and sequence destructuring (`{:name, :role} = record`, `{name: alias} = record`, `{first, second} = items`), nested destructuring, MoonScript 0.7+ mixed destructuring in multiple assignment (`ok, {:payload} = call!`), and MoonScript 0.7+ function parameter destructuring with default parameter values (`configure = (name, {:host, :port}, retries = 3) ->`).
 - **Concept Exercise Idea**: *Config Unpacker* (new story) -- extract nested service options with defaults, unpack multi-return status and payload tuples, and accept destructured option tables directly in function parameter lists.
 
 ### `closures` ✅
 
-- **Prerequisites**: `functions`, `list-comprehensions`
+- **Prerequisites**: `list-comprehensions`
 - **Teaches**: First-class functions, lexical closures capturing mutable upvalues, returning functions from functions (factories and stateful helpers), higher-order comparator and predicate functions (`table.sort`), and passing inline `->` callbacks without parentheses.
 - **Concept Exercise Idea**: *Pipeline Filter* (new story) -- compose stateful predicate, transform, and comparator closures and chain higher-order pipeline helpers.
 
@@ -188,19 +166,19 @@ This branch covers MoonScript's lexical scoping safeguards, module organization,
 
 ### `lexical-scope` ✅
 
-- **Prerequisites**: `functions`
+- **Prerequisites**: `closures`
 - **Teaches**: MoonScript's local-by-default rule and the outer-variable reassignment gotcha, explicit `local` declarations (`local x`, `local *`, `local ^`) for deliberate shadowing and mutual recursion, the `using` clause (`(x using nil) ->`, `(x using allowed) ->`) to prevent accidental upvalue mutation, standalone `do ...` block expressions, and `export` (alongside Lua 5.5's reserved `global` keyword and why returning module tables is preferred over globals).
 - **Concept Exercise Idea**: *Scope Guard* (new story) -- isolate state from outer-scope shadowing hazards using `local`, `using` clauses, mutually recursive local helpers, and `do` block expressions.
 
 ### `modules-and-imports` ✅
 
-- **Prerequisites**: `lexical-scope`, `key-value-tables`
+- **Prerequisites**: `key-value-tables`, `lexical-scope`
 - **Teaches**: Loading and `package.loaded` caching with `require`, MoonScript module return patterns, `import a, b from mod` (including MoonScript 0.7+ flexible multi-line `import` lists), and bound method imports (`import \method from obj`).
 - **Concept Exercise Idea**: *Unit Registry* (new story) -- organize a multi-helper conversion module and selectively import functions and bound methods using `require` and `import ... from`.
 
 ### `coroutines` ✅
 
-- **Prerequisites**: `iterators`, `closures`
+- **Prerequisites**: `iterators`
 - **Teaches**: Cooperative multitasking and demand-driven generators with `coroutine.create`, `coroutine.resume`, `coroutine.yield`, `coroutine.wrap` (integrating directly with `for ... in`), `coroutine.status`, `coroutine.isyieldable`, and `coroutine.close`.
 - **Concept Exercise Idea**: *Take-a-Number* (existing story: `take-a-number`, adapted for coroutines) -- build a stateful ticket-dispenser state machine and lazy sequence generator using `coroutine.create`, `yield`, `resume`, and `wrap`.
 
@@ -228,13 +206,13 @@ This branch introduces MoonScript's class system, `with` blocks, inheritance, op
 
 ### `class-metamethods` ✅
 
-- **Prerequisites**: `classes`
+- **Prerequisites**: `inheritance`
 - **Teaches**: Defining Lua metamethods directly inside a MoonScript `class`: string conversion (`__tostring`), custom equality and ordering (`__eq`, `__lt`, `__le`), arithmetic operator overloading (`__add`, `__sub`, `__mul`, `__div`, `__unm`), and callable instances (`__call`).
 - **Concept Exercise Idea**: *Currency Value* (new story) -- implement an immutable currency amount class supporting `+`, `-`, `*`, `==`, `<`, `tostring`, and callable conversion via `__call`.
 
 ### `metatables` ✅
 
-- **Prerequisites**: `class-metamethods`, `inheritance`
+- **Prerequisites**: `class-metamethods`
 - **Teaches**: Raw Lua metatable mechanics on tables: `setmetatable`, `getmetatable`, `__index` (fallback table vs dynamic lookup function), `__newindex` (intercepting writes and read-only proxy tables), `rawget`, `rawset`, `rawequal`, and how MoonScript compiles classes into metatables under the hood.
 - **Concept Exercise Idea**: *Read-Only Schema* (new story) -- implement default-valued tables, write-validated records, and read-only proxy wrappers using `setmetatable`, `__index`, `__newindex`, `rawget`, and `rawset`.
 
@@ -244,25 +222,25 @@ This branch covers UTF-8 Unicode handling, formatted strings, Lua's built-in pat
 
 ### `utf8-strings` ✅
 
-- **Prerequisites**: `strings`, `loops`
+- **Prerequisites**: `loops`
 - **Teaches**: Byte strings vs UTF-8 codepoints (why `#str`, `string.sub`, and `string.reverse` operate on raw bytes), and Lua 5.5's `utf8` library (`utf8.len`, `utf8.codes`, `utf8.codepoint`, `utf8.char`, `utf8.charpattern`, and Lua 5.5's two-value `utf8.offset` returning start and final byte positions).
 - **Concept Exercise Idea**: *Unicode Inspector* (new story) -- count codepoints, slice multi-byte UTF-8 text safely with `utf8.offset`, and transform characters using `utf8.codes` and `utf8.char`.
 
 ### `string-formatting` ✅
 
-- **Prerequisites**: `strings`, `numbers`
+- **Prerequisites**: `strings`
 - **Teaches**: `string.format` (`%s`, `%d`, `%i`, `%x`/`%02X`, `%o`, `%.2f`, `%e`, `%q`, width, zero-padding, and left-alignment flags), `tostring`, and `tonumber(str, base)` for base-2 through base-36 parsing.
 - **Concept Exercise Idea**: *Logs, Logs, Logs!* (existing story: `logs-logs-logs`, adapted for `string.format` and `tonumber`) -- parse numeric and hexadecimal severity codes and format aligned diagnostic log entries.
 
 ### `lua-patterns` ✅
 
-- **Prerequisites**: `strings`, `loops`, `key-value-tables`
+- **Prerequisites**: `modules-and-imports`
 - **Teaches**: `string.find`, `string.match`, `string.gmatch`, `string.gsub` (with string, table, and function replacements), character classes (`%a`, `%d`, `%s`, `%w`, `%p`, uppercase complements, `[set]`), quantifiers (`*`, `+`, `-` non-greedy, `?`), anchors (`^`, `$`), captures and position captures `()`, `%bxy` balanced delimiters, `%f[set]` frontier patterns, and key differences from PCRE regular expressions.
 - **Concept Exercise Idea**: *Parsing Log Files* (existing story: `parsing-log-files`) -- validate record prefixes, extract fields, match balanced bracket tags, and redact tokens using Lua patterns.
 
 ### `re-parsing` ✅
 
-- **Prerequisites**: `lua-patterns`, `modules-and-imports`
+- **Prerequisites**: `lua-patterns`
 - **Teaches**: The bundled `re` module (`require 're'`) for Parsing Expression Grammars written as text: `re.match`, `re.find`, `re.gsub`, and `re.compile`, the pattern syntax (literals, `[sets]`, `.`, `*`/`+`/`?`/`^n`/`^+n`/`^-n` repetition, ordered choice `/`, predicates `&` and `!`, named rules and `<name>` references), captures (`{ }`, `{: :}`, `{~ ~}`, `->` with a string, table, or function, `=>`, `>>`), definitions tables for passing in functions and named patterns, and how PEG semantics differ from Lua patterns (ordered choice, no backtracking into a completed choice, recursion for nested structures).
 - **Concept Exercise Idea**: *Regular Chatbot* (existing story: `regular-chatbot`, adapted for `re`) -- check a command prefix, strip encrypted emoji with `re.gsub`, validate a fixed phone-number format, collect domain names, capture a greeting name, split simple CSV into a list capture, total a duration with a definitions table, and check nested brackets with a recursive grammar.
   `re` has no ignore-case flag, so the case-insensitive command check needs an idiom such as `[Cc][Hh]...` or lower-casing the input first.
@@ -273,19 +251,19 @@ This branch covers MoonScript's built-in utility module and the core LuaRocks li
 
 ### `date-and-time` ✅
 
-- **Prerequisites**: `string-formatting`, `modules-and-imports`
+- **Prerequisites**: `modules-and-imports`
 - **Teaches**: `os.time`, `os.date` (`*t` and UTC `!*t` date tables, format specifiers, date-table normalization and `isdst` DST caveats), `os.difftime`, and timezone-aware parsing and formatting with bundled `lua-tz` (`require 'tz'`).
 - **Concept Exercise Idea**: *Booking Up for Beauty* (existing story: `booking-up-for-beauty`) -- parse appointment timestamps, compute date offsets, and format UTC and timezone-aware confirmations with `os.time`, `os.date`, and `tz`.
 
 ### `moon-utilities` ✅
 
-- **Prerequisites**: `modules-and-imports`, `metatables`
+- **Prerequisites**: `inheritance`
 - **Teaches**: MoonScript's built-in `moon` helper module (`require 'moon'`): value inspection (`p`), MoonScript class and instance introspection (`moon.type`, MoonScript 0.6+ `is_instance_of`), table helpers (`fold`, `copy`, `defaultbl`, `extend`), and mixin/method composition (`mixin`, `mixin_object`, `mixin_table`, `bind_methods`).
 - **Concept Exercise Idea**: *Trait Composer* (new story) -- inspect class hierarchies with `moon.type` and `is_instance_of`, group records with `defaultbl` and `fold`, and compose reusable traits across classes and objects with `mixin` and `bind_methods`.
 
 ### `penlight` ✅
 
-- **Prerequisites**: `modules-and-imports`, `list-comprehensions`, `classes`
+- **Prerequisites**: `classes`
 - **Teaches**: Bundled Penlight collection and table utilities: `pl.List` (slicing, `map`, `filter`, `reduce`, `join`, `contains`), `pl.Set` (membership, union `+`, intersection `*`, difference `-`, subset `<`), and `pl.tablex` (`deepcopy`, `deepcompare`, `merge`, `index_map`, `keys`, `values`).
 - **Concept Exercise Idea**: *Tag Catalog* (new story) -- manipulate ordered item lists with `pl.List`, compute tag set algebra with `pl.Set`, and diff or merge nested metadata tables with `pl.tablex`.
 

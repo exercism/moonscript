@@ -29,4 +29,3 @@ The Concepts this exercise unlocks are:
 ## Prerequisites
 
 - `lua-patterns`
-- `modules-and-imports`

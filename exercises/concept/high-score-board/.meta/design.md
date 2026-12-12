@@ -26,6 +26,4 @@ The Concepts this exercise unlocks are:
 
 ## Prerequisites
 
-- `sequences`
-- `strings`
-- `booleans`
+- `list-comprehensions`

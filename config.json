@@ -88,8 +88,9 @@
           "conditionals"
         ],
         "prerequisites": [
+          "numbers",
           "booleans",
-          "numbers"
+          "strings"
         ],
         "status": "wip"
       },
@@ -101,7 +102,9 @@
           "sequences"
         ],
         "prerequisites": [
-          "numbers"
+          "numbers",
+          "booleans",
+          "strings"
         ],
         "status": "wip"
       },
@@ -113,8 +116,7 @@
           "loops"
         ],
         "prerequisites": [
-          "conditionals",
-          "sequences"
+          "functions"
         ],
         "status": "wip"
       },
@@ -139,9 +141,7 @@
           "key-value-tables"
         ],
         "prerequisites": [
-          "sequences",
-          "strings",
-          "booleans"
+          "list-comprehensions"
         ],
         "status": "wip"
       },
@@ -177,7 +177,6 @@
           "table-comprehensions"
         ],
         "prerequisites": [
-          "loops",
           "key-value-tables"
         ],
         "status": "wip"
@@ -190,8 +189,7 @@
           "string-formatting"
         ],
         "prerequisites": [
-          "strings",
-          "numbers"
+          "strings"
         ],
         "status": "wip"
       },
@@ -203,7 +201,7 @@
           "lexical-scope"
         ],
         "prerequisites": [
-          "functions"
+          "closures"
         ],
         "status": "wip"
       },
@@ -215,8 +213,8 @@
           "iterators"
         ],
         "prerequisites": [
-          "table-comprehensions",
-          "functions"
+          "closures",
+          "key-value-tables"
         ],
         "status": "wip"
       },
@@ -228,7 +226,6 @@
           "closures"
         ],
         "prerequisites": [
-          "functions",
           "list-comprehensions"
         ],
         "status": "wip"
@@ -241,8 +238,7 @@
           "destructuring"
         ],
         "prerequisites": [
-          "key-value-tables",
-          "functions"
+          "modules-and-imports"
         ],
         "status": "wip"
       },
@@ -254,8 +250,8 @@
           "modules-and-imports"
         ],
         "prerequisites": [
-          "lexical-scope",
-          "key-value-tables"
+          "key-value-tables",
+          "lexical-scope"
         ],
         "status": "wip"
       },
@@ -279,9 +275,7 @@
           "lua-patterns"
         ],
         "prerequisites": [
-          "strings",
-          "loops",
-          "key-value-tables"
+          "modules-and-imports"
         ],
         "status": "wip"
       },
@@ -293,7 +287,6 @@
           "utf8-strings"
         ],
         "prerequisites": [
-          "strings",
           "loops"
         ],
         "status": "wip"
@@ -306,8 +299,7 @@
           "coroutines"
         ],
         "prerequisites": [
-          "iterators",
-          "closures"
+          "iterators"
         ],
         "status": "wip"
       },
@@ -331,7 +323,7 @@
           "class-metamethods"
         ],
         "prerequisites": [
-          "classes"
+          "inheritance"
         ],
         "status": "wip"
       },
@@ -343,7 +335,6 @@
           "date-and-time"
         ],
         "prerequisites": [
-          "string-formatting",
           "modules-and-imports"
         ],
         "status": "wip"
@@ -356,8 +347,7 @@
           "metatables"
         ],
         "prerequisites": [
-          "class-metamethods",
-          "inheritance"
+          "class-metamethods"
         ],
         "status": "wip"
       },
@@ -381,8 +371,7 @@
           "moon-utilities"
         ],
         "prerequisites": [
-          "modules-and-imports",
-          "metatables"
+          "inheritance"
         ],
         "status": "wip"
       },
@@ -394,8 +383,6 @@
           "penlight"
         ],
         "prerequisites": [
-          "modules-and-imports",
-          "list-comprehensions",
           "classes"
         ],
         "status": "wip"
@@ -408,8 +395,7 @@
           "re-parsing"
         ],
         "prerequisites": [
-          "lua-patterns",
-          "modules-and-imports"
+          "lua-patterns"
         ],
         "status": "wip"
       }

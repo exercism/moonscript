@@ -29,6 +29,4 @@ The Concepts this exercise unlocks are:
 
 ## Prerequisites
 
-- `modules-and-imports`
-- `list-comprehensions`
 - `classes`

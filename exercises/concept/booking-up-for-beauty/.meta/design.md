@@ -30,5 +30,4 @@ The Concepts this exercise unlocks are:
 
 ## Prerequisites
 
-- `string-formatting`
 - `modules-and-imports`

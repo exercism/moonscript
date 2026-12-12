@@ -399,6 +399,19 @@
           "classes"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "regular-chatbot",
+        "name": "Regular Chatbot",
+        "uuid": "8cadb35a-7ee8-4a06-adab-b36a7d1e31e3",
+        "concepts": [
+          "re-parsing"
+        ],
+        "prerequisites": [
+          "lua-patterns",
+          "modules-and-imports"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

@@ -8,5 +8,5 @@ Iterators are described in the manual in "The generic for loop" under the [For S
 There is a thorough tutorial at [Lua Iterators][tutorialspoint].
 
 
-[lua-for]: https://www.lua.org/manual/5.4/manual.html#3.3.5
+[lua-for]: https://www.lua.org/manual/5.5/manual.html#3.3.5
 [tutorialspoint]: https://www.tutorialspoint.com/lua/lua_iterators.htm

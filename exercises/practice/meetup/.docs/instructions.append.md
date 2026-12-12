@@ -10,6 +10,6 @@ You'll need to use Lua's builtin [`os.date`][lua-os-date] and [`os.time`][lua-os
 - `os.date(format, time)` converts an integer time value into a formatted string.
   The format string is described in your [`strftime(3)`][strftime] man page.
 
-[lua-os-date]: https://www.lua.org/manual/5.4/manual.html#pdf-os.date
-[lua-os-time]: https://www.lua.org/manual/5.4/manual.html#pdf-os.time
+[lua-os-date]: https://www.lua.org/manual/5.5/manual.html#pdf-os.date
+[lua-os-time]: https://www.lua.org/manual/5.5/manual.html#pdf-os.time
 [strftime]: https://manpage.me/index.cgi?apropos=0&q=strftime&sektion=3&manpath=Debian+8.1.0&arch=default&format=html

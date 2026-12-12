@@ -299,9 +299,9 @@ This branch covers MoonScript's built-in utility module and the core LuaRocks li
 Before and after building out the concepts and concept exercises:
 
 - [x] Confirm `exercism/moonscript-test-runner` runs MoonScript 0.8.0 on Lua 5.5 to match CI.
-- [ ] Update `.github/workflows/pr.yml` so changed `.moon` files under `exercises/concept/<slug>/` also trigger `bin/verify-exercises` on pull requests (`bin/verify-exercises` itself already checks `exercises/{concept,practice}`).
-- [ ] Update `docs/track_topics/track-structure.md` and `STYLE.md` to document the `docs/learning-path-development/` directory, concept exercise layout, active-`it` test rule for concept exercises, and learning-path `snake_case` / `SCREAMING_SNAKE_CASE` / `PascalCase` naming convention.
-- [ ] Update Lua reference manual links across track documentation from Lua 5.4 to Lua 5.5 where appropriate.
+- [x] Update `.github/workflows/pr.yml` so changed `.moon` files under `exercises/concept/<slug>/` also trigger `bin/verify-exercises` on pull requests (`bin/verify-exercises` itself already checks `exercises/{concept,practice}`).
+- [x] Update `docs/track_topics/track-structure.md` and `STYLE.md` to document the `docs/learning-path-development/` directory, concept exercise layout, active-`it` test rule for concept exercises, and learning-path `snake_case` / `SCREAMING_SNAKE_CASE` / `PascalCase` naming convention.
+- [x] Update Lua reference manual links across track documentation from Lua 5.4 to Lua 5.5 where appropriate.
 - [ ] Compare the completed concepts against the official MoonScript Language Guide and Lua 5.5 Reference Manual to verify completeness.
 - [ ] Apply the idiomatic `.meta/example.moon` updates planned in [PRACTICE_EXERCISE_UPGRADES.md][practice-upgrades] so zero- and thin-coverage concepts are demonstrated in difficulty <= 6 practice exercises.
 - [ ] Scan practice exercises to determine which concepts they practice, and populate `practices` and `prerequisites` in `config.json`:

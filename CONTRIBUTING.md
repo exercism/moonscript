@@ -324,8 +324,8 @@ This repository includes configuration and workflow skills for AI coding agents:
 [gh-issues]: https://github.com/exercism/moonscript/issues
 [gh-pulls]: https://github.com/exercism/moonscript/pulls
 [luassert]: https://github.com/lunarmodules/luassert/blob/master/src/assertions.lua
-[string-find]: https://www.lua.org/manual/5.4/manual.html#pdf-string.find
-[string-match]: https://www.lua.org/manual/5.4/manual.html#pdf-string.match
+[string-find]: https://www.lua.org/manual/5.5/manual.html#pdf-string.find
+[string-match]: https://www.lua.org/manual/5.5/manual.html#pdf-string.match
 [style]: ./STYLE.md
 [spec-helpers]: ./lib/spec_helpers.moon
 [assertions]: ./lib/spec_helpers/assertions.moon

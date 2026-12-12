@@ -3,7 +3,7 @@
   "slug": "moonscript",
   "active": true,
   "status": {
-    "concept_exercises": false,
+    "concept_exercises": true,
     "test_runner": true,
     "representer": false,
     "analyzer": false
@@ -42,7 +42,7 @@
           "basics"
         ],
         "prerequisites": [],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "freelancer-rates",
@@ -54,7 +54,7 @@
         "prerequisites": [
           "basics"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "annalyns-infiltration",
@@ -66,7 +66,7 @@
         "prerequisites": [
           "basics"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "poetry-club-door-policy",
@@ -78,7 +78,7 @@
         "prerequisites": [
           "basics"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "cars-assemble",
@@ -92,7 +92,7 @@
           "booleans",
           "strings"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "language-list",
@@ -106,7 +106,7 @@
           "booleans",
           "strings"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "bird-watcher",
@@ -118,7 +118,7 @@
         "prerequisites": [
           "functions"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "lasagna-master",
@@ -131,7 +131,7 @@
           "conditionals",
           "sequences"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "high-score-board",
@@ -143,7 +143,7 @@
         "prerequisites": [
           "list-comprehensions"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "calculator-conundrum",
@@ -155,7 +155,7 @@
         "prerequisites": [
           "functions"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "tracks-on-tracks-on-tracks",
@@ -167,7 +167,7 @@
         "prerequisites": [
           "loops"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "bonus-board",
@@ -179,7 +179,7 @@
         "prerequisites": [
           "key-value-tables"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "logs-logs-logs",
@@ -191,7 +191,7 @@
         "prerequisites": [
           "strings"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "scope-guard",
@@ -203,7 +203,7 @@
         "prerequisites": [
           "closures"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "windowed-stream",
@@ -216,7 +216,7 @@
           "closures",
           "key-value-tables"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "pipeline-filter",
@@ -228,7 +228,7 @@
         "prerequisites": [
           "list-comprehensions"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "config-unpacker",
@@ -240,7 +240,7 @@
         "prerequisites": [
           "modules-and-imports"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "unit-registry",
@@ -253,7 +253,7 @@
           "key-value-tables",
           "lexical-scope"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "elons-toys",
@@ -265,7 +265,7 @@
         "prerequisites": [
           "destructuring"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "parsing-log-files",
@@ -277,7 +277,7 @@
         "prerequisites": [
           "modules-and-imports"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "unicode-inspector",
@@ -289,7 +289,7 @@
         "prerequisites": [
           "loops"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "take-a-number",
@@ -301,7 +301,7 @@
         "prerequisites": [
           "iterators"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "handler-hierarchy",
@@ -313,7 +313,7 @@
         "prerequisites": [
           "classes"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "currency-value",
@@ -325,7 +325,7 @@
         "prerequisites": [
           "inheritance"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "booking-up-for-beauty",
@@ -337,7 +337,7 @@
         "prerequisites": [
           "modules-and-imports"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "read-only-schema",
@@ -349,7 +349,7 @@
         "prerequisites": [
           "class-metamethods"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "request-builder",
@@ -361,7 +361,7 @@
         "prerequisites": [
           "classes"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "trait-composer",
@@ -373,7 +373,7 @@
         "prerequisites": [
           "inheritance"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "tag-catalog",
@@ -385,7 +385,7 @@
         "prerequisites": [
           "classes"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "regular-chatbot",
@@ -397,7 +397,7 @@
         "prerequisites": [
           "lua-patterns"
         ],
-        "status": "wip"
+        "status": "beta"
       }
     ],
     "practice": [

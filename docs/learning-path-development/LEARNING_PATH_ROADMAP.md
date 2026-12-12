@@ -310,6 +310,6 @@ Before and after building out the concepts and concept exercises:
   - Keep each exercise's `practices` array under 10 items (most relevant concepts only).
   - Minimize unnecessary duplication across exercises.
 - [x] Review existing `.docs/instructions.append.md` files (`complex-numbers`, `flatten-array`, `gigasecond`, `markdown`, `meetup`, `series`) to check whether any are superseded by concept documentation.
-- [ ] Flip `"concept_exercises": true` in `config.json` and update any track docs stating the track does not yet have a learning path.
+- [x] Flip `"concept_exercises": true` in `config.json` and update any track docs stating the track does not yet have a learning path.
 
 [practice-upgrades]: ./PRACTICE_EXERCISE_UPGRADES.md

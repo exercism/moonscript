@@ -302,13 +302,14 @@ Before and after building out the concepts and concept exercises:
 - [x] Update `.github/workflows/pr.yml` so changed `.moon` files under `exercises/concept/<slug>/` also trigger `bin/verify-exercises` on pull requests (`bin/verify-exercises` itself already checks `exercises/{concept,practice}`).
 - [x] Update `docs/track_topics/track-structure.md` and `STYLE.md` to document the `docs/learning-path-development/` directory, concept exercise layout, active-`it` test rule for concept exercises, and learning-path `snake_case` / `SCREAMING_SNAKE_CASE` / `PascalCase` naming convention.
 - [x] Update Lua reference manual links across track documentation from Lua 5.4 to Lua 5.5 where appropriate.
-- [ ] Compare the completed concepts against the official MoonScript Language Guide and Lua 5.5 Reference Manual to verify completeness.
+- [x] Compare the completed concepts against the official MoonScript Language Guide and Lua 5.5 Reference Manual to verify completeness.
 - [ ] Apply the idiomatic `.meta/example.moon` updates planned in [PRACTICE_EXERCISE_UPGRADES.md][practice-upgrades] so zero- and thin-coverage concepts are demonstrated in difficulty <= 6 practice exercises.
-- [ ] Scan practice exercises to determine which concepts they practice, and populate `practices` and `prerequisites` in `config.json`:
+  Deferred for now.
+- [x] Scan practice exercises to determine which concepts they practice, and populate `practices` and `prerequisites` in `config.json`:
   - `practices` exercises should generally be difficulty 6 or less.
   - Keep each exercise's `practices` array under 10 items (most relevant concepts only).
   - Minimize unnecessary duplication across exercises.
-- [ ] Review existing `.docs/instructions.append.md` files (`complex-numbers`, `flatten-array`, `gigasecond`, `markdown`, `meetup`, `series`) to check whether any are superseded by concept documentation.
+- [x] Review existing `.docs/instructions.append.md` files (`complex-numbers`, `flatten-array`, `gigasecond`, `markdown`, `meetup`, `series`) to check whether any are superseded by concept documentation.
 - [ ] Flip `"concept_exercises": true` in `config.json` and update any track docs stating the track does not yet have a learning path.
 
 [practice-upgrades]: ./PRACTICE_EXERCISE_UPGRADES.md

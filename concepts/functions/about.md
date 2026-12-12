@@ -83,6 +83,19 @@ packed_len = packed.n                      -- 3
 a, b, c = table.unpack packed, 1, packed.n -- "x", nil, "z"
 ```
 
+## Splitting arguments over several lines
+
+A long argument list can continue on the next line.
+End the line with a comma, and indent the following lines further than the line that starts the call.
+All the continuation lines must have the same indentation.
+
+```moonscript
+total = (a, b, c, d) -> a + b + c + d
+
+sum = total 1, 2,
+  3, 4            -- 10
+```
+
 ## Explicit `return` and bare `return`
 
 MoonScript implicitly returns the last expression in a function, but explicit `return` is supported for early exits:

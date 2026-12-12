@@ -154,7 +154,7 @@ total = padded_area 10, 5, 2 -- 126
 
 ### Pitfalls with parenthesis-free calls
 
-Two whitespace and precedence rules are worth keeping in mind when omitting call parentheses:
+Some whitespace and precedence rules are worth keeping in mind when omitting call parentheses:
 
 1. **Parenthesis-free calls swallow trailing arithmetic**: In `double 3 + 4`, everything after the space is parsed as the argument list, compiling to `double(3 + 4)` rather than `double(3) + 4`.
    When using a function call inside an arithmetic expression, either write `double(3)` with argument parentheses or group the call as `(double 3)`:
@@ -171,6 +171,18 @@ Two whitespace and precedence rules are worth keeping in mind when omitting call
 
 2. **No space before call parentheses**: Attach `(` directly to the function name (`perimeter(10, 5)` or `default_zoom()`).
    Putting a space before `(` starts a parenthesis-free call whose argument is a parenthesized expression, so `perimeter (10, 5)` and `default_zoom ()` both fail to compile.
+
+3. **A minus sign touching only the next word is negation**: `x - y` and `x-y` subtract, but `x -y` calls `x` with the argument `-y`.
+
+4. **A string without a space is the whole argument**: `shout"a" .. "b"` calls `shout("a")` and then appends `"b"`, while `shout "a" .. "b"` passes `"ab"` to `shout`.
+   The form without a space comes from Lua, where a call with a single string literal can omit the parentheses: `func"arg"` is the same as `func("arg")`.
+
+   ```moonscript
+   shout = (s) -> s\upper!
+
+   first_only = shout"a" .. "b"   -- "Ab"
+   whole = shout "a" .. "b"       -- "AB"
+   ```
 
 ## Returning a module table
 

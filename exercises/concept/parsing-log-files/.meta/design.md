@@ -17,7 +17,7 @@ The goal of this exercise is to introduce Lua string patterns.
 
 - Position captures and back-references.
 - A function as the replacement in `gsub`.
-- The `re` module and LPeg (covered in `re-parsing`, `lpeg-patterns`, and `lpeg-captures`).
+- The `re` module (covered in `re-parsing`) and LPeg.
 
 ## Concepts
 

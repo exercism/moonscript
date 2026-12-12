@@ -70,9 +70,6 @@ flowchart TD
     kv_tables --> patterns
     patterns --> re_parsing["re-parsing"]
     modules --> re_parsing
-    re_parsing --> lpeg_patterns["lpeg-patterns"]
-    lpeg_patterns --> lpeg_captures["lpeg-captures"]
-    closures --> lpeg_captures
 
     formatting --> date_time["date-and-time"]
     modules --> date_time
@@ -243,7 +240,7 @@ This branch introduces MoonScript's class system, `with` blocks, inheritance, op
 
 ## Branch 5: Text, Unicode, Formatting, and Parsing
 
-This branch covers UTF-8 Unicode handling, formatted strings, Lua's built-in pattern matcher, declarative grammar parsing with the `re` module, and LPeg pattern matching, captures, and grammars.
+This branch covers UTF-8 Unicode handling, formatted strings, Lua's built-in pattern matcher, and declarative grammar parsing with the `re` module.
 
 ### `utf8-strings` ✅
 
@@ -267,19 +264,8 @@ This branch covers UTF-8 Unicode handling, formatted strings, Lua's built-in pat
 
 - **Prerequisites**: `lua-patterns`, `modules-and-imports`
 - **Teaches**: The bundled `re` module (`require 're'`) for Parsing Expression Grammars written as text: `re.match`, `re.find`, `re.gsub`, and `re.compile`, the pattern syntax (literals, `[sets]`, `.`, `*`/`+`/`?`/`{n,m}` repetition, ordered choice `/`, predicates `&` and `!`, named rules and `<name>` references), captures (`( )`, `{ }`, `{: :}`, `{~ ~}`, `->` with a string, table, or function, `=>`, `~>`), definitions tables for passing in functions and named patterns, and how PEG semantics differ from Lua patterns (ordered choice, no backtracking into a completed choice, recursion for nested structures).
-- **Concept Exercise Idea**: *Config Reader* (new story) -- parse `key = value` lines, sections, and comments into nested tables using `re` grammars, captures, and a definitions table.
-
-### `lpeg-patterns`
-
-- **Prerequisites**: `re-parsing`
-- **Teaches**: Matching with bundled `lpeg` and no captures: primitives (`P` for strings, counts, and booleans, `S`, `R`, `B`), combinators (`*` sequence, `+` ordered choice, `-` difference, `^` repetition including `^-n`, `#` and `-patt` predicates), operator precedence pitfalls, `lpeg.match` (including the init position and its return of the end position), `lpeg.locale`, `lpeg.type`, and how each `re` construct maps to its `lpeg` function.
-- **Concept Exercise Idea**: *Token Checker* (new story) -- validate identifiers, numbers, and delimited tokens with `lpeg` primitives and combinators, anchoring with `* -1` and reporting match positions.
-
-### `lpeg-captures`
-
-- **Prerequisites**: `lpeg-patterns`, `closures`
-- **Teaches**: Building values with `lpeg` captures (`C`, `Ct`, `Cg`, `Cc`, `Cp`, `Cs`, `Cf`, and `/` with a function, table, or string), and recursive grammars (`lpeg.V` and grammar tables) that fold results into nested tables.
-- **Concept Exercise Idea**: *Expression Parser* (new story) -- parse structured query filters and parenthesized expressions into AST tables using `lpeg` captures and recursive grammars.
+- **Concept Exercise Idea**: *Regular Chatbot* (existing story: `regular-chatbot`, adapted for `re`) -- check a command prefix, strip encrypted emoji with `re.gsub`, validate a fixed phone-number format, collect domain names, capture a greeting name, and split simple CSV into a list capture.
+  `re` has no ignore-case flag, so the case-insensitive command check needs an idiom such as `[Cc][Hh]...` or lower-casing the input first.
 
 ## Branch 6: Ecosystem and Standard Utilities
 
@@ -309,6 +295,16 @@ This branch covers MoonScript's built-in utility module and the core LuaRocks li
 - `dynamic-compilation-and-env`: Lexical environments (`_ENV`), `load`, `moon.run_with_scope`, runtime MoonScript compilation via `moonscript.base` (`to_lua`, `loadstring`), and `moonc --transform` AST transforms.
 - `weak-tables-and-gc`: Weak/ephemeron tables via `__mode` (`'k'`, `'v'`, `'kv'`) for caches and memoization, `__gc` finalizers, and `collectgarbage`.
 - `testing-with-busted`: Writing `busted` test suites (`describe`, `it`, `pending`, `before_each`, `luassert` matchers `assert.are.same`, `assert.has.errors`, spies, and stubs).
+
+- `lpeg-patterns`
+  - **Prerequisites**: `re-parsing`
+  - **Teaches**: Matching with bundled `lpeg` and no captures: primitives (`P` for strings, counts, and booleans, `S`, `R`, `B`), combinators (`*` sequence, `+` ordered choice, `-` difference, `^` repetition including `^-n`, `#` and `-patt` predicates), operator precedence pitfalls, `lpeg.match` (including the init position and its return of the end position), `lpeg.locale`, `lpeg.type`, and how each `re` construct maps to its `lpeg` function.
+  - **Concept Exercise Idea**: *Token Checker* (new story) -- validate identifiers, numbers, and delimited tokens with `lpeg` primitives and combinators, anchoring with `* -1` and reporting match positions.
+
+- `lpeg-captures`
+  - **Prerequisites**: `lpeg-patterns`, `closures`
+  - **Teaches**: Building values with `lpeg` captures (`C`, `Ct`, `Cg`, `Cc`, `Cp`, `Cs`, `Cf`, and `/` with a function, table, or string), and recursive grammars (`lpeg.V` and grammar tables) that fold results into nested tables.
+  - **Concept Exercise Idea**: *Expression Parser* (new story) -- parse structured query filters and parenthesized expressions into AST tables using `lpeg` captures and recursive grammars.
 
 - `binary-packing`
   - **Prerequisites**: `string-formatting`, `sequences`

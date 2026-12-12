@@ -35,13 +35,21 @@ Read the exercise `name` from `config.json` (`.exercises.concept[] | select(.slu
 
 This guard comes before anything else, so do not read the instructions, propose scenes or ask the user questions until it passes.
 
+An exercise can borrow another icon through an `icon` field in its own config, so read that first.
+The icon to look for is that value, or the slug if there is no field:
+
 ```bash
-gh api repos/exercism/website-icons/contents/exercises --jq '.[].name' | grep -E -x '<slug>\.(svg|png)'
+jq -r '.icon // "<slug>"' exercises/concept/<slug>/.meta/config.json
+```
+
+```bash
+gh api repos/exercism/website-icons/contents/exercises --jq '.[].name' | grep -E -x '<icon>\.(svg|png)'
 ```
 
 The match must be on the exact filename, so that one slug does not match another that contains it.
-If it prints anything, report that `<slug>` already has an icon and stop.
+If it prints anything, report that `<slug>` already has an icon, naming the icon if it is borrowed, and stop.
 Do not offer to replace it; a redesign is a different request.
+If the `icon` field names an icon that does not exist, say so and ask how to continue.
 
 Then look for an open or closed request:
 

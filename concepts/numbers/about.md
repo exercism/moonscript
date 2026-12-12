@@ -83,6 +83,23 @@ balance /= 2    -- 71.5
 These operators compile to standard Lua reassignments (for example, `balance += 50` compiles to `balance = balance + 50`).
 Note that MoonScript 0.8.0 does not support `//=` or `^=`; write `value = value // step` or `value = value ^ exp` instead.
 
+## Strings in arithmetic
+
+Lua converts a string that looks like a number when you use it with an arithmetic operator.
+An integer string becomes an integer, and a string such as `"3.0"` becomes a float.
+The reverse happens with `..`, which turns numbers into strings.
+
+```moonscript
+sum = "10" + 1        -- 11
+half_float = "3.0" + 1 -- 4.0
+product = "10" * "2"  -- 20
+joined = 10 .. 20     -- "1020"
+same = "10" == 10     -- false, comparisons do not convert
+```
+
+A string that is not a number, such as `"ten" + 1`, raises an error.
+Relying on this conversion hides mistakes, so prefer to convert explicitly with `tonumber`.
+
 ## Bitwise operators
 
 Lua 5.5 operates on 64-bit integers for bitwise operations:
@@ -142,5 +159,33 @@ ceiling = math.ceil 19.05      -- 20 (integer)
 ```
 
 Remember from `basics` that parenthesis-free calls swallow trailing arguments, so use parentheses when nesting `math` calls inside larger expressions (for example, `math.floor(x) + 1`).
+
+## Random numbers
+
+`math.random` returns a pseudo-random number, and its arguments choose the range.
+
+- `math.random!` -- a float from `0` up to, but not including, `1`.
+- `math.random(n)` -- an integer from `1` to `n`, inclusive.
+- `math.random(m, n)` -- an integer from `m` to `n`, inclusive.
+
+```moonscript
+chance = math.random!          -- such as 0.4217
+die = math.random 6            -- 1 to 6
+offset = math.random -5, 5     -- -5 to 5
+letters = {"a", "b", "c"}
+pick = letters[math.random #letters]
+```
+
+Lua seeds the generator differently each time a program starts.
+Call `math.randomseed(n)` to make the same sequence of numbers repeat, which helps when debugging.
+
+```moonscript
+math.randomseed 42
+first = math.random!
+math.randomseed 42
+first == math.random!  -- true
+```
+
+The generator is not suitable for passwords or other secrets.
 
 [lua-manual]: https://www.lua.org/manual/5.5/manual.html#3.4.1

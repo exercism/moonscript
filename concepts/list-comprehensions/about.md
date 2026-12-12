@@ -18,6 +18,14 @@ high = [s for s in *scores when s >= 10]             -- {12, 18, 25}
 countdown = [i for i = 5, 1, -1]                     -- {5, 4, 3, 2, 1}
 ```
 
+The square brackets are what make it a comprehension.
+Without them, a `for` clause after a statement is a one-line loop, which does not build a table.
+
+```moonscript
+print s for s in *scores             -- a loop: prints each score
+doubled = [s * 2 for s in *scores]   -- a comprehension: builds a table
+```
+
 ## Multi-`for` comprehensions and `when` placement
 
 You can chain any number of `for` clauses inside a single `[...]`.

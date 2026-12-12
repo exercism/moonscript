@@ -123,4 +123,19 @@ bad_default false   -- returns true instead of false!
 
 When `false` must be preserved, test `enabled == nil` explicitly rather than using `or=`.
 
+## Updating with `and=`
+
+The `and=` operator is the counterpart of `or=`.
+It replaces a variable's value only when the current value is truthy, so `false` and `nil` stay as they are.
+
+```moonscript
+ready = true
+ready and= false   -- false
+
+name = nil
+name and= "Sam"    -- still nil
+```
+
+`ready and= check!` compiles to `ready = ready and check!`, so `check!` is not called when `ready` is already falsy.
+
 [lua-manual]: https://www.lua.org/manual/5.5/manual.html#3.4.5

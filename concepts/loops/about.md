@@ -46,6 +46,17 @@ MoonScript compiles `for item in *items` into an indexed numeric loop from `1` t
 By track convention, use `*` instead of Lua's `ipairs` iterator function for sequence iteration.
 Because `#items` is used as the upper bound, `*` assumes `items` is a contiguous sequence with no `nil` holes.
 
+## One-line loops
+
+A `for` loop can follow a single statement on the same line, in the same way as a postfix `if`.
+
+```moonscript
+items = {"alpha", "beta"}
+
+print item for item in *items
+print i for i = 1, 3
+```
+
 ## `while` loops
 
 A `while` loop evaluates its condition before each iteration and runs its body while the condition is truthy (anything other than `false` or `nil`):

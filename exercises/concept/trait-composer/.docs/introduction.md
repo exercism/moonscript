@@ -138,7 +138,7 @@ table.insert groups.nut, "walnut"
 ```
 
 You can also give it an existing table first: `moon.defaultbl(tbl, fn)`.
-`defaultbl` is a ready-made `__index` function, like the ones in the `metatables` concept, which also stores the value it makes.
+Behind the scenes, `defaultbl` uses Lua's `__index` metamethod: a function that Lua calls when a key is missing.
 
 ### Sharing methods
 

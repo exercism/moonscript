@@ -149,7 +149,7 @@ counts.pears   -- 0
 `moon.extend(a, b, c)` makes `a` fall back to `b`, and `b` fall back to `c`, using `__index` metatables.
 It returns `a`.
 Any metatable that those tables already had is replaced.
-It works like the lookup chain in the `metatables` concept:
+A key that is missing from `a` is looked up in `b`, then in `c`:
 
 ```moonscript
 moon = require "moon"

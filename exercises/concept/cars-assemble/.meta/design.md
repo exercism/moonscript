@@ -24,5 +24,6 @@ The Concepts this exercise unlocks are:
 
 ## Prerequisites
 
-- `booleans`
 - `numbers`
+- `booleans`
+- `strings`

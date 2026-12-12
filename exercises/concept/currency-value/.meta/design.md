@@ -27,4 +27,4 @@ The Concepts this exercise unlocks are:
 
 ## Prerequisites
 
-- `classes`
+- `inheritance`

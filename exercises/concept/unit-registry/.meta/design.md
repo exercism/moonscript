@@ -27,5 +27,5 @@ The Concepts this exercise unlocks are:
 
 ## Prerequisites
 
-- `lexical-scope`
 - `key-value-tables`
+- `lexical-scope`

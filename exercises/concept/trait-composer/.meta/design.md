@@ -16,7 +16,7 @@ The goal of this exercise is to introduce the helpers in the `moon` module.
 ## Out of scope
 
 - `moon.p`, `moon.extend`, `moon.run_with_scope`, and `moon.debug.upvalue`.
-- Loops, which are not a prerequisite.
+- Loops.
 - Error handling, so `moon.is_instance_of` is guarded and not caught.
 
 ## Concepts
@@ -27,5 +27,4 @@ The Concepts this exercise unlocks are:
 
 ## Prerequisites
 
-- `modules-and-imports`
-- `metatables`
+- `inheritance`

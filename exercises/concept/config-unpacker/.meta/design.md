@@ -28,5 +28,4 @@ The Concepts this exercise unlocks are:
 
 ## Prerequisites
 
-- `key-value-tables`
-- `functions`
+- `modules-and-imports`

@@ -25,5 +25,5 @@ The Concepts this exercise unlocks are:
 
 ## Prerequisites
 
-- `table-comprehensions`
-- `functions`
+- `closures`
+- `key-value-tables`

@@ -13,5 +13,6 @@
       ".meta/exemplar.moon"
     ]
   },
+  "icon": "high-score",
   "blurb": "Learn MoonScript table comprehensions by transforming, filtering, indexing, and inverting player scoreboards."
 }

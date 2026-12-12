@@ -13,5 +13,6 @@
       ".meta/exemplar.moon"
     ]
   },
+  "icon": "lasagna",
   "blurb": "Learn MoonScript basics by helping Lucian calculate lasagna preparation and baking times."
 }

@@ -1566,6 +1566,11 @@
       "uuid": "326c02a7-2315-44e5-aedf-709efd663232",
       "slug": "penlight",
       "name": "Penlight"
+    },
+    {
+      "uuid": "b7401d7f-64bb-4a43-8751-a7d598e3073b",
+      "slug": "re-parsing",
+      "name": "Parsing with re"
     }
   ],
   "key_features": [

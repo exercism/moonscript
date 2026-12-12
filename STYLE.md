@@ -28,6 +28,7 @@ I've been looking at [polarmobile/coffeescript-style-guide][coffeescript-style]
 * variable and function names should use either `snake_case` or `camelCase` _but not both_.
 * variables intended to be constants can use `SCREAMING_SNAKE_CASE`.
 * class names should use `PascalCase`.
+* concept docs and concept exercises always use `snake_case` for variables, functions, and methods, and `SCREAMING_SNAKE_CASE` for constants.
 * use underscore as a variable names for "throw-away" values, like:
 
     ```moonscript
@@ -163,4 +164,4 @@ p is_empty t    -- false
 
 [lua-style]: http://lua-users.org/wiki/LuaStyleGuide
 [coffeescript-style]: https://github.com/polarmobile/coffeescript-style-guide
-[lua-next]: https://www.lua.org/manual/5.4/manual.html#pdf-next
+[lua-next]: https://www.lua.org/manual/5.5/manual.html#pdf-next

@@ -74,11 +74,11 @@ Do not install global dependencies without approval.
 `.github/required-checks.yml` lists the checks a pull request must pass.
 
 - `configlet / configlet`: lints the track.
-- `test`: runs `bin/verify-exercises` for each practice exercise with a changed `.moon` file.
+- `test`: runs `bin/verify-exercises` for each concept or practice exercise with a changed `.moon` file.
 - `i18n / completeness`: fails when English text changed by the PR has no translation yet.
 - `Validate required checks`: confirms that the listed checks exist.
 
-The `test` check does not exercise changes limited to other files, such as `lib/`, `.meta/generator.tmpl`, `.busted`, `config.json`, or `exercises/concept/`, so verify those locally.
+The `test` check does not exercise changes limited to other files, such as `lib/`, `.meta/generator.tmpl`, `.busted`, or `config.json`, so verify those locally.
 All exercises are tested after a push to `main`.
 
 [regenerating-tests]: ./exercise-maintenance.md#regenerating-tests

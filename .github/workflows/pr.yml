@@ -33,7 +33,7 @@ jobs:
               map(
                 .filename
                 | select(match("\\.moon$"))
-                | match("exercises/practice/([^/]+)/")
+                | match("exercises/(?:concept|practice)/([^/]+)/")
                 | .captures[0].string
               ) | unique[]
           ' | xargs -r -L1 bin/verify-exercises

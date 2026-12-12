@@ -14,4 +14,4 @@ Some of the complex number functions will be doing math with floating point numb
 Your "equality" will have to deal with numbers being _approximately equal_.
 ~~~~
 
-[metamethods]: https://www.lua.org/manual/5.4/manual.html#2.4
+[metamethods]: https://www.lua.org/manual/5.5/manual.html#2.4

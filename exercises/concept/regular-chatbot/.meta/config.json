@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "files": {
+    "solution": [
+      "regular_chatbot.moon"
+    ],
+    "test": [
+      "regular_chatbot_spec.moon"
+    ],
+    "exemplar": [
+      ".meta/exemplar.moon"
+    ]
+  },
+  "blurb": "Use the re module to build a chatbot that checks commands, cleans up text, extracts details, and matches nested brackets."
+}

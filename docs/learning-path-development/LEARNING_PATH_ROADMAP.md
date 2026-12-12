@@ -260,11 +260,11 @@ This branch covers UTF-8 Unicode handling, formatted strings, Lua's built-in pat
 - **Teaches**: `string.find`, `string.match`, `string.gmatch`, `string.gsub` (with string, table, and function replacements), character classes (`%a`, `%d`, `%s`, `%w`, `%p`, uppercase complements, `[set]`), quantifiers (`*`, `+`, `-` non-greedy, `?`), anchors (`^`, `$`), captures and position captures `()`, `%bxy` balanced delimiters, `%f[set]` frontier patterns, and key differences from PCRE regular expressions.
 - **Concept Exercise Idea**: *Parsing Log Files* (existing story: `parsing-log-files`) -- validate record prefixes, extract fields, match balanced bracket tags, and redact tokens using Lua patterns.
 
-### `re-parsing`
+### `re-parsing` ✅
 
 - **Prerequisites**: `lua-patterns`, `modules-and-imports`
-- **Teaches**: The bundled `re` module (`require 're'`) for Parsing Expression Grammars written as text: `re.match`, `re.find`, `re.gsub`, and `re.compile`, the pattern syntax (literals, `[sets]`, `.`, `*`/`+`/`?`/`{n,m}` repetition, ordered choice `/`, predicates `&` and `!`, named rules and `<name>` references), captures (`( )`, `{ }`, `{: :}`, `{~ ~}`, `->` with a string, table, or function, `=>`, `~>`), definitions tables for passing in functions and named patterns, and how PEG semantics differ from Lua patterns (ordered choice, no backtracking into a completed choice, recursion for nested structures).
-- **Concept Exercise Idea**: *Regular Chatbot* (existing story: `regular-chatbot`, adapted for `re`) -- check a command prefix, strip encrypted emoji with `re.gsub`, validate a fixed phone-number format, collect domain names, capture a greeting name, and split simple CSV into a list capture.
+- **Teaches**: The bundled `re` module (`require 're'`) for Parsing Expression Grammars written as text: `re.match`, `re.find`, `re.gsub`, and `re.compile`, the pattern syntax (literals, `[sets]`, `.`, `*`/`+`/`?`/`^n`/`^+n`/`^-n` repetition, ordered choice `/`, predicates `&` and `!`, named rules and `<name>` references), captures (`{ }`, `{: :}`, `{~ ~}`, `->` with a string, table, or function, `=>`, `>>`), definitions tables for passing in functions and named patterns, and how PEG semantics differ from Lua patterns (ordered choice, no backtracking into a completed choice, recursion for nested structures).
+- **Concept Exercise Idea**: *Regular Chatbot* (existing story: `regular-chatbot`, adapted for `re`) -- check a command prefix, strip encrypted emoji with `re.gsub`, validate a fixed phone-number format, collect domain names, capture a greeting name, split simple CSV into a list capture, total a duration with a definitions table, and check nested brackets with a recursive grammar.
   `re` has no ignore-case flag, so the case-insensitive command check needs an idiom such as `[Cc][Hh]...` or lower-casing the input first.
 
 ## Branch 6: Ecosystem and Standard Utilities

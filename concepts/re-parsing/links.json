@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.inf.puc-rio.br/~roberto/lpeg/re.html",
+    "description": "Documentation for the re module, including the full pattern syntax."
+  },
+  {
+    "url": "https://www.inf.puc-rio.br/~roberto/lpeg/lpeg.html",
+    "description": "Documentation for LPeg, the library that re is built on."
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Parsing_expression_grammar",
+    "description": "Background on Parsing Expression Grammars."
+  }
+]

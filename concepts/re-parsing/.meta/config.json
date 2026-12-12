@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "glennj"
+  ],
+  "contributors": [],
+  "blurb": "Learn to parse text with the re module: grammars written as text, ordered choice, predicates, recursive rules, and captures."
+}

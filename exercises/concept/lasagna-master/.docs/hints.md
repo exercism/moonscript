@@ -15,10 +15,12 @@
 ## 3. Scale an ingredient amount
 
 - Default parameter expressions are evaluated left-to-right, so `portions` can reference `scale` directly in the parameter list.
+- You don't need to use `scale` in the function body.
 
 ## 4. Add the secret ingredient
 
 - Use `table.insert` to append the last element of `friends_list` to `my_list`, and end the function with a bare `return` so it returns zero values.
+- Negative indices like `friends_list[-1]` do not count from the end -- in Lua/MoonScript, `-1` is treated as a literal table key (not present in a 1-based sequence, so `friends_list[-1]` evaluates to `nil`); use `friends_list[#friends_list]` to get the last element.
 
 ## 5. Build a layer list from variadic arguments
 

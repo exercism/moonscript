@@ -3,6 +3,21 @@
 MoonScript functions compile directly to Lua functions.
 They inherit Lua's multiple return values and variadic `...` mechanism, while adding default parameter syntax and implicit returns.
 
+## Defining and calling functions
+
+As a reminder, a function literal is written with `->` and bound to a variable with `=`.
+Parameters go in parentheses before `->`, while zero-argument functions omit the empty parentheses (`-> expr`).
+The final expression in a function body is returned implicitly.
+Call a function with arguments as `fn a, b` or `fn(a, b)`, and call a zero-argument function with `!` (`fn!`) or empty parentheses (`fn()`):
+
+```moonscript
+default_port = -> 8080
+multiply = (a, b) -> a * b
+
+port = default_port!  -- 8080 (writing `default_port` alone references the function)
+area = multiply 6, 7  -- 42
+```
+
 ## Default parameter values
 
 MoonScript checks each parameter with `if param == nil then param = default_expr end` at the start of the compiled Lua function body.

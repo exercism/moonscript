@@ -8,8 +8,8 @@
     "description": "Lua 5.5 Reference Manual section on function calls, multiple return values, and vararg expressions (...)."
   },
   {
-    "url": "https://www.lua.org/manual/5.5/manual.html#6.1",
-    "description": "Lua 5.5 Reference Manual section on basic functions including select."
+    "url": "https://www.lua.org/manual/5.5/manual.html#pdf-select",
+    "description": "Lua 5.5 Reference Manual entry for select."
   },
   {
     "url": "https://www.lua.org/manual/5.5/manual.html#6.6",

@@ -61,6 +61,9 @@ describe 'high-score-board', ->
     it 'returns false for a board with string keys', ->
       assert.is_false high_score_board.is_board_empty {Alice: 100}
 
+    it 'returns false for a board with a false key', ->
+      assert.is_false high_score_board.is_board_empty {[false]: 100}
+
     it 'returns true after removing the last player', ->
       board = {Alice: 100}
       high_score_board.remove_player board, 'Alice'

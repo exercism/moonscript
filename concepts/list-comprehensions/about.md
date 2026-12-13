@@ -64,3 +64,14 @@ Always use `when` to filter out unwanted items rather than returning `nil`.
 
 By track convention, prefer list comprehensions over imperative `for` loops that call `table.insert` on an empty `{}` whenever the transformation or filter fits cleanly in a comprehension.
 Reserve multi-line `for` loops for complex stateful logic where a comprehension would be harder to read.
+
+```moonscript
+-- Avoid an imperative accumulation loop when a comprehension fits:
+evens = {}
+for n in *{1, 2, 3, 4}
+  if n % 2 == 0
+    table.insert evens, n * 2
+
+-- Preferred:
+evens = [n * 2 for n in *{1, 2, 3, 4} when n % 2 == 0]
+```

@@ -31,6 +31,20 @@ $ perl -i -pe 's/^\s+\Kpending\b/it/' two_fer_spec.moon
 
 When you are working in the online editor, the test runner will automatically run all the tests.
 
+## Debugging
+
+You can add `print` statements to your solution to debug your code.
+When solving online, output written to stdout (such as from `print`) will appear in the **Output** section of the **Results** tab.
+
+Printing a table directly with `print` only displays its type and memory address (for example, `table: 0x...`).
+To inspect the contents of a table, import `p` from the `moon` module:
+
+```moonscript
+import p from require 'moon'
+
+p my_complex_table
+```
+
 ## Using LuaRocks
 
 Lua by itself is a very small language.

@@ -44,3 +44,14 @@ flat = [n for row in *matrix for n in *row]  -- {1, 2, 3, 4}
 
 By track convention, prefer list comprehensions over creating an empty `{}` table and calling `table.insert` in a `for` loop.
 Comprehensions are shorter, avoid setting up and mutating an accumulator table, and work directly as implicit function return values.
+
+```moonscript
+-- Avoid an imperative accumulation loop when a comprehension fits:
+evens = {}
+for n in *{1, 2, 3, 4}
+  if n % 2 == 0
+    table.insert evens, n * 2
+
+-- Preferred:
+evens = [n * 2 for n in *{1, 2, 3, 4} when n % 2 == 0]
+```

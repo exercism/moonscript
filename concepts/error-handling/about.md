@@ -44,7 +44,7 @@ Be careful when using `assert` on a boolean value where `false` is a valid resul
 
 ## Protected calls: `pcall` and `xpcall`
 
-`pcall(fn, ...)` invokes `fn(...)` in protected mode and never propagates errors outward.
+`pcall(fn, ...)` invokes `fn(...)` in protected mode and catches any raised error (whether from `error`, `assert`, or a Lua runtime error) instead of propagating it outward.
 It returns a boolean status followed by either `fn`'s return values or the error object:
 
 ```moonscript
@@ -82,3 +82,5 @@ safe_divide = (a, b) ->
 
 quotient, err = safe_divide 10, 0  -- nil, "cannot divide by zero"
 ```
+
+As shown with `lookup` under `assert` above, a caller that wants to treat a `nil, err` failure as fatal can wrap the call in `assert`.

@@ -112,6 +112,13 @@ account.deposit 25  -- 75
 account.current!    -- 75
 ```
 
+~~~~exercism/advanced
+This closure pattern gives you truly private state, because nothing outside `make_account` can reach `balance` directly.
+However, standard object-oriented programming in Lua and MoonScript is built on tables and metatables rather than closures.
+Classes and metatables are covered later in the syllabus.
+If you are curious about how closure-based OO and metatable-based OO compare, see the [Lua Object Orientation tutorial][oo-tutorial].
+~~~~
+
 ## Predicates, transforms, and pipelines
 
 Small factory functions combine well with list comprehensions:
@@ -130,7 +137,7 @@ scaled = [tenfold n for n in *{5, 14, 18, 30} when in_teens n]  -- {140, 180}
 A pipeline applies several functions in order.
 The factory below takes any number of steps and returns a new function that runs them.
 The returned function remembers `steps` (an upvalue) and passes `value` through each step in turn.
-`value` is a parameter of the returned function, so reassigning it changes nothing outside that function:
+`value` is a local parameter of the returned function, so reassigning `value = step value` does not change the caller's variable (though if `value` is a table, a step that mutates it in place will still affect the caller's table):
 
 ```moonscript
 pipeline = (...) ->
@@ -210,3 +217,5 @@ compose = (first, second) -> (x) -> second first x
 add_then_double = compose ((n) -> n + 1), ((n) -> n * 2)
 add_then_double 4  -- 10
 ```
+
+[oo-tutorial]: http://lua-users.org/wiki/ObjectOrientationTutorial

@@ -20,7 +20,7 @@ I've been looking at [polarmobile/coffeescript-style-guide][coffeescript-style]
 ### Significant Whitespace
 
 * use spaces not tabs
-* 2-space indentation
+* use 2-space indentation
 * no trailing whitespace on any line.
 
 ### Naming
@@ -127,7 +127,7 @@ p {len: #t, next: next(t)}       -- {len: 0, next: "baz"}
 The best way to check for emptiness is with the [`next`][lua-next] builtin function:
 
 ```moonscript
-is_empty = (t) -> not next t
+is_empty = (t) -> next(t) != nil
 
 t = {}
 p is_empty t    -- true
@@ -138,6 +138,8 @@ p is_empty t    -- false
 t = {foo: 'bar', baz: 'qux'}
 p is_empty t    -- false
 
+t = {[false]: 42]}
+p is_empty t    -- false
 ```
 
 ### Other MoonScript Syntactic Sugar

@@ -163,7 +163,7 @@ add_then_double 4  -- 10
 
 `table.sort(list, comp)` accepts a comparator function.
 The comparator receives two elements and returns `true` when the first must come before the second.
-Use `<` or `>`, not `<=` or `>=`, because returning `true` for equal elements can cause an error.
+Use `<` or `>`, **never** `<=` or `>=`, because returning `true` for equal elements can cause an error.
 The sort modifies `list` in place.
 The comparator can be written inline after the other argument.
 This example sorts words by length, using `#` to count the characters in a string:

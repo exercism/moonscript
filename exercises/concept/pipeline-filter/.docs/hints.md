@@ -28,9 +28,9 @@
 
 ## 5. Rank the stations
 
-- A comparator takes two items and answers whether the first one belongs before the second.
+- A comparator takes two items and answers whether the first one belongs *strictly* before the second: use `<`, not `<=`, because `table.sort` errors if the comparator returns `true` for equal keys.
 - Call `key_fn` on each item, using parentheses so that the comparison applies to the two results.
-- The [`table.sort` function][table-sort] changes the list you give it, so make a copy first.
+- The [`table.sort` function][table-sort] sorts the list in place and returns `nil` (not the sorted list), so make a copy first and return that copy explicitly.
 
 ## 6. Act on passing readings
 

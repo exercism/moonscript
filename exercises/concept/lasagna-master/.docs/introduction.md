@@ -4,6 +4,19 @@
 
 Functions in MoonScript support default parameter values, multiple return values, variadic argument lists (`...`), and explicit early `return`.
 
+### Defining and calling functions
+
+As a reminder, create a function literal with `->` and bind it to a variable with `=`, placing any parameters in parentheses before `->` (or omitting `()` when there are no parameters).
+Invoke a function with arguments using `fn a, b` or `fn(a, b)`, and invoke a zero-argument function with `!` (`fn!`) or `()` (`fn()`):
+
+```moonscript
+default_port = -> 8080
+add = (a, b) -> a + b
+
+port = default_port!  -- 8080 (zero-argument call)
+sum = add 3, 4        -- 7
+```
+
 ### Default parameter values
 
 Provide a default value for a parameter with `param = default_expr` in the parameter list.

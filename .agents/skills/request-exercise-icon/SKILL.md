@@ -75,20 +75,7 @@ gh api repos/exercism/moonscript/contents/exercises/concept/<slug>/.docs/instruc
 
 If it does not (for example the exercise is not merged upstream yet), tell the user and ask whether to continue anyway.
 
-### 4. Make sure the icon descriptions are current
-
-The scenes you propose are checked against `website-icon-descriptions.md`, so compare it with the repository first.
-This only fetches file names:
-
-```bash
-python3 .agents/skills/refresh-website-icon-descriptions/scripts/icon_diff.py .agents/skills/refresh-website-icon-descriptions/references/website-icon-descriptions.md
-```
-
-If nothing is new or stale, carry on.
-Otherwise refresh the file with the `refresh-website-icon-descriptions` skill before proposing scenes.
-If the user declines the download, carry on and say which icons were not checked.
-
-### 5. Gather material for the scene
+### 4. Gather material for the scene
 
 Read, without modifying:
 
@@ -96,9 +83,13 @@ Read, without modifying:
 - `exercises/concept/<slug>/.meta/design.md`: the design intent, including what the exercise is meant to teach.
 - The exercise's concepts, from `config.json` (`.exercises.concept[].concepts`), and `concepts/<concept>/introduction.md` for each.
   The concept is what the exercise teaches, so the scene must serve it.
-- `.agents/skills/refresh-website-icon-descriptions/references/website-icon-descriptions.md`: the house style, and descriptions of existing icons to avoid repeating.
+- Existing icon descriptions in `exercism/website-icons` (`exercises/icons.md`), to avoid repeating existing scenes:
 
-### 6. Propose three scene options
+  ```bash
+  gh api -H "Accept: application/vnd.github.raw+json" repos/exercism/website-icons/contents/exercises/icons.md
+  ```
+
+### 5. Propose three scene options
 
 Offer three scenes that differ in angle, for example:
 
@@ -114,6 +105,7 @@ Each scene should follow these rules:
   Ask what the concept is about, then find a scene for that.
 - Depict the exercise's story or theme, not MoonScript syntax.
   No code, text, logos, the MoonScript logo or screenshots.
+- House style: most icons are flat, thick-outlined cartoon illustrations centred on a pale blue circle, often with a pale green ground blob and a dashed horizon line.
 - One clear focal subject plus one or two supporting props, so it still reads at small size on a round icon.
 - Say what the subject is doing, where it is, and mention a few colours.
 - Colour accessibility: run `gh api user --jq .login`.
@@ -130,13 +122,13 @@ Show the existing issues' tone as a model:
 
 For each option add one short line on why it suits the exercise.
 
-### 7. Let the user choose or edit
+### 6. Let the user choose or edit
 
 Use AskUserQuestion with the three options.
 The user can pick one or write their own via "Other".
 If they ask for changes, revise and show the result.
 
-### 8. Compose and confirm
+### 7. Compose and confirm
 
 Title:
 
@@ -171,13 +163,13 @@ Keep it to one to three sentences, with one sentence per line.
 Show the user the exact title and body.
 Creating an issue is public, so ask for confirmation before the next step.
 
-### 9. Create the issue
+### 8. Create the issue
 
 ```bash
 gh issue create -R exercism/website-icons --title "<title>" --body-file <body file>
 ```
 
 Report the issue URL.
-Do not apply labels, watch for the PR, download the PNG, or change files in this repository beyond the refresh in step 4; the humans handle feedback in the PR.
+Do not apply labels, watch for the PR, download the PNG, or change files in this repository; the humans handle feedback in the PR.
 
 [repo]: https://github.com/exercism/website-icons

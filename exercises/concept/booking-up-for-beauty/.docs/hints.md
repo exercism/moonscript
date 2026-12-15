@@ -10,6 +10,7 @@
 - Slice each part of the text with `sub`, and convert it to a number with `tonumber`.
 - Make a table with the fields `year`, `month`, `day`, `hour`, `min`, and `sec`.
 - A table of fields is turned into a timestamp by `tz.time`, which takes the time zone as its second argument.
+- `os.time` always reads fields in the computer's local time zone and has no UTC option, so use `tz.time` with `"UTC"` instead.
 
 ## 2. Check if an appointment has passed
 

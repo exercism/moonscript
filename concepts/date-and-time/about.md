@@ -2,6 +2,7 @@
 
 Lua's `os` library works with dates in the computer's own time zone, and the `tz` library works with any time zone.
 The `tz` library is installed with the track's test setup, and loaded with `require "tz"`.
+If you are running tests locally, install the `lua-tz` rock from LuaRocks with `luarocks install --local lua-tz`.
 It reads the IANA time zone database, which must be installed on the computer, and Exercism's test runner has it.
 
 ## Timestamps
@@ -84,6 +85,7 @@ fields.day    -- 4
 fields.wday   -- 2, a Monday
 ```
 
+Unlike `os.date`, `os.time` has no `!` option to treat the fields as UTC: it always reads them in the computer's local time zone.
 Since the result depends on the time zone of the machine, code that must give the same answer everywhere should use `tz.time` with a named zone instead.
 On one computer, `os.time(fields)` and `os.date("*t", ...)` agree with each other, but their results should not be compared with fixed numbers.
 
@@ -97,6 +99,7 @@ On one computer, `os.time(fields)` and `os.date("*t", ...)` agree with each othe
 
 `tz.date "*t", timestamp, zone` returns the same fields as `os.date`, plus `off` (the offset in seconds) and `zone` (the abbreviated name, such as `"EDT"`).
 A format that starts with `!` is shown in UTC, whatever the zone.
+In particular, `tz.date(format, timestamp, "UTC")` is equivalent to `os.date("!" .. format, timestamp)`.
 
 An unknown zone name raises an error.
 

@@ -225,7 +225,8 @@ Inside a method, `@\toggle` gives a bound method for the current instance.
 
 ## Classes as module values
 
-A file often defines one class and returns it:
+A file often defines one class and returns it.
+For example, in `greeter.moon`:
 
 ```moonscript
 class Greeter
@@ -233,4 +234,11 @@ class Greeter
 ```
 
 A class declaration at the end of a file is the file's return value.
-So another file that loads it with `require "greeter"` (Lua's function for loading a module) receives the class.
+Another file (for example, `main.moon`) can load it with `require "greeter"` (Lua's function for loading a module) and use the returned class directly:
+
+```moonscript
+Greeter = require "greeter"
+
+greeter = Greeter!
+greeter\greet "MoonScript"  -- "Hello, MoonScript!"
+```

@@ -10,7 +10,8 @@ A **request** is a table with these fields:
 
 Your module returns a table with the functions `new_request`, `json_request`, `paginate`, `search_request`, and `login_builder`.
 The examples below call them as `Requests.new_request` and so on.
-It also has the class `RequestBuilder`, which is already written for you in the stub.
+It also uses the class `RequestBuilder`, which is already written for you in `builder.moon`.
+
 Use `with` blocks for the tasks.
 
 ## 1. Start a request

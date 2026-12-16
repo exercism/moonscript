@@ -28,7 +28,7 @@ safe_positive = (n) ->
 
 ### Catching errors with `pcall`
 
-`pcall(fn, ...)` ("protected call") calls `fn` with any extra arguments and catches any raised error instead of crashing.
+`pcall(fn, ...)` ("protected call") calls `fn` with any extra arguments and catches any raised error -- whether from `error`, `assert`, or a runtime failure -- instead of crashing.
 It returns multiple values:
 
 - On success: `true`, followed by all return values of `fn`.
@@ -53,4 +53,11 @@ parse_positive = (n) ->
   n
 
 val, err = parse_positive -3  -- nil, "must be positive"
+```
+
+Because `assert` takes `(value, message)` and returns its arguments when `value` is truthy, callers can wrap a `nil, err` call in `assert` whenever they want a failure to raise an error instead:
+
+```moonscript
+val = assert parse_positive 5   -- 5
+-- assert parse_positive -3     -- raises "...: must be positive"
 ```

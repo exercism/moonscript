@@ -7,6 +7,7 @@ UTC is the reference time zone that all others are measured from.
 Everyone in the world agrees on the timestamp of a moment, whatever their clock says.
 The standard `os` library and the `tz` library convert between timestamps and calendar dates.
 `os` is always available, but `tz` comes with the track's test setup and must be loaded with `require`.
+If you are running tests locally, install the `lua-tz` rock from LuaRocks with `luarocks install --local lua-tz`.
 
 ### The current time
 

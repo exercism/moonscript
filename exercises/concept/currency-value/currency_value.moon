@@ -14,5 +14,3 @@ class Money
   -- Task 5: Order amounts
 
   -- Task 6: Convert to another currency
-
-Money

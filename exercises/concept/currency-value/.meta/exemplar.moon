@@ -31,5 +31,3 @@ class Money
 
   __call: (rate, currency) =>
     Money math.floor(@amount * rate + 0.5), currency
-
-Money

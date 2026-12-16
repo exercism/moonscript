@@ -41,6 +41,10 @@ value = assert lookup(true)   -- "ok"
 ```
 
 Be careful when using `assert` on a boolean value where `false` is a valid result rather than an error, because `assert(false, "msg")` will raise an error.
+Unlike C-like languages, Lua has no debug/release build distinction and never strips `assert` in production -- `assert` is an ordinary function that always runs at runtime and raises a catchable `error` rather than aborting the process.
+Because `assert` is an ordinary function call, `message` is always evaluated before `assert` runs -- even when `value` is truthy.
+Unlike `error`, `assert` does not accept a stack `level` argument.
+When building `message` is expensive (for example, string interpolation) or when you need a custom `level`, prefer `if not cond then error message, level`.
 
 ## Protected calls: `pcall` and `xpcall`
 

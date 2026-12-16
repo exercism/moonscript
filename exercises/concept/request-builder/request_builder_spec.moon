@@ -14,6 +14,7 @@ describe 'request-builder', ->
 
     it 'has exactly the four fields', ->
       request = Requests.new_request 'DELETE', '/items/1'
+      assert.are.equal 'nil', type getmetatable request
       assert.are.same {method: 'DELETE', url: '/items/1', headers: {}, query: {}}, request
 
     it 'does not share the tables between requests', ->
@@ -25,6 +26,7 @@ describe 'request-builder', ->
   describe '2. Prepare a JSON request', ->
     it 'uses the method POST and the url', ->
       request = Requests.json_request '/items', '{}'
+      assert.are.equal 'nil', type getmetatable request
       assert.are.equal 'POST', request.method
       assert.are.equal '/items', request.url
 
@@ -63,7 +65,9 @@ describe 'request-builder', ->
 
     it 'returns the request it was given', ->
       request = Requests.new_request 'GET', '/items'
-      assert.are.equal request, Requests.paginate request, 1, 10
+      result = Requests.paginate request, 1, 10
+      assert.are.equal request, result
+      assert.are.equal 'nil', type getmetatable result
 
     it 'keeps the other fields', ->
       request = Requests.new_request 'GET', '/items'
@@ -94,13 +98,17 @@ describe 'request-builder', ->
 
     it 'returns the finished request, not the builder', ->
       request = Requests.search_request 'lua', 1
-      assert.is_nil getmetatable request
+      assert.are.equal 'nil', type getmetatable request
       assert.are.equal 'lua', request.query.q
 
   describe '5. Log in', ->
+    RequestBuilder = require 'builder'
+
     it 'returns a builder', ->
       builder = Requests.login_builder 'ada'
-      assert.are.equal Requests.RequestBuilder, builder.__class
+      assert.is_table builder.__class
+      assert.are.equal 'RequestBuilder', builder.__class.__name
+      assert.are.equal RequestBuilder, builder.__class
 
     it 'returns a new builder each time', ->
       first = Requests.login_builder 'ada'

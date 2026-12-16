@@ -1,16 +1,4 @@
-class RequestBuilder
-  new: (@method, @url) =>
-    @headers = {}
-    @query = {}
-
-  header: (name, value) =>
-    @headers[name] = value
-
-  param: (name, value) =>
-    @query[name] = value
-
-  build: =>
-    {method: @method, url: @url, headers: @headers, query: @query}
+RequestBuilder = require "builder"
 
 new_request = (method, url) ->
   with {}
@@ -44,7 +32,6 @@ login_builder = (user) ->
     \param "user", user
 
 {
-  :RequestBuilder
   :new_request
   :json_request
   :paginate

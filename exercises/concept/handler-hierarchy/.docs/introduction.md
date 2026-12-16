@@ -150,3 +150,4 @@ Shape.kinds  -- {"Circle", "Square"}
 ```
 
 The hook is inherited as well, so `class Oval extends Circle` also runs it, and adds `"Oval"` to `Shape.kinds`.
+Because `Circle` has not defined its own `@kinds` table, `@kinds` still resolves to `Shape.kinds`.

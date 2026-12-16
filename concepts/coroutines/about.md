@@ -14,13 +14,15 @@ The built-in `type` function, which names a value's type, calls it a `"thread"`,
 
 ```moonscript
 co = coroutine.create ->
+  print "before yield"
   coroutine.yield 1
+  print "after yield"
   2
 
 type co                -- "thread"
 coroutine.status co    -- "suspended"
-coroutine.resume co    -- true, 1
-coroutine.resume co    -- true, 2
+coroutine.resume co    -- prints "before yield", returns true, 1
+coroutine.resume co    -- prints "after yield", returns true, 2
 coroutine.status co    -- "dead"
 coroutine.resume co    -- false, "cannot resume dead coroutine"
 ```

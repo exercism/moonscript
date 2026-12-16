@@ -76,12 +76,14 @@ The loop never ends, but that is fine: the coroutine only runs when it is resume
 
 ```moonscript
 co = coroutine.create ->
+  print "before yield"
   coroutine.yield!
+  print "after yield"
 
 coroutine.status co  -- "suspended"
-coroutine.resume co
+coroutine.resume co  -- prints "before yield"
 coroutine.status co  -- "suspended"
-coroutine.resume co
+coroutine.resume co  -- prints "after yield"
 coroutine.status co  -- "dead"
 ```
 

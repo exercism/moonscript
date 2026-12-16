@@ -33,7 +33,7 @@ Every class created with `extends` records its parent as `__parent`, so `B.__par
 | --- | --- |
 | `super x, y` or `super(x, y)` | calls the parent's version of the current method with `x` and `y` |
 | `super!` | calls it with no arguments |
-| `super ...` | in a method with a `...` parameter, passes those arguments on to the parent |
+| `super ...` | in a method with a `...` varargs parameter, passes those arguments on to the parent |
 | `super\other x` | calls the parent's `other` method on this instance |
 | `super.prop` | reads `prop` from the parent |
 
@@ -96,7 +96,7 @@ Child.created  -- 0
 
 A subclass sees the parent's value of a class property.
 Once you assign to that property on the subclass, it has its own value.
-A table is not copied, so adding to it through a subclass changes the parent's table too.
+A table is not copied, so mutating it through a subclass (such as inserting into `Child.items`) changes the parent's table too.
 
 ## `__inherited`
 
@@ -152,5 +152,6 @@ Anonymous classes need MoonScript 0.8.0, which is the version that this track an
 
 ## When not to inherit
 
-Inheritance fits when the subclass really is a more specific kind of the parent.
-If you only want to reuse some behaviour, it is usually simpler to store another object in a field and call its methods.
+Inheritance models an **IS-A** relationship, where the subclass really is a more specific kind of the parent (for example, `Savings` is an `Account`).
+If a class merely needs to reuse behaviour from an unrelated class, that is a **HAS-A** relationship instead (for example, a `Car` has an `Engine`, rather than a `Car` being an `Engine`).
+In that case, prefer **composition**: store an instance of that class in a field and call its methods rather than inheriting from it.

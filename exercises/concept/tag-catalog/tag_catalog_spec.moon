@@ -9,7 +9,7 @@ new_items = ->
     {name: 'desk', price: 120, tags: {'office', 'home'}}
   }
 
-new_meta = ->
+new_details = ->
   {color: 'blue', stock: 4, size: {w: 4, h: 2}}
 
 describe 'tag-catalog', ->
@@ -159,97 +159,97 @@ describe 'tag-catalog', ->
 
   describe '7. Take a snapshot', ->
     it 'has the same content as the item', ->
-      item = {name: 'pen', price: 3, tags: {'office', 'blue'}, meta: new_meta!}
+      item = {name: 'pen', price: 3, tags: {'office', 'blue'}, details: new_details!}
       assert.are.same item, Catalog.snapshot item
 
     it 'is another table', ->
-      item = {name: 'pen', price: 3, tags: {'office'}, meta: new_meta!}
+      item = {name: 'pen', price: 3, tags: {'office'}, details: new_details!}
       assert.are_not.equal item, Catalog.snapshot item
 
     it 'does not share the tags', ->
-      item = {name: 'pen', price: 3, tags: {'office'}, meta: new_meta!}
+      item = {name: 'pen', price: 3, tags: {'office'}, details: new_details!}
       copy = Catalog.snapshot item
       assert.are_not.equal item.tags, copy.tags
 
-    it 'does not share the tables inside the metadata', ->
-      item = {name: 'pen', price: 3, tags: {'office'}, meta: new_meta!}
+    it 'does not share the tables inside the details', ->
+      item = {name: 'pen', price: 3, tags: {'office'}, details: new_details!}
       copy = Catalog.snapshot item
-      assert.are_not.equal item.meta.size, copy.meta.size
+      assert.are_not.equal item.details.size, copy.details.size
 
     it 'does not change when the item changes later', ->
-      item = {name: 'pen', price: 3, tags: {'office'}, meta: new_meta!}
+      item = {name: 'pen', price: 3, tags: {'office'}, details: new_details!}
       copy = Catalog.snapshot item
       item.tags[1] = 'home'
-      item.meta.size.w = 99
+      item.details.size.w = 99
       item.price = 4
       assert.are.equal 'office', copy.tags[1]
-      assert.are.equal 4, copy.meta.size.w
+      assert.are.equal 4, copy.details.size.w
       assert.are.equal 3, copy.price
 
   describe '8. Find the changed fields', ->
     it 'gives an empty list when nothing changed', ->
-      assert.are.same {}, Catalog.changed_fields new_meta!, new_meta!
+      assert.are.same {}, Catalog.changed_fields new_details!, new_details!
 
     it 'gives the name of a field with a new value', ->
-      after = new_meta!
+      after = new_details!
       after.color = 'red'
-      assert.are.same {'color'}, Catalog.changed_fields new_meta!, after
+      assert.are.same {'color'}, Catalog.changed_fields new_details!, after
 
     it 'gives the names in sorted order', ->
-      after = new_meta!
+      after = new_details!
       after.stock = 0
       after.color = 'red'
-      assert.are.same {'color', 'stock'}, Catalog.changed_fields new_meta!, after
+      assert.are.same {'color', 'stock'}, Catalog.changed_fields new_details!, after
 
     it 'gives the name of a field with a changed table inside', ->
-      after = new_meta!
+      after = new_details!
       after.size.w = 5
-      assert.are.same {'size'}, Catalog.changed_fields new_meta!, after
+      assert.are.same {'size'}, Catalog.changed_fields new_details!, after
 
     it 'does not report a table inside with the same content', ->
-      after = new_meta!
+      after = new_details!
       after.size = {h: 2, w: 4}
-      assert.are.same {}, Catalog.changed_fields new_meta!, after
+      assert.are.same {}, Catalog.changed_fields new_details!, after
 
     it 'gives the name of an added field', ->
-      after = new_meta!
+      after = new_details!
       after.weight = 10
-      assert.are.same {'weight'}, Catalog.changed_fields new_meta!, after
+      assert.are.same {'weight'}, Catalog.changed_fields new_details!, after
 
     it 'gives the name of a removed field', ->
-      after = new_meta!
+      after = new_details!
       after.stock = nil
-      assert.are.same {'stock'}, Catalog.changed_fields new_meta!, after
+      assert.are.same {'stock'}, Catalog.changed_fields new_details!, after
 
     it 'gives the name of a field with another kind of value', ->
-      after = new_meta!
+      after = new_details!
       after.stock = '4'
-      assert.are.same {'stock'}, Catalog.changed_fields new_meta!, after
+      assert.are.same {'stock'}, Catalog.changed_fields new_details!, after
 
     it 'gives the name of a field that changed to or from false', ->
       assert.are.same {'visible'}, Catalog.changed_fields {visible: false}, {}
       assert.are.same {'visible'}, Catalog.changed_fields {}, {visible: false}
 
     it 'gives every field when one table is empty', ->
-      assert.are.same {'color', 'size', 'stock'}, Catalog.changed_fields {}, new_meta!
+      assert.are.same {'color', 'size', 'stock'}, Catalog.changed_fields {}, new_details!
 
     it 'does not change the tables', ->
-      before = new_meta!
-      after = new_meta!
+      before = new_details!
+      after = new_details!
       after.color = 'red'
       Catalog.changed_fields before, after
-      assert.are.same new_meta!, before
+      assert.are.same new_details!, before
       assert.are.equal 'red', after.color
       assert.are.same {color: 'red', stock: 4, size: {w: 4, h: 2}}, after
 
   describe '9. Fill in the defaults', ->
     defaults = -> {color: 'grey', stock: 0, visible: true}
 
-    it 'uses the value of the metadata when there is one', ->
+    it 'uses the value of the details when there is one', ->
       result = Catalog.with_defaults {color: 'blue'}, defaults!
       assert.are.equal 'blue', result.color
 
-    it 'uses the default when the metadata has no value', ->
+    it 'uses the default when the details has no value', ->
       result = Catalog.with_defaults {color: 'blue'}, defaults!
       assert.are.equal 0, result.stock
       assert.is_true result.visible
@@ -258,26 +258,26 @@ describe 'tag-catalog', ->
       result = Catalog.with_defaults {color: 'blue', weight: 5}, defaults!
       assert.are.same {color: 'blue', stock: 0, visible: true, weight: 5}, result
 
-    it 'keeps a value of false from the metadata', ->
+    it 'keeps a value of false from the details', ->
       result = Catalog.with_defaults {visible: false}, defaults!
       assert.is_false result.visible
 
-    it 'gives the defaults for empty metadata', ->
+    it 'gives the defaults for empty details', ->
       assert.are.same defaults!, Catalog.with_defaults {}, defaults!
 
-    it 'gives the metadata when there are no defaults', ->
+    it 'gives the details when there are no defaults', ->
       assert.are.same {color: 'blue'}, Catalog.with_defaults {color: 'blue'}, {}
 
-    it 'does not change the metadata or the defaults', ->
-      meta = {color: 'blue'}
+    it 'does not change the details or the defaults', ->
+      details = {color: 'blue'}
       base = defaults!
-      Catalog.with_defaults meta, base
-      assert.are.same {color: 'blue'}, meta
+      Catalog.with_defaults details, base
+      assert.are.same {color: 'blue'}, details
       assert.are.same defaults!, base
 
     it 'gives a new table each time', ->
-      meta = {color: 'blue'}
+      details = {color: 'blue'}
       base = defaults!
-      result = Catalog.with_defaults meta, base
-      assert.are_not.equal meta, result
+      result = Catalog.with_defaults details, base
+      assert.are_not.equal details, result
       assert.are_not.equal base, result

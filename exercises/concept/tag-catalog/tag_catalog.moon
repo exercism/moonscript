@@ -35,8 +35,8 @@ changed_fields = (before, after) ->
   -- Return a sorted list of the names of the fields that have a different value.
 
 -- Task 9: Fill in the defaults
-with_defaults = (meta, defaults) ->
-  -- Return a new table with the defaults, and the values of meta on top.
+with_defaults = (details, defaults) ->
+  -- Return a new table with the defaults, and the values of details on top.
 
 {:headline, :affordable, :total_price, :shared_tags, :all_tags,
  :has_all_tags, :snapshot, :changed_fields, :with_defaults}

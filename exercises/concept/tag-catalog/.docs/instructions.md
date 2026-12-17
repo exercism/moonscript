@@ -98,8 +98,8 @@ saved.tags[1]  -- "office"
 
 ## 8. Find the changed fields
 
-An item can have a `meta` table, with details such as `color` and `size`, and `size` can hold a table.
-Implement `changed_fields(before, after)`, which takes two meta tables and returns a list of the names of the fields that are different, in alphabetical order.
+An item can have a `details` table, with fields such as `color` and `size`, and `size` can hold a table.
+Implement `changed_fields(before, after)`, which takes two details tables and returns a sorted list of the names of the fields that are different, in alphabetical order.
 A field is different when it has a new value, when it was added, or when it was removed.
 A field that holds a table is different only when the content of the table is different.
 Two separate tables with the same content are not different.
@@ -113,9 +113,9 @@ Catalog.changed_fields before, after  -- {"stock", "weight"}
 
 ## 9. Fill in the defaults
 
-Implement `with_defaults(meta, defaults)`, which returns a new table with all the fields of `defaults` and of `meta`.
-When both have a field, the value of `meta` is used.
-The tables `meta` and `defaults` do not change.
+Implement `with_defaults(details, defaults)`, which returns a new table with all the fields of `defaults` and of `details`.
+When both have a field, the value of `details` is used.
+The tables `details` and `defaults` do not change.
 
 ```moonscript
 defaults = {color: "grey", stock: 0}

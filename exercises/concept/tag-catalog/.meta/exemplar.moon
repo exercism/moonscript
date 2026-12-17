@@ -34,8 +34,8 @@ changed_fields = (before, after) ->
   changed = fields\filter (field) -> not tablex.deepcompare before[field], after[field]
   changed\sort!
 
-with_defaults = (meta, defaults) ->
-  tablex.merge defaults, meta, true
+with_defaults = (details, defaults) ->
+  tablex.merge defaults, details, true
 
 {:headline, :affordable, :total_price, :shared_tags, :all_tags,
  :has_all_tags, :snapshot, :changed_fields, :with_defaults}

@@ -35,7 +35,7 @@
 ## 6. Check the required tags
 
 - Make a set of the wanted tags and a set of the tags of the item.
-- One of the operators of sets tells if all values of the first set are in the second.
+- One of the operators of sets checks if the first set is a subset of the second.
 - Wrap the sets in parentheses, as in `Set(wanted)`, when the call is followed by an operator.
 
 ## 7. Take a snapshot
@@ -45,10 +45,10 @@
 
 ## 8. Find the changed fields
 
-- Think of a way to get the names of the fields of both tables, including the fields that were added or removed.
-- `tablex.keys` gives the keys of a table as a `List`.
-- `tablex.deepcompare` compares two values by their content, including the tables inside.
-- A `List` has the methods `filter` and `sort`, and `sort` gives the list back.
+- Merge `before` and `after` with `true` as the last argument to get a table containing all keys from both tables.
+- `tablex` has a function that gives the keys of a table as a `List`.
+- Filter that `List` of keys with `filter`, keeping only the fields where a deep comparison of the values in `before` and `after` is false.
+- A `List` has a `sort` method that sorts it in place and returns the list.
 
 ## 9. Fill in the defaults
 

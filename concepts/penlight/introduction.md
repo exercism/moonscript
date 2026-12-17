@@ -88,7 +88,7 @@ The operators make new sets, and the operands do not change:
 | `a * b` | intersection: the values that are in both |
 | `a - b` | difference: the values that are in `a` and not in `b` |
 | `a ^ b` | symmetric difference: the values that are in only one of them |
-| `a < b` | `true` if every value of `a` is in `b` |
+| `a < b` | `true` if `a` is a subset of `b` |
 | `a == b` | `true` if the sets have the same values |
 
 ```moonscript

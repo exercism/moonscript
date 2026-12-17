@@ -371,7 +371,7 @@
           "moon-utilities"
         ],
         "prerequisites": [
-          "inheritance"
+          "metatables"
         ],
         "status": "beta"
       },

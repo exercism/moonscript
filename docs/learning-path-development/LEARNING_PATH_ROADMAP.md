@@ -55,7 +55,7 @@ flowchart TD
     classes --> penlight["penlight"]
     inheritance --> class_meta["class-metamethods"]
     class_meta --> metatables["metatables"]
-    inheritance --> moon_utils["moon-utilities"]
+    metatables --> moon_utils["moon-utilities"]
 ```
 
 ## Branch 0: Core Trunk (Mental Model and Primitives)
@@ -257,7 +257,7 @@ This branch covers MoonScript's built-in utility module and the core LuaRocks li
 
 ### `moon-utilities` ✅
 
-- **Prerequisites**: `inheritance`
+- **Prerequisites**: `metatables`
 - **Teaches**: MoonScript's built-in `moon` helper module (`require 'moon'`): value inspection (`p`), MoonScript class and instance introspection (`moon.type`, MoonScript 0.6+ `is_instance_of`), table helpers (`fold`, `copy`, `defaultbl`, `extend`), and mixin/method composition (`mixin`, `mixin_object`, `mixin_table`, `bind_methods`).
 - **Concept Exercise Idea**: *Trait Composer* (new story) -- inspect class hierarchies with `moon.type` and `is_instance_of`, group records with `defaultbl` and `fold`, and compose reusable traits across classes and objects with `mixin` and `bind_methods`.
 
